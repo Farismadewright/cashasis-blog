@@ -1,0 +1,45 @@
+{
+  "runId": "native-daily-20261129T143511Z",
+  "fence": 53,
+  "day": "2026-11-29",
+  "published": 0,
+  "held": 3,
+  "candidates": [
+    {
+      "slug": "higher-cash-offer-first-contract-houston",
+      "intentKey": "higher-cash-offer-first-contract-houston-variant-review",
+      "question": "Can I replace the first buyer with a higher cash offer?",
+      "status": "HOLD",
+      "gate": "originality",
+      "nearestOverlap": "/blog/backup-offer-under-contract-texas-house/",
+      "reason": "Current dedicated backup-contract guide already distinguishes offer versus contingent contract, first-contract termination, cutoff and notice dates. A higher-price variant adds no separate answer.",
+      "generationStarted": false,
+      "reservationRequired": false,
+      "reviewedAt": "2026-11-29T14:38:23.383555+00:00"
+    },
+    {
+      "slug": "leave-doorbell-personal-account-houston",
+      "intentKey": "leave-doorbell-personal-account-houston-variant-review",
+      "question": "Does leaving my doorbell camera give the buyer my account?",
+      "status": "HOLD",
+      "gate": "originality",
+      "nearestOverlap": "/blog/camera-doorbell-account-handoff-selling-houston-house/",
+      "reason": "Current guide separates hardware, account association, recordings/settings and billing, with authorization and possession timing. No personal-account or reset synonym page warranted.",
+      "generationStarted": false,
+      "reservationRequired": false,
+      "reviewedAt": "2026-11-29T14:38:23.383555+00:00"
+    },
+    {
+      "slug": "stop-electricity-signing-day-houston",
+      "intentKey": "stop-electricity-signing-day-houston-variant-review",
+      "question": "Should I stop utilities on the signing date?",
+      "status": "HOLD",
+      "gate": "originality",
+      "nearestOverlap": "/blog/when-to-transfer-utilities-selling-houston-house/",
+      "reason": "Current utility guide already separates signing, funding, possession, remaining inspections and provider stop/start confirmations. No electricity-only timing variant needed.",
+      "generationStarted": false,
+      "reservationRequired": false,
+      "reviewedAt": "2026-11-29T14:38:23.383555+00:00"
+    }
+  ]
+}

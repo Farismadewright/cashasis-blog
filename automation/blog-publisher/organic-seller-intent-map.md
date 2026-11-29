@@ -327,3 +327,10 @@ Blog GSC Oct25–31:322 impressions/0clicks versus144/0, weighted average positi
 - Possession-after-closing, flood-policy cancellation and tobacco-odor preparation variants held for current dedicated coverage. No new article, automatic rewrite or duplicate city page.
 - GSC Oct29–Nov25:887impressions,1click,position29.30 sitewide. Mortgage-release guide32impressions,position13.78,0clicks; only one visible query with1impression is insufficient to justify a snippet rewrite. Retain its direct answer and seller packet while comparable query evidence develops.
 - GA4 same dates:1 original Organic Search blog landing session,recorded keyEvents0; validated sellers,agreements and funded retained GP unavailable. Nine actual Google checks:3indexed,6unchanged known nonindexed cases. Detroit foreclosure contextual-link gap remains unresolved and previously notified. Existing Lead Acquisition Engine/COO evidence: `automation/blog-publisher/runs/2026-11-28.json`.
+
+
+### November29,2026 — retained organic acquisition evidence
+
+- Higher backup-price, camera-account and utility signing-date variants held for current dedicated coverage. No new article or automatic rewrite.
+- GSC Oct30–Nov26:851impressions,1click,position28.01 sitewide. MissouriCity commercial126impressions,position15.24,0clicks; exact fast-sale query20impressions at10.55 versus vacancy19at31.21. Review first answer and page roles with pendingPR27 before any specific approved edits, not another city page. Small samples do not prove cannibalization or a sustained ranking gain.
+- GA4 same dates:1 original Organic Search blog landing session,recorded keyEvents0; validated sellers,agreements and funded retained GP unavailable. One due Google inspection actually indexed; Nov27 article retains normal initial Google status until its dueNov30 review. Existing Lead Acquisition Engine/COO evidence: `automation/blog-publisher/runs/2026-11-29.json`.
