@@ -3,8 +3,9 @@
     "runId": "native-daily-20261129T143511Z",
     "fence": 53,
     "issuedAt": "2026-11-29T14:35:11.585Z",
-    "expiresAt": "2026-11-29T16:35:11.585Z",
-    "released": false
+    "expiresAt": "2026-11-29T14:39:29.259Z",
+    "released": true,
+    "releasedAt": "2026-11-29T14:39:29.259Z"
   },
   "ledger": [
     {
@@ -1539,23 +1540,23 @@
   ],
   "externalApiSpendLimitUSD": 0,
   "lastRun": {
-    "runId": "native-daily-20261128T142611Z",
-    "fence": 52,
-    "day": "2026-11-28",
+    "runId": "native-daily-20261129T143511Z",
+    "fence": 53,
+    "day": "2026-11-29",
     "status": "completed",
     "published": 0,
     "held": 3,
     "articles": [],
-    "record": "automation/blog-publisher/runs/2026-11-28.json",
-    "evidenceCommit": "2d54ad0292b9d8ca3fd2cc97448b35b1e7978880",
-    "monitoringCommit": "bfab244d6bc88892b2249bafac934b6e3664db86",
-    "actualGoogleInspections": 9,
-    "successfulGoogleResults": 9,
+    "record": "automation/blog-publisher/runs/2026-11-29.json",
+    "evidenceCommit": "769ac8d11f4059b8255b8501ca68b22af0693fee",
+    "monitoringCommit": "af0e97c123da8577d0ebf027c9f7cae6373814cb",
+    "actualGoogleInspections": 1,
+    "successfulGoogleResults": 1,
     "weeklyReviewDue": false,
     "monthlyReviewDue": false,
     "newAlerts": 0,
     "externalPaidApiSpendUSD": 0,
-    "completedAt": "2026-11-28T14:30:43.132Z",
+    "completedAt": "2026-11-29T14:39:29.259Z",
     "notification": "suppressed_unchanged_editorial_holds"
   },
   "lastRecovery": {
@@ -1814,6 +1815,57 @@
       "fence": 52,
       "neverReserved": true,
       "evidenceCommit": "2d54ad0292b9d8ca3fd2cc97448b35b1e7978880"
+    },
+    {
+      "slug": "higher-cash-offer-first-contract-houston",
+      "intentKey": "higher-cash-offer-first-contract-houston-variant-review",
+      "question": "Can I replace the first buyer with a higher cash offer?",
+      "status": "held",
+      "gate": "originality",
+      "nearestOverlap": "/blog/backup-offer-under-contract-texas-house/",
+      "reason": "Current dedicated backup-contract guide already distinguishes offer versus contingent contract, first-contract termination, cutoff and notice dates. A higher-price variant adds no separate answer.",
+      "generationStarted": false,
+      "reservationRequired": false,
+      "reviewedAt": "2026-11-29T14:38:23.383555+00:00",
+      "day": "2026-11-29",
+      "runId": "native-daily-20261129T143511Z",
+      "fence": 53,
+      "neverReserved": true,
+      "evidenceCommit": "769ac8d11f4059b8255b8501ca68b22af0693fee"
+    },
+    {
+      "slug": "leave-doorbell-personal-account-houston",
+      "intentKey": "leave-doorbell-personal-account-houston-variant-review",
+      "question": "Does leaving my doorbell camera give the buyer my account?",
+      "status": "held",
+      "gate": "originality",
+      "nearestOverlap": "/blog/camera-doorbell-account-handoff-selling-houston-house/",
+      "reason": "Current guide separates hardware, account association, recordings/settings and billing, with authorization and possession timing. No personal-account or reset synonym page warranted.",
+      "generationStarted": false,
+      "reservationRequired": false,
+      "reviewedAt": "2026-11-29T14:38:23.383555+00:00",
+      "day": "2026-11-29",
+      "runId": "native-daily-20261129T143511Z",
+      "fence": 53,
+      "neverReserved": true,
+      "evidenceCommit": "769ac8d11f4059b8255b8501ca68b22af0693fee"
+    },
+    {
+      "slug": "stop-electricity-signing-day-houston",
+      "intentKey": "stop-electricity-signing-day-houston-variant-review",
+      "question": "Should I stop utilities on the signing date?",
+      "status": "held",
+      "gate": "originality",
+      "nearestOverlap": "/blog/when-to-transfer-utilities-selling-houston-house/",
+      "reason": "Current utility guide already separates signing, funding, possession, remaining inspections and provider stop/start confirmations. No electricity-only timing variant needed.",
+      "generationStarted": false,
+      "reservationRequired": false,
+      "reviewedAt": "2026-11-29T14:38:23.383555+00:00",
+      "day": "2026-11-29",
+      "runId": "native-daily-20261129T143511Z",
+      "fence": 53,
+      "neverReserved": true,
+      "evidenceCommit": "769ac8d11f4059b8255b8501ca68b22af0693fee"
     }
   ]
 }
