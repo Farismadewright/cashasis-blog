@@ -1,0 +1,2877 @@
+{
+  "periodKey": "2026-W49",
+  "status": "review_complete_available_data",
+  "completedAt": "2026-11-30T15:08:02.423240+00:00",
+  "deliveryStatus": "pending_owner_response",
+  "publicationPeriod": [
+    "2026-11-23",
+    "2026-11-29"
+  ],
+  "published": 2,
+  "heldDecisions": 15,
+  "holdCountMeaning": "Run-level candidate decisions, not a claim of15unique publishable articles.",
+  "publicationDailyRows": [
+    {
+      "day": "2026-11-23",
+      "published": 0,
+      "held": 3
+    },
+    {
+      "day": "2026-11-24",
+      "published": 1,
+      "held": 0
+    },
+    {
+      "day": "2026-11-25",
+      "published": 0,
+      "held": 3
+    },
+    {
+      "day": "2026-11-26",
+      "published": 0,
+      "held": 3
+    },
+    {
+      "day": "2026-11-27",
+      "published": 1,
+      "held": 0
+    },
+    {
+      "day": "2026-11-28",
+      "published": 0,
+      "held": 3
+    },
+    {
+      "day": "2026-11-29",
+      "published": 0,
+      "held": 3
+    }
+  ],
+  "articles": [
+    {
+      "slug": "property-deed-alert-before-selling-harris-county",
+      "url": "https://www.cashasis.com/blog/property-deed-alert-before-selling-harris-county/",
+      "commit": "4555ac802887cbeb0a97f7cfee6b4a21aa49f325",
+      "deployId": "6b059e47b2d8433c070e6881",
+      "publishedAt": "2026-11-24T14:25:52.951Z",
+      "pr": 54
+    },
+    {
+      "slug": "flood-insurance-policy-selling-houston-house",
+      "url": "https://www.cashasis.com/blog/flood-insurance-policy-selling-houston-house/",
+      "commit": "f91b6f76bad405d874d81b19ca91dd1365401a33",
+      "deployId": "6b0994e8a89080d273b8fe1c",
+      "publishedAt": "2026-11-27T14:34:51.805Z",
+      "pr": 55
+    }
+  ],
+  "weeklyReportHelper": {
+    "published": 2,
+    "held": 15,
+    "rejected": 0,
+    "sellerConcernTopics": 0,
+    "metrics": {
+      "impressions": null,
+      "clicks": null,
+      "organicSessions": null,
+      "uniqueSellerLeads": null,
+      "formSubmissions": null
+    },
+    "limitations": [
+      "impressions unavailable or incomplete",
+      "clicks unavailable or incomplete",
+      "organicSessions unavailable or incomplete",
+      "uniqueSellerLeads unavailable or incomplete",
+      "formSubmissions unavailable or incomplete"
+    ],
+    "leadConversionRate": null,
+    "note": "Only combine matching date windows and attribution scopes; event totals are not unique sellers.",
+    "scope": "Counts-only helper input; article-level attributed metrics unavailable. Actual site totals retained separately from provider, not inferred from article records."
+  },
+  "gsc": {
+    "kind": "kpis",
+    "title": "Performance \u00b7 last 7 days",
+    "source": "api \u00b7 through 2026-11-28",
+    "kpis": [
+      {
+        "label": "Clicks",
+        "kind": "num",
+        "value": 0,
+        "delta": 0,
+        "goodWhenUp": true
+      },
+      {
+        "label": "Impressions",
+        "kind": "num",
+        "value": 143,
+        "delta": -17,
+        "goodWhenUp": true
+      },
+      {
+        "label": "CTR",
+        "kind": "pctp",
+        "value": 0,
+        "delta": 0,
+        "deltaKind": "pctp",
+        "goodWhenUp": true
+      },
+      {
+        "label": "Avg position",
+        "kind": "pos",
+        "value": 26.643356643356643,
+        "delta": 4.312106643356643,
+        "deltaKind": "pos",
+        "goodWhenUp": false
+      }
+    ],
+    "range": {
+      "startDate": "2026-11-22",
+      "endDate": "2026-11-28",
+      "days": 7
+    },
+    "comparison": {
+      "startDate": "2026-11-15",
+      "endDate": "2026-11-21"
+    },
+    "current": {
+      "clicks": 0,
+      "impressions": 143,
+      "ctr": 0,
+      "avgPosition": 26.643356643356643
+    },
+    "previous": {
+      "clicks": 0,
+      "impressions": 160,
+      "ctr": 0,
+      "avgPosition": 22.33125
+    },
+    "deltas": {
+      "clicks": 0,
+      "impressions": -17,
+      "ctrPoints": 0,
+      "positionDelta": 4.312106643356643
+    },
+    "dailyRows": [
+      {
+        "date": "2026-11-22",
+        "clicks": 0,
+        "impressions": 15,
+        "ctr": 0,
+        "position": 20.933333333333334
+      },
+      {
+        "date": "2026-11-23",
+        "clicks": 0,
+        "impressions": 28,
+        "ctr": 0,
+        "position": 13.75
+      },
+      {
+        "date": "2026-11-24",
+        "clicks": 0,
+        "impressions": 25,
+        "ctr": 0,
+        "position": 19
+      },
+      {
+        "date": "2026-11-25",
+        "clicks": 0,
+        "impressions": 14,
+        "ctr": 0,
+        "position": 27.357142857142858
+      },
+      {
+        "date": "2026-11-26",
+        "clicks": 0,
+        "impressions": 26,
+        "ctr": 0,
+        "position": 44.80769230769231
+      },
+      {
+        "date": "2026-11-27",
+        "clicks": 0,
+        "impressions": 16,
+        "ctr": 0,
+        "position": 34.0625
+      },
+      {
+        "date": "2026-11-28",
+        "clicks": 0,
+        "impressions": 19,
+        "ctr": 0,
+        "position": 28.57894736842105
+      }
+    ],
+    "previousDailyRows": [
+      {
+        "date": "2026-11-15",
+        "clicks": 0,
+        "impressions": 11,
+        "ctr": 0,
+        "position": 23.09090909090909
+      },
+      {
+        "date": "2026-11-16",
+        "clicks": 0,
+        "impressions": 35,
+        "ctr": 0,
+        "position": 23.8
+      },
+      {
+        "date": "2026-11-17",
+        "clicks": 0,
+        "impressions": 18,
+        "ctr": 0,
+        "position": 18.22222222222222
+      },
+      {
+        "date": "2026-11-18",
+        "clicks": 0,
+        "impressions": 20,
+        "ctr": 0,
+        "position": 17.65
+      },
+      {
+        "date": "2026-11-19",
+        "clicks": 0,
+        "impressions": 50,
+        "ctr": 0,
+        "position": 26.34
+      },
+      {
+        "date": "2026-11-20",
+        "clicks": 0,
+        "impressions": 14,
+        "ctr": 0,
+        "position": 15.642857142857142
+      },
+      {
+        "date": "2026-11-21",
+        "clicks": 0,
+        "impressions": 12,
+        "ctr": 0,
+        "position": 22.416666666666668
+      }
+    ],
+    "settledThrough": "2026-11-28",
+    "dataMaturity": {
+      "firstIncompleteDate": "2026-11-29",
+      "settledThrough": "2026-11-28",
+      "dateBasis": "America/Los_Angeles",
+      "source": "gsc-api-metadata",
+      "probe": {
+        "searchType": "web",
+        "startDate": "2026-11-21",
+        "endDate": "2026-11-30",
+        "dataState": "all"
+      }
+    },
+    "dataSource": "api",
+    "ordering": {
+      "dailyRows": {
+        "sortedBy": "date",
+        "sortOrder": "asc"
+      },
+      "previousDailyRows": {
+        "sortedBy": "date",
+        "sortOrder": "asc"
+      }
+    }
+  },
+  "context28Day": {
+    "kind": "kpis",
+    "title": "Performance \u00b7 last 28 days",
+    "source": "api \u00b7 through 2026-11-28",
+    "kpis": [
+      {
+        "label": "Clicks",
+        "kind": "num",
+        "value": 1,
+        "delta": -2,
+        "goodWhenUp": true
+      },
+      {
+        "label": "Impressions",
+        "kind": "num",
+        "value": 814,
+        "delta": -277,
+        "goodWhenUp": true
+      },
+      {
+        "label": "CTR",
+        "kind": "pctp",
+        "value": 0.12285012285012285,
+        "delta": -0.15212696239277357,
+        "deltaKind": "pctp",
+        "goodWhenUp": true
+      },
+      {
+        "label": "Avg position",
+        "kind": "pos",
+        "value": 27.91031941031941,
+        "delta": -13.174006895821748,
+        "deltaKind": "pos",
+        "goodWhenUp": false
+      }
+    ],
+    "range": {
+      "startDate": "2026-11-01",
+      "endDate": "2026-11-28",
+      "days": 28
+    },
+    "comparison": {
+      "startDate": "2026-10-04",
+      "endDate": "2026-10-31"
+    },
+    "current": {
+      "clicks": 1,
+      "impressions": 814,
+      "ctr": 0.12285012285012285,
+      "avgPosition": 27.91031941031941
+    },
+    "previous": {
+      "clicks": 3,
+      "impressions": 1091,
+      "ctr": 0.27497708524289644,
+      "avgPosition": 41.08432630614116
+    },
+    "deltas": {
+      "clicks": -2,
+      "impressions": -277,
+      "ctrPoints": -0.15212696239277357,
+      "positionDelta": -13.174006895821748
+    },
+    "dailyRows": [
+      {
+        "date": "2026-11-01",
+        "clicks": 0,
+        "impressions": 40,
+        "ctr": 0,
+        "position": 43.5
+      },
+      {
+        "date": "2026-11-02",
+        "clicks": 0,
+        "impressions": 48,
+        "ctr": 0,
+        "position": 34.291666666666664
+      },
+      {
+        "date": "2026-11-03",
+        "clicks": 0,
+        "impressions": 76,
+        "ctr": 0,
+        "position": 31.55263157894737
+      },
+      {
+        "date": "2026-11-04",
+        "clicks": 1,
+        "impressions": 52,
+        "ctr": 1.9230769230769231,
+        "position": 25.576923076923077
+      },
+      {
+        "date": "2026-11-05",
+        "clicks": 0,
+        "impressions": 48,
+        "ctr": 0,
+        "position": 30.604166666666668
+      },
+      {
+        "date": "2026-11-06",
+        "clicks": 0,
+        "impressions": 57,
+        "ctr": 0,
+        "position": 35.70175438596491
+      },
+      {
+        "date": "2026-11-07",
+        "clicks": 0,
+        "impressions": 34,
+        "ctr": 0,
+        "position": 22.823529411764707
+      },
+      {
+        "date": "2026-11-08",
+        "clicks": 0,
+        "impressions": 51,
+        "ctr": 0,
+        "position": 36.254901960784316
+      },
+      {
+        "date": "2026-11-09",
+        "clicks": 0,
+        "impressions": 40,
+        "ctr": 0,
+        "position": 22.2
+      },
+      {
+        "date": "2026-11-10",
+        "clicks": 0,
+        "impressions": 7,
+        "ctr": 0,
+        "position": 11.714285714285714
+      },
+      {
+        "date": "2026-11-11",
+        "clicks": 0,
+        "impressions": 11,
+        "ctr": 0,
+        "position": 13.090909090909092
+      },
+      {
+        "date": "2026-11-12",
+        "clicks": 0,
+        "impressions": 25,
+        "ctr": 0,
+        "position": 26.28
+      },
+      {
+        "date": "2026-11-13",
+        "clicks": 0,
+        "impressions": 14,
+        "ctr": 0,
+        "position": 14.357142857142858
+      },
+      {
+        "date": "2026-11-14",
+        "clicks": 0,
+        "impressions": 8,
+        "ctr": 0,
+        "position": 15.125
+      },
+      {
+        "date": "2026-11-15",
+        "clicks": 0,
+        "impressions": 11,
+        "ctr": 0,
+        "position": 23.09090909090909
+      },
+      {
+        "date": "2026-11-16",
+        "clicks": 0,
+        "impressions": 35,
+        "ctr": 0,
+        "position": 23.8
+      },
+      {
+        "date": "2026-11-17",
+        "clicks": 0,
+        "impressions": 18,
+        "ctr": 0,
+        "position": 18.22222222222222
+      },
+      {
+        "date": "2026-11-18",
+        "clicks": 0,
+        "impressions": 20,
+        "ctr": 0,
+        "position": 17.65
+      },
+      {
+        "date": "2026-11-19",
+        "clicks": 0,
+        "impressions": 50,
+        "ctr": 0,
+        "position": 26.34
+      },
+      {
+        "date": "2026-11-20",
+        "clicks": 0,
+        "impressions": 14,
+        "ctr": 0,
+        "position": 15.642857142857142
+      },
+      {
+        "date": "2026-11-21",
+        "clicks": 0,
+        "impressions": 12,
+        "ctr": 0,
+        "position": 22.416666666666668
+      },
+      {
+        "date": "2026-11-22",
+        "clicks": 0,
+        "impressions": 15,
+        "ctr": 0,
+        "position": 20.933333333333334
+      },
+      {
+        "date": "2026-11-23",
+        "clicks": 0,
+        "impressions": 28,
+        "ctr": 0,
+        "position": 13.75
+      },
+      {
+        "date": "2026-11-24",
+        "clicks": 0,
+        "impressions": 25,
+        "ctr": 0,
+        "position": 19
+      },
+      {
+        "date": "2026-11-25",
+        "clicks": 0,
+        "impressions": 14,
+        "ctr": 0,
+        "position": 27.357142857142858
+      },
+      {
+        "date": "2026-11-26",
+        "clicks": 0,
+        "impressions": 26,
+        "ctr": 0,
+        "position": 44.80769230769231
+      },
+      {
+        "date": "2026-11-27",
+        "clicks": 0,
+        "impressions": 16,
+        "ctr": 0,
+        "position": 34.0625
+      },
+      {
+        "date": "2026-11-28",
+        "clicks": 0,
+        "impressions": 19,
+        "ctr": 0,
+        "position": 28.57894736842105
+      }
+    ],
+    "previousDailyRows": [
+      {
+        "date": "2026-10-04",
+        "clicks": 0,
+        "impressions": 3,
+        "ctr": 0,
+        "position": 41.333333333333336
+      },
+      {
+        "date": "2026-10-05",
+        "clicks": 1,
+        "impressions": 3,
+        "ctr": 33.33333333333333,
+        "position": 21.666666666666668
+      },
+      {
+        "date": "2026-10-06",
+        "clicks": 0,
+        "impressions": 3,
+        "ctr": 0,
+        "position": 9
+      },
+      {
+        "date": "2026-10-07",
+        "clicks": 0,
+        "impressions": 7,
+        "ctr": 0,
+        "position": 15.571428571428571
+      },
+      {
+        "date": "2026-10-08",
+        "clicks": 0,
+        "impressions": 71,
+        "ctr": 0,
+        "position": 47.88732394366197
+      },
+      {
+        "date": "2026-10-09",
+        "clicks": 1,
+        "impressions": 93,
+        "ctr": 1.0752688172043012,
+        "position": 59.25806451612903
+      },
+      {
+        "date": "2026-10-10",
+        "clicks": 0,
+        "impressions": 54,
+        "ctr": 0,
+        "position": 38.7037037037037
+      },
+      {
+        "date": "2026-10-11",
+        "clicks": 0,
+        "impressions": 53,
+        "ctr": 0,
+        "position": 57.924528301886795
+      },
+      {
+        "date": "2026-10-12",
+        "clicks": 0,
+        "impressions": 44,
+        "ctr": 0,
+        "position": 47.02272727272727
+      },
+      {
+        "date": "2026-10-13",
+        "clicks": 0,
+        "impressions": 112,
+        "ctr": 0,
+        "position": 36.651785714285715
+      },
+      {
+        "date": "2026-10-14",
+        "clicks": 0,
+        "impressions": 60,
+        "ctr": 0,
+        "position": 48.7
+      },
+      {
+        "date": "2026-10-15",
+        "clicks": 0,
+        "impressions": 41,
+        "ctr": 0,
+        "position": 37.5609756097561
+      },
+      {
+        "date": "2026-10-16",
+        "clicks": 0,
+        "impressions": 42,
+        "ctr": 0,
+        "position": 35.976190476190474
+      },
+      {
+        "date": "2026-10-17",
+        "clicks": 0,
+        "impressions": 11,
+        "ctr": 0,
+        "position": 32.81818181818181
+      },
+      {
+        "date": "2026-10-18",
+        "clicks": 0,
+        "impressions": 18,
+        "ctr": 0,
+        "position": 44.05555555555556
+      },
+      {
+        "date": "2026-10-19",
+        "clicks": 1,
+        "impressions": 20,
+        "ctr": 5,
+        "position": 31.05
+      },
+      {
+        "date": "2026-10-20",
+        "clicks": 0,
+        "impressions": 30,
+        "ctr": 0,
+        "position": 14.266666666666667
+      },
+      {
+        "date": "2026-10-21",
+        "clicks": 0,
+        "impressions": 22,
+        "ctr": 0,
+        "position": 22.727272727272727
+      },
+      {
+        "date": "2026-10-22",
+        "clicks": 0,
+        "impressions": 31,
+        "ctr": 0,
+        "position": 37.58064516129032
+      },
+      {
+        "date": "2026-10-23",
+        "clicks": 0,
+        "impressions": 11,
+        "ctr": 0,
+        "position": 35.72727272727273
+      },
+      {
+        "date": "2026-10-24",
+        "clicks": 0,
+        "impressions": 33,
+        "ctr": 0,
+        "position": 38.90909090909091
+      },
+      {
+        "date": "2026-10-25",
+        "clicks": 0,
+        "impressions": 64,
+        "ctr": 0,
+        "position": 48.640625
+      },
+      {
+        "date": "2026-10-26",
+        "clicks": 0,
+        "impressions": 30,
+        "ctr": 0,
+        "position": 37.9
+      },
+      {
+        "date": "2026-10-27",
+        "clicks": 0,
+        "impressions": 54,
+        "ctr": 0,
+        "position": 26.90740740740741
+      },
+      {
+        "date": "2026-10-28",
+        "clicks": 0,
+        "impressions": 47,
+        "ctr": 0,
+        "position": 32.06382978723404
+      },
+      {
+        "date": "2026-10-29",
+        "clicks": 0,
+        "impressions": 62,
+        "ctr": 0,
+        "position": 53.564516129032256
+      },
+      {
+        "date": "2026-10-30",
+        "clicks": 0,
+        "impressions": 30,
+        "ctr": 0,
+        "position": 25.566666666666666
+      },
+      {
+        "date": "2026-10-31",
+        "clicks": 0,
+        "impressions": 42,
+        "ctr": 0,
+        "position": 34.214285714285715
+      }
+    ],
+    "settledThrough": "2026-11-28",
+    "dataMaturity": {
+      "firstIncompleteDate": "2026-11-29",
+      "settledThrough": "2026-11-28",
+      "dateBasis": "America/Los_Angeles",
+      "source": "gsc-api-metadata",
+      "probe": {
+        "searchType": "web",
+        "startDate": "2026-11-21",
+        "endDate": "2026-11-30",
+        "dataState": "all"
+      }
+    },
+    "dataSource": "api",
+    "ordering": {
+      "dailyRows": {
+        "sortedBy": "date",
+        "sortOrder": "asc"
+      },
+      "previousDailyRows": {
+        "sortedBy": "date",
+        "sortOrder": "asc"
+      }
+    }
+  },
+  "pageEvidence": {
+    "siteUrl": "https://www.cashasis.com/",
+    "startDate": "2026-11-01",
+    "endDate": "2026-11-28",
+    "dimensions": [
+      "page"
+    ],
+    "searchType": "web",
+    "rowCount": 92,
+    "listKey": "rows",
+    "sortedBy": "clicks",
+    "sortOrder": "desc",
+    "coverage": {
+      "rowsReturned": 92,
+      "rowsTotal": 92,
+      "clicksCovered": 1,
+      "impressionsCovered": 1,
+      "hiddenClicksShare": 0,
+      "hiddenImpressionsShare": 0,
+      "totalsFrom": "get_site_summary",
+      "siteTotals": {
+        "clicks": 1,
+        "impressions": 814,
+        "ctrPercent": 0.12,
+        "avgPositionWeighted": 27.91
+      },
+      "scope": "property",
+      "sharesOf": "siteTotals"
+    },
+    "rows": [
+      {
+        "keys": [
+          "https://www.cashasis.com/"
+        ],
+        "clicks": 1,
+        "impressions": 34,
+        "ctr": 2.941176470588235,
+        "position": 30.705882352941178
+      },
+      {
+        "keys": [
+          "https://www.cashasis.com/accessibility/"
+        ],
+        "clicks": 0,
+        "impressions": 4,
+        "ctr": 0,
+        "position": 6.25
+      },
+      {
+        "keys": [
+          "https://www.cashasis.com/after-you-sign/"
+        ],
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 8
+      },
+      {
+        "keys": [
+          "https://www.cashasis.com/blog/cash-as-is-vs-listing/"
+        ],
+        "clicks": 0,
+        "impressions": 5,
+        "ctr": 0,
+        "position": 7.2
+      },
+      {
+        "keys": [
+          "https://www.cashasis.com/blog/cash-offer-while-house-listed-houston/"
+        ],
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 7
+      },
+      {
+        "keys": [
+          "https://www.cashasis.com/blog/empty-house-problems-dont-wait/"
+        ],
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 9
+      },
+      {
+        "keys": [
+          "https://www.cashasis.com/blog/existing-survey-when-selling-texas-house/"
+        ],
+        "clicks": 0,
+        "impressions": 5,
+        "ctr": 0,
+        "position": 9.6
+      },
+      {
+        "keys": [
+          "https://www.cashasis.com/blog/federal-tax-lien-selling-houston-house/"
+        ],
+        "clicks": 0,
+        "impressions": 4,
+        "ctr": 0,
+        "position": 51.75
+      },
+      {
+        "keys": [
+          "https://www.cashasis.com/blog/fha-appraisal-repairs-selling-houston-house/"
+        ],
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 41
+      },
+      {
+        "keys": [
+          "https://www.cashasis.com/blog/fha-partial-claim-selling-houston-house/"
+        ],
+        "clicks": 0,
+        "impressions": 2,
+        "ctr": 0,
+        "position": 87.5
+      },
+      {
+        "keys": [
+          "https://www.cashasis.com/blog/firpta-withholding-selling-houston-house/"
+        ],
+        "clicks": 0,
+        "impressions": 3,
+        "ctr": 0,
+        "position": 37
+      },
+      {
+        "keys": [
+          "https://www.cashasis.com/blog/hcad-tax-value-vs-cash-offer-harris-county/"
+        ],
+        "clicks": 0,
+        "impressions": 5,
+        "ctr": 0,
+        "position": 24.8
+      },
+      {
+        "keys": [
+          "https://www.cashasis.com/blog/hoa-resale-documents-texas-house-sale/"
+        ],
+        "clicks": 0,
+        "impressions": 8,
+        "ctr": 0,
+        "position": 7.125
+      },
+      {
+        "keys": [
+          "https://www.cashasis.com/blog/home-warranty-plan-selling-houston-house/"
+        ],
+        "clicks": 0,
+        "impressions": 3,
+        "ctr": 0,
+        "position": 25
+      },
+      {
+        "keys": [
+          "https://www.cashasis.com/blog/houston-condo-special-assessment-sale-records/"
+        ],
+        "clicks": 0,
+        "impressions": 2,
+        "ctr": 0,
+        "position": 79.5
+      },
+      {
+        "keys": [
+          "https://www.cashasis.com/blog/houston-september-2026-market-selling-timeline/"
+        ],
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 6
+      },
+      {
+        "keys": [
+          "https://www.cashasis.com/blog/how-late-sell-before-foreclosure-texas/"
+        ],
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 9
+      },
+      {
+        "keys": [
+          "https://www.cashasis.com/blog/inherited-house-probate-detroit/"
+        ],
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 2
+      },
+      {
+        "keys": [
+          "https://www.cashasis.com/blog/inherited-property-leave-belongings-as-is/"
+        ],
+        "clicks": 0,
+        "impressions": 4,
+        "ctr": 0,
+        "position": 2.5
+      },
+      {
+        "keys": [
+          "https://www.cashasis.com/blog/mold-remediation-certificate-selling-texas-house/"
+        ],
+        "clicks": 0,
+        "impressions": 11,
+        "ctr": 0,
+        "position": 71.63636363636364
+      },
+      {
+        "keys": [
+          "https://www.cashasis.com/blog/mortgage-escrow-refund-after-selling-houston-house/"
+        ],
+        "clicks": 0,
+        "impressions": 6,
+        "ctr": 0,
+        "position": 26.5
+      },
+      {
+        "keys": [
+          "https://www.cashasis.com/blog/need-time-move-after-selling-houston-house/"
+        ],
+        "clicks": 0,
+        "impressions": 2,
+        "ctr": 0,
+        "position": 9
+      },
+      {
+        "keys": [
+          "https://www.cashasis.com/blog/one-heir-refuses-sell-house-texas/"
+        ],
+        "clicks": 0,
+        "impressions": 10,
+        "ctr": 0,
+        "position": 18.6
+      },
+      {
+        "keys": [
+          "https://www.cashasis.com/blog/paid-off-mortgage-lien-release-houston/"
+        ],
+        "clicks": 0,
+        "impressions": 30,
+        "ctr": 0,
+        "position": 13.033333333333333
+      },
+      {
+        "keys": [
+          "https://www.cashasis.com/blog/power-of-attorney-selling-houston-house/"
+        ],
+        "clicks": 0,
+        "impressions": 6,
+        "ctr": 0,
+        "position": 60.666666666666664
+      },
+      {
+        "keys": [
+          "https://www.cashasis.com/blog/private-transfer-fee-selling-houston-house/"
+        ],
+        "clicks": 0,
+        "impressions": 6,
+        "ctr": 0,
+        "position": 60.166666666666664
+      },
+      {
+        "keys": [
+          "https://www.cashasis.com/blog/property-tax-proration-selling-houston-house/"
+        ],
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 1
+      },
+      {
+        "keys": [
+          "https://www.cashasis.com/blog/replace-air-conditioner-before-selling-houston-house/"
+        ],
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 55
+      },
+      {
+        "keys": [
+          "https://www.cashasis.com/blog/security-deposit-when-selling-texas-rental/"
+        ],
+        "clicks": 0,
+        "impressions": 10,
+        "ctr": 0,
+        "position": 36.2
+      },
+      {
+        "keys": [
+          "https://www.cashasis.com/blog/sell-before-foreclosure-sale/"
+        ],
+        "clicks": 0,
+        "impressions": 6,
+        "ctr": 0,
+        "position": 10
+      },
+      {
+        "keys": [
+          "https://www.cashasis.com/blog/sell-before-foreclosure-texas/"
+        ],
+        "clicks": 0,
+        "impressions": 2,
+        "ctr": 0,
+        "position": 32.5
+      },
+      {
+        "keys": [
+          "https://www.cashasis.com/blog/sell-fire-damaged-house-detroit/"
+        ],
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 20
+      },
+      {
+        "keys": [
+          "https://www.cashasis.com/blog/sell-house-as-is-houston/"
+        ],
+        "clicks": 0,
+        "impressions": 86,
+        "ctr": 0,
+        "position": 64.72093023255815
+      },
+      {
+        "keys": [
+          "https://www.cashasis.com/blog/sell-house-behind-on-taxes-houston/"
+        ],
+        "clicks": 0,
+        "impressions": 30,
+        "ctr": 0,
+        "position": 12.2
+      },
+      {
+        "keys": [
+          "https://www.cashasis.com/blog/sell-house-delinquent-property-taxes-texas/"
+        ],
+        "clicks": 0,
+        "impressions": 44,
+        "ctr": 0,
+        "position": 14.863636363636363
+      },
+      {
+        "keys": [
+          "https://www.cashasis.com/blog/sell-house-fast-baytown-tx/"
+        ],
+        "clicks": 0,
+        "impressions": 2,
+        "ctr": 0,
+        "position": 13.5
+      },
+      {
+        "keys": [
+          "https://www.cashasis.com/blog/sell-house-fast-fort-bend-county-tx/"
+        ],
+        "clicks": 0,
+        "impressions": 12,
+        "ctr": 0,
+        "position": 22.083333333333332
+      },
+      {
+        "keys": [
+          "https://www.cashasis.com/blog/sell-house-fast-harris-county-tx/"
+        ],
+        "clicks": 0,
+        "impressions": 3,
+        "ctr": 0,
+        "position": 17.333333333333332
+      },
+      {
+        "keys": [
+          "https://www.cashasis.com/blog/sell-house-fast-katy-question/"
+        ],
+        "clicks": 0,
+        "impressions": 3,
+        "ctr": 0,
+        "position": 6
+      },
+      {
+        "keys": [
+          "https://www.cashasis.com/blog/sell-house-fast-missouri-city-tx/"
+        ],
+        "clicks": 0,
+        "impressions": 113,
+        "ctr": 0,
+        "position": 15.424778761061948
+      },
+      {
+        "keys": [
+          "https://www.cashasis.com/blog/sell-house-needs-repairs-baytown-tx/"
+        ],
+        "clicks": 0,
+        "impressions": 4,
+        "ctr": 0,
+        "position": 5
+      },
+      {
+        "keys": [
+          "https://www.cashasis.com/blog/sell-house-needs-repairs-humble-tx/"
+        ],
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 1
+      },
+      {
+        "keys": [
+          "https://www.cashasis.com/blog/sell-house-needs-repairs-spring-tx/"
+        ],
+        "clicks": 0,
+        "impressions": 8,
+        "ctr": 0,
+        "position": 13.5
+      },
+      {
+        "keys": [
+          "https://www.cashasis.com/blog/sell-house-owner-died-texas/"
+        ],
+        "clicks": 0,
+        "impressions": 15,
+        "ctr": 0,
+        "position": 6.733333333333333
+      },
+      {
+        "keys": [
+          "https://www.cashasis.com/blog/sell-house-with-liens-houston/"
+        ],
+        "clicks": 0,
+        "impressions": 3,
+        "ctr": 0,
+        "position": 21
+      },
+      {
+        "keys": [
+          "https://www.cashasis.com/blog/sell-house-without-realtor-houston/"
+        ],
+        "clicks": 0,
+        "impressions": 3,
+        "ctr": 0,
+        "position": 21
+      },
+      {
+        "keys": [
+          "https://www.cashasis.com/blog/sell-house-without-repairs-houston/"
+        ],
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 17
+      },
+      {
+        "keys": [
+          "https://www.cashasis.com/blog/sell-inherited-house-katy-tx/"
+        ],
+        "clicks": 0,
+        "impressions": 4,
+        "ctr": 0,
+        "position": 17.25
+      },
+      {
+        "keys": [
+          "https://www.cashasis.com/blog/sell-inherited-house-montgomery-county/"
+        ],
+        "clicks": 0,
+        "impressions": 13,
+        "ctr": 0,
+        "position": 14.23076923076923
+      },
+      {
+        "keys": [
+          "https://www.cashasis.com/blog/sell-inherited-house-spring-tx/"
+        ],
+        "clicks": 0,
+        "impressions": 7,
+        "ctr": 0,
+        "position": 11
+      },
+      {
+        "keys": [
+          "https://www.cashasis.com/blog/sell-inherited-house-sugar-land/"
+        ],
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 15
+      },
+      {
+        "keys": [
+          "https://www.cashasis.com/blog/sell-preforeclosure-house-montgomery-county/"
+        ],
+        "clicks": 0,
+        "impressions": 2,
+        "ctr": 0,
+        "position": 6
+      },
+      {
+        "keys": [
+          "https://www.cashasis.com/blog/sell-rental-property-spring-tx/"
+        ],
+        "clicks": 0,
+        "impressions": 4,
+        "ctr": 0,
+        "position": 2
+      },
+      {
+        "keys": [
+          "https://www.cashasis.com/blog/sell-rental-with-tenants-texas/"
+        ],
+        "clicks": 0,
+        "impressions": 7,
+        "ctr": 0,
+        "position": 34.57142857142857
+      },
+      {
+        "keys": [
+          "https://www.cashasis.com/blog/sell-texas-house-with-property-tax-deferral/"
+        ],
+        "clicks": 0,
+        "impressions": 2,
+        "ctr": 0,
+        "position": 39
+      },
+      {
+        "keys": [
+          "https://www.cashasis.com/blog/sell-vacant-house-baytown-tx/"
+        ],
+        "clicks": 0,
+        "impressions": 4,
+        "ctr": 0,
+        "position": 10
+      },
+      {
+        "keys": [
+          "https://www.cashasis.com/blog/sell-vacant-house-missouri-city-tx/"
+        ],
+        "clicks": 0,
+        "impressions": 65,
+        "ctr": 0,
+        "position": 29.215384615384615
+      },
+      {
+        "keys": [
+          "https://www.cashasis.com/blog/sell-vacant-house-spring-tx/"
+        ],
+        "clicks": 0,
+        "impressions": 3,
+        "ctr": 0,
+        "position": 6.333333333333333
+      },
+      {
+        "keys": [
+          "https://www.cashasis.com/blog/selling-as-is-what-it-actually-means/"
+        ],
+        "clicks": 0,
+        "impressions": 10,
+        "ctr": 0,
+        "position": 9.2
+      },
+      {
+        "keys": [
+          "https://www.cashasis.com/blog/selling-fort-bend-house-septic-system/"
+        ],
+        "clicks": 0,
+        "impressions": 6,
+        "ctr": 0,
+        "position": 6.666666666666667
+      },
+      {
+        "keys": [
+          "https://www.cashasis.com/blog/selling-house-houston-historic-district/"
+        ],
+        "clicks": 0,
+        "impressions": 6,
+        "ctr": 0,
+        "position": 30.166666666666668
+      },
+      {
+        "keys": [
+          "https://www.cashasis.com/blog/selling-houston-area-house-private-water-well/"
+        ],
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 10
+      },
+      {
+        "keys": [
+          "https://www.cashasis.com/blog/selling-houston-house-from-out-of-state-signing/"
+        ],
+        "clicks": 0,
+        "impressions": 3,
+        "ctr": 0,
+        "position": 53.666666666666664
+      },
+      {
+        "keys": [
+          "https://www.cashasis.com/blog/selling-houston-house-mortgage-forbearance/"
+        ],
+        "clicks": 0,
+        "impressions": 2,
+        "ctr": 0,
+        "position": 24.5
+      },
+      {
+        "keys": [
+          "https://www.cashasis.com/blog/selling-houston-house-open-heloc/"
+        ],
+        "clicks": 0,
+        "impressions": 3,
+        "ctr": 0,
+        "position": 26.333333333333332
+      },
+      {
+        "keys": [
+          "https://www.cashasis.com/blog/selling-houston-house-pending-property-tax-protest/"
+        ],
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 11
+      },
+      {
+        "keys": [
+          "https://www.cashasis.com/blog/selling-houston-house-reverse-mortgage/"
+        ],
+        "clicks": 0,
+        "impressions": 8,
+        "ctr": 0,
+        "position": 40
+      },
+      {
+        "keys": [
+          "https://www.cashasis.com/blog/selling-houston-house-roof-damage-repair-or-as-is/"
+        ],
+        "clicks": 0,
+        "impressions": 2,
+        "ctr": 0,
+        "position": 20
+      },
+      {
+        "keys": [
+          "https://www.cashasis.com/blog/selling-houston-house-sba-disaster-loan-lien/"
+        ],
+        "clicks": 0,
+        "impressions": 2,
+        "ctr": 0,
+        "position": 2.5
+      },
+      {
+        "keys": [
+          "https://www.cashasis.com/blog/selling-houston-house-solar-panels-contract-checklist/"
+        ],
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 1
+      },
+      {
+        "keys": [
+          "https://www.cashasis.com/blog/selling-houston-house-suspected-asbestos/"
+        ],
+        "clicks": 0,
+        "impressions": 5,
+        "ctr": 0,
+        "position": 38
+      },
+      {
+        "keys": [
+          "https://www.cashasis.com/blog/selling-houston-house-va-loan-assumption/"
+        ],
+        "clicks": 0,
+        "impressions": 4,
+        "ctr": 0,
+        "position": 28.25
+      },
+      {
+        "keys": [
+          "https://www.cashasis.com/blog/still-paying-unused-property/"
+        ],
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 6
+      },
+      {
+        "keys": [
+          "https://www.cashasis.com/blog/stop-foreclosure-houston/"
+        ],
+        "clicks": 0,
+        "impressions": 83,
+        "ctr": 0,
+        "position": 44.25301204819277
+      },
+      {
+        "keys": [
+          "https://www.cashasis.com/blog/termite-report-before-selling-houston-house/"
+        ],
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 1
+      },
+      {
+        "keys": [
+          "https://www.cashasis.com/blog/understanding-your-pre-foreclosure-timeline/"
+        ],
+        "clicks": 0,
+        "impressions": 2,
+        "ctr": 0,
+        "position": 6.5
+      },
+      {
+        "keys": [
+          "https://www.cashasis.com/blog/vacant-house-insurance-while-selling-houston/"
+        ],
+        "clicks": 0,
+        "impressions": 22,
+        "ctr": 0,
+        "position": 20.09090909090909
+      },
+      {
+        "keys": [
+          "https://www.cashasis.com/blog/water-district-notice-selling-houston-area-house/"
+        ],
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 10
+      },
+      {
+        "keys": [
+          "https://www.cashasis.com/blog/what-happens-back-taxes-when-you-sell/"
+        ],
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 8
+      },
+      {
+        "keys": [
+          "https://www.cashasis.com/blog/when-to-transfer-utilities-selling-houston-house/"
+        ],
+        "clicks": 0,
+        "impressions": 13,
+        "ctr": 0,
+        "position": 5
+      },
+      {
+        "keys": [
+          "https://www.cashasis.com/careers/"
+        ],
+        "clicks": 0,
+        "impressions": 4,
+        "ctr": 0,
+        "position": 4
+      },
+      {
+        "keys": [
+          "https://www.cashasis.com/closing-timeline/"
+        ],
+        "clicks": 0,
+        "impressions": 12,
+        "ctr": 0,
+        "position": 7.416666666666667
+      },
+      {
+        "keys": [
+          "https://www.cashasis.com/compare-the-net/"
+        ],
+        "clicks": 0,
+        "impressions": 2,
+        "ctr": 0,
+        "position": 7.5
+      },
+      {
+        "keys": [
+          "https://www.cashasis.com/disclaimer/"
+        ],
+        "clicks": 0,
+        "impressions": 4,
+        "ctr": 0,
+        "position": 5.75
+      },
+      {
+        "keys": [
+          "https://www.cashasis.com/fix-it-or-sell-it/"
+        ],
+        "clicks": 0,
+        "impressions": 13,
+        "ctr": 0,
+        "position": 41
+      },
+      {
+        "keys": [
+          "https://www.cashasis.com/lending-partners/"
+        ],
+        "clicks": 0,
+        "impressions": 6,
+        "ctr": 0,
+        "position": 42.333333333333336
+      },
+      {
+        "keys": [
+          "https://www.cashasis.com/privacy/"
+        ],
+        "clicks": 0,
+        "impressions": 4,
+        "ctr": 0,
+        "position": 3.25
+      },
+      {
+        "keys": [
+          "https://www.cashasis.com/referrals/"
+        ],
+        "clicks": 0,
+        "impressions": 4,
+        "ctr": 0,
+        "position": 5.25
+      },
+      {
+        "keys": [
+          "https://www.cashasis.com/seller-faq/"
+        ],
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 9
+      },
+      {
+        "keys": [
+          "https://www.cashasis.com/sms-tcpa/"
+        ],
+        "clicks": 0,
+        "impressions": 4,
+        "ctr": 0,
+        "position": 9
+      },
+      {
+        "keys": [
+          "https://www.cashasis.com/terms/"
+        ],
+        "clicks": 0,
+        "impressions": 7,
+        "ctr": 0,
+        "position": 3.7142857142857144
+      },
+      {
+        "keys": [
+          "https://www.cashasis.com/the-cost-of-waiting/"
+        ],
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 11
+      }
+    ],
+    "pagination": {
+      "limit": 250,
+      "offset": 0,
+      "returned": 92,
+      "hasMore": false,
+      "note": "Showing all 92 rows."
+    },
+    "dataSource": "api",
+    "settledThrough": "2026-11-28",
+    "dataMaturity": {
+      "firstIncompleteDate": "2026-11-29",
+      "settledThrough": "2026-11-28",
+      "dateBasis": "America/Los_Angeles",
+      "source": "gsc-api-metadata",
+      "probe": {
+        "searchType": "web",
+        "startDate": "2026-11-21",
+        "endDate": "2026-11-30",
+        "dataState": "all"
+      }
+    }
+  },
+  "queryPageEvidence": {
+    "current": {
+      "siteUrl": "https://www.cashasis.com/",
+      "startDate": "2026-11-22",
+      "endDate": "2026-11-28",
+      "dimensions": [
+        "query",
+        "page"
+      ],
+      "searchType": "web",
+      "rowCount": 10,
+      "listKey": "rows",
+      "sortedBy": "clicks",
+      "sortOrder": "desc",
+      "coverage": {
+        "rowsReturned": 10,
+        "rowsTotal": 10,
+        "clicksCovered": null,
+        "impressionsCovered": 0.6444,
+        "hiddenClicksShare": null,
+        "hiddenImpressionsShare": 0.3556,
+        "totalsFrom": "get_site_summary",
+        "siteTotals": {
+          "clicks": 0,
+          "impressions": 143,
+          "ctrPercent": 0,
+          "avgPositionWeighted": 26.64
+        },
+        "scope": "filtered",
+        "sharesOf": "filteredTotals",
+        "filteredTotals": {
+          "clicks": 0,
+          "impressions": 45,
+          "ctrPercent": 0,
+          "avgPositionWeighted": 18.6
+        }
+      },
+      "rows": [
+        {
+          "keys": [
+            "homeowners insurance while selling home",
+            "https://www.cashasis.com/blog/vacant-house-insurance-while-selling-houston/"
+          ],
+          "clicks": 0,
+          "impressions": 1,
+          "ctr": 0,
+          "position": 25
+        },
+        {
+          "keys": [
+            "sell house after job loss missouri city tx",
+            "https://www.cashasis.com/blog/sell-vacant-house-missouri-city-tx/"
+          ],
+          "clicks": 0,
+          "impressions": 1,
+          "ctr": 0,
+          "position": 39
+        },
+        {
+          "keys": [
+            "sell house due to retirement missouri city tx",
+            "https://www.cashasis.com/blog/sell-vacant-house-missouri-city-tx/"
+          ],
+          "clicks": 0,
+          "impressions": 2,
+          "ctr": 0,
+          "position": 19.5
+        },
+        {
+          "keys": [
+            "sell house with delinquent taxes",
+            "https://www.cashasis.com/blog/sell-house-delinquent-property-taxes-texas/"
+          ],
+          "clicks": 0,
+          "impressions": 4,
+          "ctr": 0,
+          "position": 24.5
+        },
+        {
+          "keys": [
+            "sell house with delinquent taxes texas",
+            "https://www.cashasis.com/blog/sell-house-delinquent-property-taxes-texas/"
+          ],
+          "clicks": 0,
+          "impressions": 3,
+          "ctr": 0,
+          "position": 22.333333333333332
+        },
+        {
+          "keys": [
+            "sell my house fast missouri city tx",
+            "https://www.cashasis.com/blog/sell-vacant-house-missouri-city-tx/"
+          ],
+          "clicks": 0,
+          "impressions": 7,
+          "ctr": 0,
+          "position": 21.857142857142858
+        },
+        {
+          "keys": [
+            "sell your house fast in missouri city tx",
+            "https://www.cashasis.com/blog/sell-vacant-house-missouri-city-tx/"
+          ],
+          "clicks": 0,
+          "impressions": 1,
+          "ctr": 0,
+          "position": 58
+        },
+        {
+          "keys": [
+            "vacant home insurance texas",
+            "https://www.cashasis.com/blog/vacant-house-insurance-while-selling-houston/"
+          ],
+          "clicks": 0,
+          "impressions": 3,
+          "ctr": 0,
+          "position": 7.333333333333333
+        },
+        {
+          "keys": [
+            "vacant property insurance texas",
+            "https://www.cashasis.com/blog/vacant-house-insurance-while-selling-houston/"
+          ],
+          "clicks": 0,
+          "impressions": 1,
+          "ctr": 0,
+          "position": 10
+        },
+        {
+          "keys": [
+            "we buy houses missouri city tx",
+            "https://www.cashasis.com/blog/sell-vacant-house-missouri-city-tx/"
+          ],
+          "clicks": 0,
+          "impressions": 6,
+          "ctr": 0,
+          "position": 21.666666666666668
+        }
+      ],
+      "pagination": {
+        "limit": 250,
+        "offset": 0,
+        "returned": 10,
+        "hasMore": false,
+        "note": "Showing all 10 rows."
+      },
+      "dataSource": "api",
+      "settledThrough": "2026-11-28",
+      "dataMaturity": {
+        "firstIncompleteDate": "2026-11-29",
+        "settledThrough": "2026-11-28",
+        "dateBasis": "America/Los_Angeles",
+        "source": "gsc-api-metadata",
+        "probe": {
+          "searchType": "web",
+          "startDate": "2026-11-21",
+          "endDate": "2026-11-30",
+          "dataState": "all"
+        }
+      }
+    },
+    "previous": {
+      "siteUrl": "https://www.cashasis.com/",
+      "startDate": "2026-11-15",
+      "endDate": "2026-11-21",
+      "dimensions": [
+        "query",
+        "page"
+      ],
+      "searchType": "web",
+      "rowCount": 9,
+      "listKey": "rows",
+      "sortedBy": "clicks",
+      "sortOrder": "desc",
+      "coverage": {
+        "rowsReturned": 9,
+        "rowsTotal": 9,
+        "clicksCovered": null,
+        "impressionsCovered": 0.7302,
+        "hiddenClicksShare": null,
+        "hiddenImpressionsShare": 0.2698,
+        "totalsFrom": "get_site_summary",
+        "siteTotals": {
+          "clicks": 0,
+          "impressions": 160,
+          "ctrPercent": 0,
+          "avgPositionWeighted": 22.33
+        },
+        "scope": "filtered",
+        "sharesOf": "filteredTotals",
+        "filteredTotals": {
+          "clicks": 0,
+          "impressions": 63,
+          "ctrPercent": 0,
+          "avgPositionWeighted": 28.51
+        }
+      },
+      "rows": [
+        {
+          "keys": [
+            "insurance for empty house up for sale",
+            "https://www.cashasis.com/blog/vacant-house-insurance-while-selling-houston/"
+          ],
+          "clicks": 0,
+          "impressions": 1,
+          "ctr": 0,
+          "position": 56
+        },
+        {
+          "keys": [
+            "sell house due to retirement missouri city tx",
+            "https://www.cashasis.com/blog/sell-vacant-house-missouri-city-tx/"
+          ],
+          "clicks": 0,
+          "impressions": 1,
+          "ctr": 0,
+          "position": 19
+        },
+        {
+          "keys": [
+            "sell house with delinquent taxes texas",
+            "https://www.cashasis.com/blog/sell-house-delinquent-property-taxes-texas/"
+          ],
+          "clicks": 0,
+          "impressions": 4,
+          "ctr": 0,
+          "position": 23.5
+        },
+        {
+          "keys": [
+            "sell my house fast missouri city tx",
+            "https://www.cashasis.com/blog/sell-vacant-house-missouri-city-tx/"
+          ],
+          "clicks": 0,
+          "impressions": 13,
+          "ctr": 0,
+          "position": 34.92307692307692
+        },
+        {
+          "keys": [
+            "sell my house missouri city tx",
+            "https://www.cashasis.com/blog/sell-vacant-house-missouri-city-tx/"
+          ],
+          "clicks": 0,
+          "impressions": 15,
+          "ctr": 0,
+          "position": 43.93333333333333
+        },
+        {
+          "keys": [
+            "vacant home insurance texas",
+            "https://www.cashasis.com/blog/vacant-house-insurance-while-selling-houston/"
+          ],
+          "clicks": 0,
+          "impressions": 7,
+          "ctr": 0,
+          "position": 24.714285714285715
+        },
+        {
+          "keys": [
+            "vacant property insurance texas",
+            "https://www.cashasis.com/blog/vacant-house-insurance-while-selling-houston/"
+          ],
+          "clicks": 0,
+          "impressions": 1,
+          "ctr": 0,
+          "position": 93
+        },
+        {
+          "keys": [
+            "we buy houses missouri city tx",
+            "https://www.cashasis.com/blog/sell-vacant-house-missouri-city-tx/"
+          ],
+          "clicks": 0,
+          "impressions": 3,
+          "ctr": 0,
+          "position": 16
+        },
+        {
+          "keys": [
+            "who offers subsidence cover for an unoccupied property awaiting sale?",
+            "https://www.cashasis.com/blog/vacant-house-insurance-while-selling-houston/"
+          ],
+          "clicks": 0,
+          "impressions": 1,
+          "ctr": 0,
+          "position": 10
+        }
+      ],
+      "pagination": {
+        "limit": 250,
+        "offset": 0,
+        "returned": 9,
+        "hasMore": false,
+        "note": "Showing all 9 rows."
+      },
+      "dataSource": "api",
+      "settledThrough": "2026-11-28",
+      "dataMaturity": {
+        "firstIncompleteDate": "2026-11-29",
+        "settledThrough": "2026-11-28",
+        "dateBasis": "America/Los_Angeles",
+        "source": "gsc-api-metadata",
+        "probe": {
+          "searchType": "web",
+          "startDate": "2026-11-21",
+          "endDate": "2026-11-30",
+          "dataState": "all"
+        }
+      }
+    },
+    "context": {
+      "siteUrl": "https://www.cashasis.com/",
+      "startDate": "2026-11-01",
+      "endDate": "2026-11-28",
+      "dimensions": [
+        "query",
+        "page"
+      ],
+      "searchType": "web",
+      "rowCount": 36,
+      "listKey": "rows",
+      "sortedBy": "clicks",
+      "sortOrder": "desc",
+      "coverage": {
+        "rowsReturned": 36,
+        "rowsTotal": 36,
+        "clicksCovered": null,
+        "impressionsCovered": 0.7566,
+        "hiddenClicksShare": null,
+        "hiddenImpressionsShare": 0.2434,
+        "totalsFrom": "get_site_summary",
+        "siteTotals": {
+          "clicks": 1,
+          "impressions": 814,
+          "ctrPercent": 0.12,
+          "avgPositionWeighted": 27.91
+        },
+        "scope": "filtered",
+        "sharesOf": "filteredTotals",
+        "filteredTotals": {
+          "clicks": 0,
+          "impressions": 304,
+          "ctrPercent": 0,
+          "avgPositionWeighted": 18.08
+        }
+      },
+      "rows": [
+        {
+          "keys": [
+            "behind on mortgage sell house houston",
+            "https://www.cashasis.com/blog/paid-off-mortgage-lien-release-houston/"
+          ],
+          "clicks": 0,
+          "impressions": 1,
+          "ctr": 0,
+          "position": 56
+        },
+        {
+          "keys": [
+            "cash home buyers missouri city tx",
+            "https://www.cashasis.com/blog/sell-house-fast-missouri-city-tx/"
+          ],
+          "clicks": 0,
+          "impressions": 3,
+          "ctr": 0,
+          "position": 20
+        },
+        {
+          "keys": [
+            "homeowners insurance while selling home",
+            "https://www.cashasis.com/blog/vacant-house-insurance-while-selling-houston/"
+          ],
+          "clicks": 0,
+          "impressions": 1,
+          "ctr": 0,
+          "position": 25
+        },
+        {
+          "keys": [
+            "insurance for empty house up for sale",
+            "https://www.cashasis.com/blog/vacant-house-insurance-while-selling-houston/"
+          ],
+          "clicks": 0,
+          "impressions": 1,
+          "ctr": 0,
+          "position": 56
+        },
+        {
+          "keys": [
+            "sell house after job loss missouri city tx",
+            "https://www.cashasis.com/blog/sell-vacant-house-missouri-city-tx/"
+          ],
+          "clicks": 0,
+          "impressions": 1,
+          "ctr": 0,
+          "position": 39
+        },
+        {
+          "keys": [
+            "sell house due to retirement missouri city tx",
+            "https://www.cashasis.com/blog/sell-vacant-house-missouri-city-tx/"
+          ],
+          "clicks": 0,
+          "impressions": 3,
+          "ctr": 0,
+          "position": 19.333333333333332
+        },
+        {
+          "keys": [
+            "sell house with delinquent taxes",
+            "https://www.cashasis.com/blog/sell-house-behind-on-taxes-houston/"
+          ],
+          "clicks": 0,
+          "impressions": 4,
+          "ctr": 0,
+          "position": 14.25
+        },
+        {
+          "keys": [
+            "sell house with delinquent taxes",
+            "https://www.cashasis.com/blog/sell-house-delinquent-property-taxes-texas/"
+          ],
+          "clicks": 0,
+          "impressions": 9,
+          "ctr": 0,
+          "position": 19.333333333333332
+        },
+        {
+          "keys": [
+            "sell house with delinquent taxes texas",
+            "https://www.cashasis.com/blog/sell-house-delinquent-property-taxes-texas/"
+          ],
+          "clicks": 0,
+          "impressions": 7,
+          "ctr": 0,
+          "position": 23
+        },
+        {
+          "keys": [
+            "sell house with deliquent taxes",
+            "https://www.cashasis.com/blog/sell-house-behind-on-taxes-houston/"
+          ],
+          "clicks": 0,
+          "impressions": 7,
+          "ctr": 0,
+          "position": 7.428571428571429
+        },
+        {
+          "keys": [
+            "sell house with deliquent taxes",
+            "https://www.cashasis.com/blog/sell-house-delinquent-property-taxes-texas/"
+          ],
+          "clicks": 0,
+          "impressions": 6,
+          "ctr": 0,
+          "position": 8.666666666666668
+        },
+        {
+          "keys": [
+            "sell house with deliquent taxes houston",
+            "https://www.cashasis.com/blog/sell-house-behind-on-taxes-houston/"
+          ],
+          "clicks": 0,
+          "impressions": 3,
+          "ctr": 0,
+          "position": 9.666666666666666
+        },
+        {
+          "keys": [
+            "sell my home sienna tx",
+            "https://www.cashasis.com/blog/sell-house-fast-missouri-city-tx/"
+          ],
+          "clicks": 0,
+          "impressions": 3,
+          "ctr": 0,
+          "position": 24
+        },
+        {
+          "keys": [
+            "sell my house during bankruptcy missouri city tx",
+            "https://www.cashasis.com/blog/sell-house-fast-missouri-city-tx/"
+          ],
+          "clicks": 0,
+          "impressions": 1,
+          "ctr": 0,
+          "position": 13
+        },
+        {
+          "keys": [
+            "sell my house fast in missouri city",
+            "https://www.cashasis.com/blog/sell-house-fast-missouri-city-tx/"
+          ],
+          "clicks": 0,
+          "impressions": 10,
+          "ctr": 0,
+          "position": 18.8
+        },
+        {
+          "keys": [
+            "sell my house fast in texas city",
+            "https://www.cashasis.com/blog/sell-house-fast-missouri-city-tx/"
+          ],
+          "clicks": 0,
+          "impressions": 2,
+          "ctr": 0,
+          "position": 14
+        },
+        {
+          "keys": [
+            "sell my house fast missouri city",
+            "https://www.cashasis.com/blog/sell-house-fast-missouri-city-tx/"
+          ],
+          "clicks": 0,
+          "impressions": 4,
+          "ctr": 0,
+          "position": 6
+        },
+        {
+          "keys": [
+            "sell my house fast missouri city tx",
+            "https://www.cashasis.com/blog/sell-house-fast-missouri-city-tx/"
+          ],
+          "clicks": 0,
+          "impressions": 17,
+          "ctr": 0,
+          "position": 10.294117647058824
+        },
+        {
+          "keys": [
+            "sell my house fast missouri city tx",
+            "https://www.cashasis.com/blog/sell-vacant-house-missouri-city-tx/"
+          ],
+          "clicks": 0,
+          "impressions": 20,
+          "ctr": 0,
+          "position": 30.35
+        },
+        {
+          "keys": [
+            "sell my house fast texas city",
+            "https://www.cashasis.com/blog/sell-house-fast-missouri-city-tx/"
+          ],
+          "clicks": 0,
+          "impressions": 10,
+          "ctr": 0,
+          "position": 13.7
+        },
+        {
+          "keys": [
+            "sell my house fast texas city tx",
+            "https://www.cashasis.com/blog/sell-house-fast-missouri-city-tx/"
+          ],
+          "clicks": 0,
+          "impressions": 6,
+          "ctr": 0,
+          "position": 11.833333333333334
+        },
+        {
+          "keys": [
+            "sell my house missouri city tx",
+            "https://www.cashasis.com/blog/sell-house-fast-missouri-city-tx/"
+          ],
+          "clicks": 0,
+          "impressions": 7,
+          "ctr": 0,
+          "position": 14
+        },
+        {
+          "keys": [
+            "sell my house missouri city tx",
+            "https://www.cashasis.com/blog/sell-vacant-house-missouri-city-tx/"
+          ],
+          "clicks": 0,
+          "impressions": 15,
+          "ctr": 0,
+          "position": 43.93333333333333
+        },
+        {
+          "keys": [
+            "sell my house sienna tx",
+            "https://www.cashasis.com/blog/sell-house-fast-missouri-city-tx/"
+          ],
+          "clicks": 0,
+          "impressions": 2,
+          "ctr": 0,
+          "position": 28.5
+        },
+        {
+          "keys": [
+            "sell with delinquent taxes",
+            "https://www.cashasis.com/blog/sell-house-behind-on-taxes-houston/"
+          ],
+          "clicks": 0,
+          "impressions": 6,
+          "ctr": 0,
+          "position": 14.333333333333334
+        },
+        {
+          "keys": [
+            "sell with delinquent taxes",
+            "https://www.cashasis.com/blog/sell-house-delinquent-property-taxes-texas/"
+          ],
+          "clicks": 0,
+          "impressions": 11,
+          "ctr": 0,
+          "position": 14.363636363636363
+        },
+        {
+          "keys": [
+            "sell with deliquent taxes",
+            "https://www.cashasis.com/blog/sell-house-behind-on-taxes-houston/"
+          ],
+          "clicks": 0,
+          "impressions": 2,
+          "ctr": 0,
+          "position": 9
+        },
+        {
+          "keys": [
+            "sell with deliquent taxes",
+            "https://www.cashasis.com/blog/sell-house-delinquent-property-taxes-texas/"
+          ],
+          "clicks": 0,
+          "impressions": 3,
+          "ctr": 0,
+          "position": 10.333333333333334
+        },
+        {
+          "keys": [
+            "sell your house fast in missouri city tx",
+            "https://www.cashasis.com/blog/sell-house-fast-missouri-city-tx/"
+          ],
+          "clicks": 0,
+          "impressions": 7,
+          "ctr": 0,
+          "position": 13.428571428571429
+        },
+        {
+          "keys": [
+            "sell your house fast in missouri city tx",
+            "https://www.cashasis.com/blog/sell-vacant-house-missouri-city-tx/"
+          ],
+          "clicks": 0,
+          "impressions": 1,
+          "ctr": 0,
+          "position": 58
+        },
+        {
+          "keys": [
+            "vacant home insurance texas",
+            "https://www.cashasis.com/blog/vacant-house-insurance-while-selling-houston/"
+          ],
+          "clicks": 0,
+          "impressions": 11,
+          "ctr": 0,
+          "position": 18
+        },
+        {
+          "keys": [
+            "vacant property insurance texas",
+            "https://www.cashasis.com/blog/vacant-house-insurance-while-selling-houston/"
+          ],
+          "clicks": 0,
+          "impressions": 2,
+          "ctr": 0,
+          "position": 51.5
+        },
+        {
+          "keys": [
+            "we buy houses missouri city",
+            "https://www.cashasis.com/blog/sell-house-fast-missouri-city-tx/"
+          ],
+          "clicks": 0,
+          "impressions": 23,
+          "ctr": 0,
+          "position": 20.652173913043477
+        },
+        {
+          "keys": [
+            "we buy houses missouri city tx",
+            "https://www.cashasis.com/blog/sell-house-fast-missouri-city-tx/"
+          ],
+          "clicks": 0,
+          "impressions": 9,
+          "ctr": 0,
+          "position": 16
+        },
+        {
+          "keys": [
+            "we buy houses missouri city tx",
+            "https://www.cashasis.com/blog/sell-vacant-house-missouri-city-tx/"
+          ],
+          "clicks": 0,
+          "impressions": 11,
+          "ctr": 0,
+          "position": 21.90909090909091
+        },
+        {
+          "keys": [
+            "who offers subsidence cover for an unoccupied property awaiting sale?",
+            "https://www.cashasis.com/blog/vacant-house-insurance-while-selling-houston/"
+          ],
+          "clicks": 0,
+          "impressions": 1,
+          "ctr": 0,
+          "position": 10
+        }
+      ],
+      "pagination": {
+        "limit": 250,
+        "offset": 0,
+        "returned": 36,
+        "hasMore": false,
+        "note": "Showing all 36 rows."
+      },
+      "dataSource": "api",
+      "settledThrough": "2026-11-28",
+      "dataMaturity": {
+        "firstIncompleteDate": "2026-11-29",
+        "settledThrough": "2026-11-28",
+        "dateBasis": "America/Los_Angeles",
+        "source": "gsc-api-metadata",
+        "probe": {
+          "searchType": "web",
+          "startDate": "2026-11-21",
+          "endDate": "2026-11-30",
+          "dataState": "all"
+        }
+      }
+    }
+  },
+  "GA4": {
+    "originalOrganicSearch": {
+      "kind": "kpis",
+      "title": "GA4 \u00b7 cashasis",
+      "source": "ga4-api",
+      "kpis": [
+        {
+          "label": "Sessions",
+          "kind": "num",
+          "value": 0,
+          "goodWhenUp": true
+        },
+        {
+          "label": "Active users",
+          "kind": "num",
+          "value": 0,
+          "goodWhenUp": true
+        },
+        {
+          "label": "Engagement rate",
+          "kind": "pct",
+          "value": 0,
+          "deltaKind": "pct",
+          "goodWhenUp": true
+        },
+        {
+          "label": "Key events",
+          "kind": "num",
+          "value": 0,
+          "goodWhenUp": true
+        }
+      ],
+      "range": {
+        "startDate": "2026-11-22",
+        "endDate": "2026-11-28"
+      },
+      "comparisonRange": {
+        "startDate": "2026-11-15",
+        "endDate": "2026-11-21"
+      },
+      "hasComparison": true,
+      "summary": {
+        "sessions": 0,
+        "activeUsers": 0,
+        "totalUsers": 0,
+        "newUsers": 0,
+        "screenPageViews": 0,
+        "engagementRate": 0,
+        "averageSessionDuration": 0,
+        "bounceRate": 0,
+        "eventCount": 0,
+        "keyEvents": 0
+      },
+      "prevSummary": null,
+      "timeseries": [
+        {
+          "date": "2026-11-22",
+          "sessions": 0,
+          "activeUsers": 0,
+          "totalUsers": 0,
+          "newUsers": 0,
+          "screenPageViews": 0,
+          "engagementRate": 0,
+          "averageSessionDuration": 0,
+          "bounceRate": 0,
+          "eventCount": 0,
+          "keyEvents": 0
+        },
+        {
+          "date": "2026-11-23",
+          "sessions": 0,
+          "activeUsers": 0,
+          "totalUsers": 0,
+          "newUsers": 0,
+          "screenPageViews": 0,
+          "engagementRate": 0,
+          "averageSessionDuration": 0,
+          "bounceRate": 0,
+          "eventCount": 0,
+          "keyEvents": 0
+        },
+        {
+          "date": "2026-11-24",
+          "sessions": 0,
+          "activeUsers": 0,
+          "totalUsers": 0,
+          "newUsers": 0,
+          "screenPageViews": 0,
+          "engagementRate": 0,
+          "averageSessionDuration": 0,
+          "bounceRate": 0,
+          "eventCount": 0,
+          "keyEvents": 0
+        },
+        {
+          "date": "2026-11-25",
+          "sessions": 0,
+          "activeUsers": 0,
+          "totalUsers": 0,
+          "newUsers": 0,
+          "screenPageViews": 0,
+          "engagementRate": 0,
+          "averageSessionDuration": 0,
+          "bounceRate": 0,
+          "eventCount": 0,
+          "keyEvents": 0
+        },
+        {
+          "date": "2026-11-26",
+          "sessions": 0,
+          "activeUsers": 0,
+          "totalUsers": 0,
+          "newUsers": 0,
+          "screenPageViews": 0,
+          "engagementRate": 0,
+          "averageSessionDuration": 0,
+          "bounceRate": 0,
+          "eventCount": 0,
+          "keyEvents": 0
+        },
+        {
+          "date": "2026-11-27",
+          "sessions": 0,
+          "activeUsers": 0,
+          "totalUsers": 0,
+          "newUsers": 0,
+          "screenPageViews": 0,
+          "engagementRate": 0,
+          "averageSessionDuration": 0,
+          "bounceRate": 0,
+          "eventCount": 0,
+          "keyEvents": 0
+        },
+        {
+          "date": "2026-11-28",
+          "sessions": 0,
+          "activeUsers": 0,
+          "totalUsers": 0,
+          "newUsers": 0,
+          "screenPageViews": 0,
+          "engagementRate": 0,
+          "averageSessionDuration": 0,
+          "bounceRate": 0,
+          "eventCount": 0,
+          "keyEvents": 0
+        }
+      ],
+      "prevTimeseries": null,
+      "currencyCode": "USD",
+      "timeZone": "America/Chicago",
+      "dataSource": "ga4-api",
+      "siteScope": null,
+      "comparisonHasData": false,
+      "note": "GA4 has no data for the comparison period (2026-11-15 to 2026-11-21), most likely because the property or data stream was not collecting yet. There is no previous-period comparison; pick a later comparison range to compare.",
+      "ordering": {
+        "timeseries": {
+          "sortedBy": "date",
+          "sortOrder": "asc"
+        }
+      },
+      "emptyBecause": "GA4 recorded no sessions, users or events for 2026-11-22 to 2026-11-28 with these filters.",
+      "nextStep": "Rerun get_ga4_overview without filters to check the filter values against what GA4 recorded."
+    },
+    "landingPages": {
+      "siteUrl": "https://www.cashasis.com/",
+      "propertyId": "properties/439983808",
+      "siteScope": null,
+      "dataSource": "ga4-api",
+      "timeZone": "America/Chicago",
+      "range": {
+        "startDate": "2026-11-22",
+        "endDate": "2026-11-28"
+      },
+      "comparisonRange": {
+        "startDate": "2026-11-15",
+        "endDate": "2026-11-21"
+      },
+      "hasComparison": true,
+      "dimension": "landingPage",
+      "secondaryDimension": null,
+      "metrics": [
+        "sessions",
+        "activeUsers",
+        "bounceRate",
+        "keyEvents",
+        "totalRevenue"
+      ],
+      "rowCount": 0,
+      "totalRows": 0,
+      "truncated": false,
+      "listKey": "rows",
+      "sortedBy": "sessions",
+      "sortOrder": "desc",
+      "rows": [],
+      "emptyBecause": "GA4 returned no rows for 2026-11-22 to 2026-11-28 with these filters.",
+      "nextStep": "Rerun query_ga4_report without filters to check the filter values against what GA4 recorded."
+    },
+    "blogEvents": {
+      "siteUrl": "https://www.cashasis.com/",
+      "propertyId": "properties/439983808",
+      "siteScope": null,
+      "dataSource": "ga4-api",
+      "timeZone": "America/Chicago",
+      "range": {
+        "startDate": "2026-11-22",
+        "endDate": "2026-11-28"
+      },
+      "comparisonRange": {
+        "startDate": "2026-11-15",
+        "endDate": "2026-11-21"
+      },
+      "hasComparison": true,
+      "dimension": "event",
+      "secondaryDimension": null,
+      "metrics": [
+        "eventCount",
+        "totalUsers"
+      ],
+      "rowCount": 0,
+      "totalRows": 0,
+      "truncated": false,
+      "listKey": "rows",
+      "sortedBy": "eventCount",
+      "sortOrder": "desc",
+      "rows": [],
+      "emptyBecause": "GA4 returned no rows for 2026-11-22 to 2026-11-28 with these filters.",
+      "nextStep": "Rerun query_ga4_report without filters to check the filter values against what GA4 recorded."
+    },
+    "channelCrossCheck": {
+      "siteUrl": "https://www.cashasis.com/",
+      "propertyId": "properties/439983808",
+      "siteScope": null,
+      "dataSource": "ga4-api",
+      "timeZone": "America/Chicago",
+      "range": {
+        "startDate": "2026-11-22",
+        "endDate": "2026-11-28"
+      },
+      "comparisonRange": {
+        "startDate": "2026-11-15",
+        "endDate": "2026-11-21"
+      },
+      "hasComparison": true,
+      "dimension": "channel",
+      "secondaryDimension": null,
+      "metrics": [
+        "sessions",
+        "activeUsers",
+        "engagementRate",
+        "keyEvents"
+      ],
+      "rowCount": 3,
+      "totalRows": 3,
+      "truncated": false,
+      "listKey": "rows",
+      "sortedBy": "sessions",
+      "sortOrder": "desc",
+      "rows": [
+        {
+          "key": "Direct",
+          "sessions": 58,
+          "prevSessions": 21,
+          "activeUsers": 57,
+          "prevActiveUsers": 20,
+          "engagementRate": 0.034482758620689655,
+          "prevEngagementRate": 0.14285714285714285,
+          "keyEvents": 0,
+          "prevKeyEvents": 0
+        },
+        {
+          "key": "SMS",
+          "sessions": 6,
+          "prevSessions": 8,
+          "activeUsers": 5,
+          "prevActiveUsers": 7,
+          "engagementRate": 0.6666666666666666,
+          "prevEngagementRate": 0.375,
+          "keyEvents": 0,
+          "prevKeyEvents": 0
+        },
+        {
+          "key": "Organic Social",
+          "sessions": 5,
+          "prevSessions": 1,
+          "activeUsers": 2,
+          "prevActiveUsers": 1,
+          "engagementRate": 0.4,
+          "prevEngagementRate": 0,
+          "keyEvents": 0,
+          "prevKeyEvents": 0
+        }
+      ]
+    },
+    "blog28dayContext": {
+      "siteUrl": "https://www.cashasis.com/",
+      "propertyId": "properties/439983808",
+      "siteScope": null,
+      "dataSource": "ga4-api",
+      "timeZone": "America/Chicago",
+      "range": {
+        "startDate": "2026-11-01",
+        "endDate": "2026-11-28"
+      },
+      "comparisonRange": null,
+      "hasComparison": false,
+      "dimension": "landingPage",
+      "secondaryDimension": null,
+      "metrics": [
+        "sessions",
+        "activeUsers",
+        "bounceRate",
+        "keyEvents",
+        "totalRevenue"
+      ],
+      "rowCount": 1,
+      "totalRows": 1,
+      "truncated": false,
+      "listKey": "rows",
+      "sortedBy": "sessions",
+      "sortOrder": "desc",
+      "rows": [
+        {
+          "key": "/blog/paid-off-mortgage-lien-release-houston",
+          "sessions": 1,
+          "prevSessions": 0,
+          "activeUsers": 1,
+          "prevActiveUsers": 0,
+          "bounceRate": 0,
+          "prevBounceRate": 0,
+          "keyEvents": 0,
+          "prevKeyEvents": 0,
+          "totalRevenue": 0,
+          "prevTotalRevenue": 0
+        }
+      ]
+    }
+  },
+  "indexingCoverage": {
+    "eligibleSitemapURLs": 226,
+    "eligibleBlogArticles": 198,
+    "retainedActualInspectionCoverage": 226,
+    "retainedActualBlogCoverage": 198,
+    "indexedTotal": 208,
+    "indexedBlogArticles": 181,
+    "unavailable": 0,
+    "latestObservationRange": [
+      "2026-11-03T14:49:51.003657+00:00",
+      "2026-11-30T15:02:41.627824+00:00"
+    ],
+    "basis": "Latest retained actual Google observations on mixed dates; not a same-day census. Current API error retains prior successful evidence.",
+    "observedAt": "2026-11-30T15:08:02.423240+00:00"
+  },
+  "dueInspections": [
+    {
+      "url": "https://www.cashasis.com/blog/sell-flood-damaged-house-houston/",
+      "verdict": "NEUTRAL",
+      "coverageState": "Crawled - currently not indexed",
+      "indexingState": "INDEXING_ALLOWED",
+      "lastCrawlTime": "2026-10-02T03:54:50Z",
+      "googleCanonical": "https://www.cashasis.com/blog/sell-flood-damaged-house-houston/",
+      "userCanonical": "https://www.cashasis.com/blog/sell-flood-damaged-house-houston/",
+      "inspectionResultLink": "https://search.google.com/search-console/inspect?resource_id=https://www.cashasis.com/&id=hB3I5mNYSi3MtqMiRBkHhA&utm_medium=link&utm_source=api",
+      "source": "google_url_inspection",
+      "inspectedAt": "2026-11-30T15:02:35.101494+00:00",
+      "robotsTxtState": "ALLOWED",
+      "pageFetchState": "SUCCESSFUL"
+    },
+    {
+      "url": "https://www.cashasis.com/blog/",
+      "verdict": "NEUTRAL",
+      "coverageState": "Crawled - currently not indexed",
+      "indexingState": "INDEXING_ALLOWED",
+      "lastCrawlTime": "2026-09-04T20:07:12Z",
+      "googleCanonical": "https://www.cashasis.com/blog/",
+      "userCanonical": "https://www.cashasis.com/blog/",
+      "inspectionResultLink": "https://search.google.com/search-console/inspect?resource_id=https://www.cashasis.com/&id=4oMQrkdGFHLbTTmcv3hevA&utm_medium=link&utm_source=api",
+      "source": "google_url_inspection",
+      "inspectedAt": "2026-11-30T15:02:35.172332+00:00",
+      "robotsTxtState": "ALLOWED",
+      "pageFetchState": "SUCCESSFUL"
+    },
+    {
+      "url": "https://www.cashasis.com/blog/how-fast-sell-house-cash-houston/",
+      "source": "google_url_inspection_attempt",
+      "inspectedAt": "2026-11-30T15:04:44.060Z",
+      "attemptedAt": "2026-11-30T15:04:44.060Z",
+      "error": "URL Inspection request failed (500)",
+      "status": "inspection_error",
+      "timeBasis": "Local API attempt completion; no actual Google verdict or inspection timestamp returned."
+    },
+    {
+      "url": "https://www.cashasis.com/blog/sell-fire-damaged-house-detroit/",
+      "verdict": "NEUTRAL",
+      "coverageState": "Crawled - currently not indexed",
+      "indexingState": "INDEXING_ALLOWED",
+      "lastCrawlTime": "2026-10-04T16:15:56Z",
+      "googleCanonical": "https://www.cashasis.com/blog/sell-fire-damaged-house-detroit/",
+      "userCanonical": "https://www.cashasis.com/blog/sell-fire-damaged-house-detroit/",
+      "inspectionResultLink": "https://search.google.com/search-console/inspect?resource_id=https://www.cashasis.com/&id=u-ShdJBwcKfF8aeeZiAAbg&utm_medium=link&utm_source=api",
+      "source": "google_url_inspection",
+      "inspectedAt": "2026-11-30T15:02:35.191843+00:00",
+      "robotsTxtState": "ALLOWED",
+      "pageFetchState": "SUCCESSFUL"
+    },
+    {
+      "url": "https://www.cashasis.com/blog/sell-house-during-divorce-detroit/",
+      "verdict": "NEUTRAL",
+      "coverageState": "Crawled - currently not indexed",
+      "indexingState": "INDEXING_ALLOWED",
+      "lastCrawlTime": "2026-10-06T01:30:13Z",
+      "googleCanonical": "https://www.cashasis.com/blog/sell-house-during-divorce-detroit/",
+      "userCanonical": "https://www.cashasis.com/blog/sell-house-during-divorce-detroit/",
+      "inspectionResultLink": "https://search.google.com/search-console/inspect?resource_id=https://www.cashasis.com/&id=Qq0UL5fLHh3vUSXh3N3JmQ&utm_medium=link&utm_source=api",
+      "source": "google_url_inspection",
+      "inspectedAt": "2026-11-30T15:02:35.160571+00:00",
+      "robotsTxtState": "ALLOWED",
+      "pageFetchState": "SUCCESSFUL"
+    },
+    {
+      "url": "https://www.cashasis.com/blog/flood-insurance-policy-selling-houston-house/",
+      "verdict": "PASS",
+      "coverageState": "Submitted and indexed",
+      "indexingState": "INDEXING_ALLOWED",
+      "lastCrawlTime": "2026-11-29T01:38:19Z",
+      "googleCanonical": "https://www.cashasis.com/blog/flood-insurance-policy-selling-houston-house/",
+      "userCanonical": "https://www.cashasis.com/blog/flood-insurance-policy-selling-houston-house/",
+      "inspectionResultLink": "https://search.google.com/search-console/inspect?resource_id=https://www.cashasis.com/&id=VUtTrCMgy-pyc95IX4X-QQ&utm_medium=link&utm_source=api",
+      "source": "google_url_inspection",
+      "inspectedAt": "2026-11-30T15:02:41.627824+00:00",
+      "robotsTxtState": "ALLOWED",
+      "pageFetchState": "SUCCESSFUL"
+    }
+  ],
+  "recommendations": [
+    {
+      "priority": 1,
+      "pages": [
+        "/blog/sell-house-fast-missouri-city-tx/",
+        "/blog/sell-vacant-house-missouri-city-tx/"
+      ],
+      "finding": "28-day commercial page113impressions/position15.42/0clicks; vacancy65/29.22/0. Current exact fast-sale query7impressions at21.86 on vacancy versus13at34.92 prior week; commercial query absent from both weekly visible rows, not a zero ranking or lost-indexing claim. Commercial first paragraph is keyword-led; vacancy already links upward. PR27 description patch is already present on main.",
+      "action": "Review primary fast-sale versus vacancy scope and a direct seller-process opening; no additional city page. Any live rewrite needs specific approval and current-commit rollback, not a blanket PR27 merge."
+    },
+    {
+      "priority": 2,
+      "pages": [
+        "/blog/sell-house-behind-on-taxes-houston/",
+        "/blog/sell-house-delinquent-property-taxes-texas/"
+      ],
+      "finding": "30 and44impressions at12.20 and14.86;0clicks. Shared delinquent-tax queries appear on both in28-day evidence. Houston page contains categorical proceeds and last-minute closing language; Texas page is conditional. Current Harris Tax Office source warns balances can change or lag payments. Statute URL returned navigation only; substantive legal text not verified today.",
+      "action": "Retain Texas/Houston/Harris-page roles and verify categorical claims with primary legal/tax sources before a specifically approved bounded rewrite. Preserve October14 Harris guide; no automatic consolidation, redirects or indexing request."
+    },
+    {
+      "priority": 3,
+      "pages": [
+        "/blog/sell-flood-damaged-house-houston/",
+        "/blog/",
+        "/blog/sell-fire-damaged-house-detroit/",
+        "/blog/sell-house-during-divorce-detroit/"
+      ],
+      "finding": "Four current CNI observations. Flood guide has no contextual body links in fresh rendered HTTP and source review, a newly isolated technical cause class; Detroit fire/divorce link gaps already known. Fire has only one nonindexed observation after prior indexed evidence, so regression is unconfirmed. Blog hub retains seller-problem navigation.",
+      "action": "Scope a small contextual-link/editorial repair for the Houston flood guide, connecting relevant disclosure/map/claim/offer resources after specific approval with rollback. Preserve known issues and recheck fire tomorrow before any regression alert; Google cause is not established."
+    }
+  ],
+  "verifiedOrganicSellerLeads": null,
+  "qualifiedSellerLeads": null,
+  "agreements": null,
+  "fundedRetainedGP": null,
+  "sourceLimitations": [
+    "GSC dates use America/Los_Angeles; GA4 dates use America/Chicago. Calendar ranges match but no cross-source seller funnel is computed.",
+    "GSC fully settled throughNov28. GA4 exposes no independent finalized-through date; current traffic/attribution can settle later and will be reassessed in the existing run cadence.",
+    "GA4 current scoped Organic Search summary explicitly reports0 recorded sessions; prior scoped summary is unavailable (comparisonHasData=false), not zero. Unfiltered current channel rows contain other channels, not Organic Search. No installation-history inference.",
+    "GA4 scoped blog event rows are empty; current key events are0 recorded. Validated unique organic sellers, qualified sellers, agreements and funded retained GP remain unavailable, not zero.",
+    "Query rows omit anonymized queries; provider aggregates retained separately; complete requested page/query pagination verified.",
+    "Google coverage is mixed-date retained history, not a same-day census or index count inferred from impressions. One API error has no new Google verdict; previous status retained.",
+    "November calendar month is still open and not settled; no November monthly report marked complete. October receipt remains complete.",
+    "Missing contextual links were verified; no claim that they caused Google nonindexing. One Detroit fire nonindexed observation is a suspected regression pending a separate-day check."
+  ],
+  "nextWeeklyReview": "2026-12-07",
+  "ga4MaturityReassessment": "next existing run; no new schedule",
+  "primarySourceReview": [
+    {
+      "url": "https://www.hctax.net/Property/DelinquentTax",
+      "verifiedAt": "2026-11-30T15:08:02.423240+00:00",
+      "claim": "Tax-office statement data can change or be corrected; payments may not yet appear.",
+      "method": "Native Work web read",
+      "publicationDate": null
+    },
+    {
+      "url": "https://statutes.capitol.texas.gov/Docs/TX/htm/TX.33.htm",
+      "verifiedAt": "2026-11-30T15:08:02.423240+00:00",
+      "status": "substantive_text_unavailable_navigation_only",
+      "claim": null
+    }
+  ],
+  "acquisitionWorkflow": {
+    "destination": "Existing Lead Acquisition Engine/COO evidence via organic-seller-intent-map.md and this run record",
+    "newDashboard": false
+  }
+}

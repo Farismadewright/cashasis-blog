@@ -339,26 +339,56 @@
   "searchConsoleMonitoring": {
     "source": "google_url_inspection",
     "url": "https://www.cashasis.com/blog/flood-insurance-policy-selling-houston-house/",
-    "status": "actual_observation_below",
-    "nextReview": "2026-11-30",
+    "status": "indexed_actual_google_observation",
+    "nextReview": "2026-12-28",
     "eligibilitySeparateFromGoogle": true,
     "latest": {
-      "siteUrl": "https://www.cashasis.com/",
-      "inspectionUrl": "https://www.cashasis.com/blog/flood-insurance-policy-selling-houston-house/",
-      "verdict": "NEUTRAL",
-      "coverageState": "URL is unknown to Google",
-      "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
-      "indexingState": "INDEXING_STATE_UNSPECIFIED",
-      "lastCrawlTime": null,
-      "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED",
-      "referringUrls": [],
-      "googleCanonical": null,
-      "userCanonical": null,
-      "inspectionResultLink": "https://search.google.com/search-console/inspect?resource_id=https://www.cashasis.com/&id=GcjfmzHuypBn0JTeGHUfbA&utm_medium=link&utm_source=api",
       "url": "https://www.cashasis.com/blog/flood-insurance-policy-selling-houston-house/",
+      "verdict": "PASS",
+      "coverageState": "Submitted and indexed",
+      "indexingState": "INDEXING_ALLOWED",
+      "lastCrawlTime": "2026-11-29T01:38:19Z",
+      "googleCanonical": "https://www.cashasis.com/blog/flood-insurance-policy-selling-houston-house/",
+      "userCanonical": "https://www.cashasis.com/blog/flood-insurance-policy-selling-houston-house/",
+      "inspectionResultLink": "https://search.google.com/search-console/inspect?resource_id=https://www.cashasis.com/&id=VUtTrCMgy-pyc95IX4X-QQ&utm_medium=link&utm_source=api",
       "source": "google_url_inspection",
-      "inspectedAt": "2026-11-27T14:36:21.941696+00:00"
-    }
+      "inspectedAt": "2026-11-30T15:02:41.627824+00:00",
+      "robotsTxtState": "ALLOWED",
+      "pageFetchState": "SUCCESSFUL"
+    },
+    "history": [
+      {
+        "siteUrl": "https://www.cashasis.com/",
+        "inspectionUrl": "https://www.cashasis.com/blog/flood-insurance-policy-selling-houston-house/",
+        "verdict": "NEUTRAL",
+        "coverageState": "URL is unknown to Google",
+        "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
+        "indexingState": "INDEXING_STATE_UNSPECIFIED",
+        "lastCrawlTime": null,
+        "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED",
+        "referringUrls": [],
+        "googleCanonical": null,
+        "userCanonical": null,
+        "inspectionResultLink": "https://search.google.com/search-console/inspect?resource_id=https://www.cashasis.com/&id=GcjfmzHuypBn0JTeGHUfbA&utm_medium=link&utm_source=api",
+        "url": "https://www.cashasis.com/blog/flood-insurance-policy-selling-houston-house/",
+        "source": "google_url_inspection",
+        "inspectedAt": "2026-11-27T14:36:21.941696+00:00"
+      },
+      {
+        "url": "https://www.cashasis.com/blog/flood-insurance-policy-selling-houston-house/",
+        "verdict": "PASS",
+        "coverageState": "Submitted and indexed",
+        "indexingState": "INDEXING_ALLOWED",
+        "lastCrawlTime": "2026-11-29T01:38:19Z",
+        "googleCanonical": "https://www.cashasis.com/blog/flood-insurance-policy-selling-houston-house/",
+        "userCanonical": "https://www.cashasis.com/blog/flood-insurance-policy-selling-houston-house/",
+        "inspectionResultLink": "https://search.google.com/search-console/inspect?resource_id=https://www.cashasis.com/&id=VUtTrCMgy-pyc95IX4X-QQ&utm_medium=link&utm_source=api",
+        "source": "google_url_inspection",
+        "inspectedAt": "2026-11-30T15:02:41.627824+00:00",
+        "robotsTxtState": "ALLOWED",
+        "pageFetchState": "SUCCESSFUL"
+      }
+    ]
   },
   "GA4Measurement": {
     "status": "not_yet_measurable",
@@ -368,20 +398,17 @@
     "reason": "New page has no settled article window; raw events are not distinct sellers."
   },
   "googleInspection": {
-    "siteUrl": "https://www.cashasis.com/",
-    "inspectionUrl": "https://www.cashasis.com/blog/flood-insurance-policy-selling-houston-house/",
-    "verdict": "NEUTRAL",
-    "coverageState": "URL is unknown to Google",
-    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
-    "indexingState": "INDEXING_STATE_UNSPECIFIED",
-    "lastCrawlTime": null,
-    "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED",
-    "referringUrls": [],
-    "googleCanonical": null,
-    "userCanonical": null,
-    "inspectionResultLink": "https://search.google.com/search-console/inspect?resource_id=https://www.cashasis.com/&id=GcjfmzHuypBn0JTeGHUfbA&utm_medium=link&utm_source=api",
     "url": "https://www.cashasis.com/blog/flood-insurance-policy-selling-houston-house/",
+    "verdict": "PASS",
+    "coverageState": "Submitted and indexed",
+    "indexingState": "INDEXING_ALLOWED",
+    "lastCrawlTime": "2026-11-29T01:38:19Z",
+    "googleCanonical": "https://www.cashasis.com/blog/flood-insurance-policy-selling-houston-house/",
+    "userCanonical": "https://www.cashasis.com/blog/flood-insurance-policy-selling-houston-house/",
+    "inspectionResultLink": "https://search.google.com/search-console/inspect?resource_id=https://www.cashasis.com/&id=VUtTrCMgy-pyc95IX4X-QQ&utm_medium=link&utm_source=api",
     "source": "google_url_inspection",
-    "inspectedAt": "2026-11-27T14:36:21.941696+00:00"
+    "inspectedAt": "2026-11-30T15:02:41.627824+00:00",
+    "robotsTxtState": "ALLOWED",
+    "pageFetchState": "SUCCESSFUL"
   }
 }

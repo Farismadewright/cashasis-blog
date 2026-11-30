@@ -1,0 +1,45 @@
+{
+  "runId": "native-daily-20261130T150047Z",
+  "fence": 54,
+  "day": "2026-11-30",
+  "published": 0,
+  "held": 3,
+  "candidates": [
+    {
+      "slug": "missouri-city-fast-cash-sale-no-repairs",
+      "intentKey": "missouri-city-fast-cash-sale-no-repairs-variant-review",
+      "question": "Can I sell a Missouri City house quickly without repairs?",
+      "status": "HOLD",
+      "gate": "originality",
+      "nearestOverlap": "/blog/sell-house-fast-missouri-city-tx/",
+      "reason": "Commercial page already gives current-condition review, seller inputs, county context and written timing limits. Vacancy page overlaps broad fast-sale queries. No distinct new answer; prioritize primary/supporting-page roles.",
+      "generationStarted": false,
+      "reservationRequired": false,
+      "reviewedAt": "2026-11-30T15:08:02.423240+00:00"
+    },
+    {
+      "slug": "mortgage-paid-no-release-record-houston",
+      "intentKey": "mortgage-paid-no-release-record-houston-variant-review",
+      "question": "My mortgage is paid but no release is found: what should I bring?",
+      "status": "HOLD",
+      "gate": "originality",
+      "nearestOverlap": "/blog/paid-off-mortgage-lien-release-houston/",
+      "reason": "Dedicated existing guide already separates paid balance from recorded release, provides a document packet and county-search limitations. New missing-release wording would duplicate that decision.",
+      "generationStarted": false,
+      "reservationRequired": false,
+      "reviewedAt": "2026-11-30T15:08:02.423240+00:00"
+    },
+    {
+      "slug": "transfer-home-warranty-buyer-houston",
+      "intentKey": "transfer-home-warranty-buyer-houston-variant-review",
+      "question": "Can I transfer my existing home warranty to the buyer?",
+      "status": "HOLD",
+      "gate": "originality",
+      "nearestOverlap": "/blog/home-warranty-plan-selling-houston-house/",
+      "reason": "Existing service-plan article already requires actual provider/contract ownership-change review and distinguishes transfer, cancellation and pending repairs; no separate transfer-only article warranted.",
+      "generationStarted": false,
+      "reservationRequired": false,
+      "reviewedAt": "2026-11-30T15:08:02.423240+00:00"
+    }
+  ]
+}
