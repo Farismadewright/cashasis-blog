@@ -3,8 +3,9 @@
     "runId": "native-daily-20261130T150047Z",
     "fence": 54,
     "issuedAt": "2026-11-30T15:00:47.152Z",
-    "expiresAt": "2026-11-30T17:00:47.152Z",
-    "released": false
+    "expiresAt": "2026-11-30T15:10:27.987Z",
+    "released": true,
+    "releasedAt": "2026-11-30T15:10:27.987Z"
   },
   "ledger": [
     {
@@ -1539,24 +1540,32 @@
   ],
   "externalApiSpendLimitUSD": 0,
   "lastRun": {
-    "runId": "native-daily-20261129T143511Z",
-    "fence": 53,
-    "day": "2026-11-29",
+    "runId": "native-daily-20261130T150047Z",
+    "fence": 54,
+    "day": "2026-11-30",
     "status": "completed",
     "published": 0,
     "held": 3,
     "articles": [],
-    "record": "automation/blog-publisher/runs/2026-11-29.json",
-    "evidenceCommit": "769ac8d11f4059b8255b8501ca68b22af0693fee",
-    "monitoringCommit": "af0e97c123da8577d0ebf027c9f7cae6373814cb",
-    "actualGoogleInspections": 1,
-    "successfulGoogleResults": 1,
-    "weeklyReviewDue": false,
+    "record": "automation/blog-publisher/runs/2026-11-30.json",
+    "evidenceCommit": "759ab91d55265212eafb1cb8db8afe72ee8c8fe3",
+    "monitoringCommit": "6846f66e8bcd4181265f695414edc3398cc79f00",
+    "actualGoogleInspections": 6,
+    "successfulGoogleResults": 5,
+    "inspectionErrors": 1,
+    "weeklyReviewDue": true,
+    "weeklyReviewRecord": "automation/blog-publisher/runs/2026-W49-weekly.json",
+    "weeklyDeliveryStatus": "pending_owner_response",
     "monthlyReviewDue": false,
-    "newAlerts": 0,
+    "newAlerts": 1,
     "externalPaidApiSpendUSD": 0,
-    "completedAt": "2026-11-29T14:39:29.259Z",
-    "notification": "suppressed_unchanged_editorial_holds"
+    "completedAt": "2026-11-30T15:10:27.987Z",
+    "notification": "weekly_review_and_new_flood_link_gap",
+    "bookkeepingProduction": {
+      "commit": "759ab91d55265212eafb1cb8db8afe72ee8c8fe3",
+      "deployId": "6b0d91a1b49f320f0f684922",
+      "state": "ready"
+    }
   },
   "lastRecovery": {
     "runId": "publisher-reauth-recovery-20261015T135937094Z",
@@ -1865,6 +1874,57 @@
       "fence": 53,
       "neverReserved": true,
       "evidenceCommit": "769ac8d11f4059b8255b8501ca68b22af0693fee"
+    },
+    {
+      "slug": "missouri-city-fast-cash-sale-no-repairs",
+      "intentKey": "missouri-city-fast-cash-sale-no-repairs-variant-review",
+      "question": "Can I sell a Missouri City house quickly without repairs?",
+      "status": "held",
+      "gate": "originality",
+      "nearestOverlap": "/blog/sell-house-fast-missouri-city-tx/",
+      "reason": "Commercial page already gives current-condition review, seller inputs, county context and written timing limits. Vacancy page overlaps broad fast-sale queries. No distinct new answer; prioritize primary/supporting-page roles.",
+      "generationStarted": false,
+      "reservationRequired": false,
+      "reviewedAt": "2026-11-30T15:08:02.423240+00:00",
+      "day": "2026-11-30",
+      "runId": "native-daily-20261130T150047Z",
+      "fence": 54,
+      "neverReserved": true,
+      "evidenceCommit": "759ab91d55265212eafb1cb8db8afe72ee8c8fe3"
+    },
+    {
+      "slug": "mortgage-paid-no-release-record-houston",
+      "intentKey": "mortgage-paid-no-release-record-houston-variant-review",
+      "question": "My mortgage is paid but no release is found: what should I bring?",
+      "status": "held",
+      "gate": "originality",
+      "nearestOverlap": "/blog/paid-off-mortgage-lien-release-houston/",
+      "reason": "Dedicated existing guide already separates paid balance from recorded release, provides a document packet and county-search limitations. New missing-release wording would duplicate that decision.",
+      "generationStarted": false,
+      "reservationRequired": false,
+      "reviewedAt": "2026-11-30T15:08:02.423240+00:00",
+      "day": "2026-11-30",
+      "runId": "native-daily-20261130T150047Z",
+      "fence": 54,
+      "neverReserved": true,
+      "evidenceCommit": "759ab91d55265212eafb1cb8db8afe72ee8c8fe3"
+    },
+    {
+      "slug": "transfer-home-warranty-buyer-houston",
+      "intentKey": "transfer-home-warranty-buyer-houston-variant-review",
+      "question": "Can I transfer my existing home warranty to the buyer?",
+      "status": "held",
+      "gate": "originality",
+      "nearestOverlap": "/blog/home-warranty-plan-selling-houston-house/",
+      "reason": "Existing service-plan article already requires actual provider/contract ownership-change review and distinguishes transfer, cancellation and pending repairs; no separate transfer-only article warranted.",
+      "generationStarted": false,
+      "reservationRequired": false,
+      "reviewedAt": "2026-11-30T15:08:02.423240+00:00",
+      "day": "2026-11-30",
+      "runId": "native-daily-20261130T150047Z",
+      "fence": 54,
+      "neverReserved": true,
+      "evidenceCommit": "759ab91d55265212eafb1cb8db8afe72ee8c8fe3"
     }
   ]
 }
