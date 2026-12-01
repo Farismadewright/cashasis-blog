@@ -343,3 +343,11 @@ Blog GSC Oct25–31:322 impressions/0clicks versus144/0, weighted average positi
 - MissouriCity commercial113impressions/15.42/0clicks;vacancy65/29.22/0. Review complementary page roles and keyword-led first answer; PR27description patch already present on main. Houston/Texas tax pages30/44impressions at12.20/14.86;verify categorical claims before scoped approved revisions. Paid-mortgage release30impressions/13.03/0clicks remains useful existing coverage, not a new article.
 - NFIP policy guide now actually indexed; six URL Inspection attempts yielded5results and1Google500error. Flood-damage guide lacks contextual body links, a newly isolated technical issue; fire-Detroit has only one nonindexed observation after indexed history and needs next-day confirmation. Known exceptions retained; no automatic indexing requests.
 - GA4 Nov22–28 originalOrganicSearch current recorded sessions0;prior scoped baseline unavailable. Nov1–28blog context1session on mortgage-release guide/keyEvents0. Different source timezones and unsettled attribution prevent a joined funnel. Validated sellers,agreements and funded retained GP remain unavailable. Existing Lead Acquisition Engine/COO evidence: `automation/blog-publisher/runs/2026-W49-weekly.json`.
+
+
+### December1,2026 — retained organic acquisition evidence
+
+- Zero-balance HELOC, backup-cutoff extension and warranty-cancellation variants held for existing dedicated coverage. No new article or live rewrite.
+- GSC Nov2–29:803impressions/1click/position27.29 sitewide. MissouriCity commercial102impressions/15.61/0clicks; paid-mortgage release29/11.79/0. Retain existing first-answer/query-ownership review before more volume.
+- Five due actual Google inspections:HELOC and backup guides indexed; known Houston/Detroit tax CNI and Houston-speed unknown unchanged. The prior speed API error has a fresh actual result; no rejection inferred. Detroit fire confirmation remains due only after24hours.
+- GA4 same dates:1 originalOrganicSearch blog session,recorded keyEvents0; validated sellers,agreements and funded retained GP unavailable. November monthly review deferred until full-month data settles. Existing Lead Acquisition Engine/COO evidence: `automation/blog-publisher/runs/2026-12-01.json`.

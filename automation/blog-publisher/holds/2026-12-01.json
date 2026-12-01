@@ -1,0 +1,45 @@
+{
+  "runId": "native-daily-20261201T145521Z",
+  "fence": 55,
+  "day": "2026-12-01",
+  "published": 0,
+  "held": 3,
+  "candidates": [
+    {
+      "slug": "zero-balance-heloc-sale-houston",
+      "intentKey": "zero-balance-heloc-sale-houston-variant-review",
+      "question": "Does a zero-balance HELOC mean there is nothing to close?",
+      "status": "HOLD",
+      "gate": "originality",
+      "nearestOverlap": "/blog/selling-houston-house-open-heloc/",
+      "reason": "Existing dedicated guide already distinguishes balance, payoff quote, closure and release, including zero balance and unused credit. No separate zero-balance synonym page.",
+      "generationStarted": false,
+      "reservationRequired": false,
+      "reviewedAt": "2026-12-01T14:58:00.165728+00:00"
+    },
+    {
+      "slug": "first-buyer-extension-backup-cutoff-texas",
+      "intentKey": "first-buyer-extension-backup-cutoff-texas-variant-review",
+      "question": "Does the first buyer extension extend my backup cutoff?",
+      "status": "HOLD",
+      "gate": "originality",
+      "nearestOverlap": "/blog/backup-offer-under-contract-texas-house/",
+      "reason": "Existing backup guide directly answers first-contract amendment versus termination and separate cutoff dates with a labeled hypothetical. No missing decision justifying a second page.",
+      "generationStarted": false,
+      "reservationRequired": false,
+      "reviewedAt": "2026-12-01T14:58:00.165728+00:00"
+    },
+    {
+      "slug": "cancel-home-warranty-selling-houston",
+      "intentKey": "cancel-home-warranty-selling-houston-variant-review",
+      "question": "Should I cancel my existing home warranty before selling?",
+      "status": "HOLD",
+      "gate": "originality",
+      "nearestOverlap": "/blog/home-warranty-plan-selling-houston-house/",
+      "reason": "Current service-plan guide already directs actual contract/provider ownership-change, cancellation, transfer and pending-request review. A cancellation-only variant adds no distinct verified answer.",
+      "generationStarted": false,
+      "reservationRequired": false,
+      "reviewedAt": "2026-12-01T14:58:00.165728+00:00"
+    }
+  ]
+}
