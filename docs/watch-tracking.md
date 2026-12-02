@@ -16,8 +16,14 @@ Short form: `https://www.cashasis.com/w/{{contact.id}}` (redirects to the long f
 a milestone is only stored if the session really got there, bots (link previewers/crawlers) are flagged and left out of the summary.
 The endpoint only ever answers `{ok:true}`.
 
-**GHL tagging** is a prototype in `watch-track/index.ts` (`syncToGhl`), OFF unless env `WATCH_GHL_SYNC=on` and
-`WATCH_GHL_WEBHOOK_URL` are set on the edge function.
+**GHL tagging** (`syncToGhl` in `watch-track/index.ts`) is off unless `WATCH_GHL_SYNC=on` and
+`WATCH_GHL_TOKEN` are both set on the edge function. A newly stored 50% or 100% milestone then
+POSTs `https://services.leadconnectorhq.com/contacts/{contactId}/tags` with
+`{"tags":["watched-vsl-50"]}` or `{"tags":["watched-vsl-100"]}`. Headers are
+`Authorization: Bearer <token>`, `Version: 2021-07-28`, `Content-Type: application/json`, and
+`Accept: application/json`. The contact id must be alphanumeric and 10–30 characters, or the call
+is skipped. The GHL inbound webhook is not used; it cannot attach a tag to the contact. A GHL
+error is logged without the token and the beacon still answers `{ok:true}`.
 
 Who watched how much:
 ```sql
