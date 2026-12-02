@@ -351,3 +351,10 @@ Blog GSC Oct25–31:322 impressions/0clicks versus144/0, weighted average positi
 - GSC Nov2–29:803impressions/1click/position27.29 sitewide. MissouriCity commercial102impressions/15.61/0clicks; paid-mortgage release29/11.79/0. Retain existing first-answer/query-ownership review before more volume.
 - Five due actual Google inspections:HELOC and backup guides indexed; known Houston/Detroit tax CNI and Houston-speed unknown unchanged. The prior speed API error has a fresh actual result; no rejection inferred. Detroit fire confirmation remains due only after24hours.
 - GA4 same dates:1 originalOrganicSearch blog session,recorded keyEvents0; validated sellers,agreements and funded retained GP unavailable. November monthly review deferred until full-month data settles. Existing Lead Acquisition Engine/COO evidence: `automation/blog-publisher/runs/2026-12-01.json`.
+
+
+### December2,2026 — verified acquisition monitoring evidence
+
+- Insurance-estimate proceeds, post-closing protest adjustment and listing-expiration broker-fee variants held for existing dedicated coverage; no article or live rewrite.
+- Detroit fire guide has two actual CNI observationsNov30/Dec2 after retained indexed evidenceNov2. Live eligibility passes; contextual-link gap persists and insurance-payout wording needs scoped editorial review. Cause not established; no automatic indexing request or unapproved rewrite. Houston listed-sale guide remains indexed.
+- Fresh GSC maturity metadata unavailable (probe deadline). ReturnedNov2–29 data remains803impressions/1click; no newly verified full-November settlement. Monthly report remains retryable. GA4 same returned period1originalOrganicSearch blog session/keyEvents0; validated sellers,agreements and funded retained GP unavailable. Existing Lead Acquisition Engine/COO evidence: `automation/blog-publisher/runs/2026-12-02.json`.

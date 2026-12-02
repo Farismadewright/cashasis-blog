@@ -1,0 +1,45 @@
+{
+  "runId": "native-daily-20261202T144754Z",
+  "fence": 56,
+  "day": "2026-12-02",
+  "published": 0,
+  "held": 3,
+  "candidates": [
+    {
+      "slug": "insurance-check-plus-house-sale-houston",
+      "intentKey": "insurance-check-plus-house-sale-houston-variant-review",
+      "question": "Can I add an unpaid insurance estimate to sale proceeds?",
+      "status": "HOLD",
+      "gate": "originality",
+      "nearestOverlap": "/blog/selling-houston-house-open-insurance-claim/",
+      "reason": "Current guide already separates sale proceeds, received funds, held funds and conditional claim payments, with a documented insurer/servicer checklist. No second payout-estimate page.",
+      "generationStarted": false,
+      "reservationRequired": false,
+      "reviewedAt": "2026-12-02T14:50:38.109152+00:00"
+    },
+    {
+      "slug": "tax-protest-refund-after-houston-closing",
+      "intentKey": "tax-protest-refund-after-houston-closing-variant-review",
+      "question": "Who handles a tax-protest bill change after closing?",
+      "status": "HOLD",
+      "gate": "originality",
+      "nearestOverlap": "/blog/selling-houston-house-pending-property-tax-protest/",
+      "reason": "Existing guide directly addresses pending versus final records, new-owner continuation and collector refund versus buyer/seller adjustment. A later-refund variant lacks a distinct answer.",
+      "generationStarted": false,
+      "reservationRequired": false,
+      "reviewedAt": "2026-12-02T14:50:38.109152+00:00"
+    },
+    {
+      "slug": "listing-expiration-cash-sale-fees-houston",
+      "intentKey": "listing-expiration-cash-sale-fees-houston-variant-review",
+      "question": "Does listing expiration prove no broker fees remain?",
+      "status": "HOLD",
+      "gate": "originality",
+      "nearestOverlap": "/blog/cash-offer-while-house-listed-houston/",
+      "reason": "Existing dedicated guide already reviews expiration, releases, protection terms, seller-found buyers and separate broker compensation. No synonym or narrower fee page warranted.",
+      "generationStarted": false,
+      "reservationRequired": false,
+      "reviewedAt": "2026-12-02T14:50:38.109152+00:00"
+    }
+  ]
+}
