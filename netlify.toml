@@ -18,3 +18,9 @@
   from = "/sitemap_index.xml"
   to = "/sitemap-index.xml"
   status = 301
+
+# Short personal video link: /w/<GHL contact id> -> /watch/?c=<GHL contact id>
+[[redirects]]
+  from = "/w/:c"
+  to = "/watch/?c=:c"
+  status = 302

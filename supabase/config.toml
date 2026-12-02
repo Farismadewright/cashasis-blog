@@ -15,3 +15,7 @@ verify_jwt = false
 
 [functions.hiring-admin]
 verify_jwt = true
+
+# Public beacon endpoint for the /watch video page. Writes only to ai_watch_* via a service-role RPC.
+[functions.watch-track]
+verify_jwt = false
