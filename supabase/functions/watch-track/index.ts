@@ -47,21 +47,32 @@ const num = (x: unknown, max: number) => {
   return Number.isFinite(n) ? Math.min(Math.max(n, 0), max) : 0;
 };
 
-// ---- GHL feedback (prototype; does nothing unless WATCH_GHL_WEBHOOK_URL is set) ----
-// Option A (no token): POST to a GHL "Inbound Webhook" workflow trigger. A workflow Faris approves
-//   then adds the tag and sets the custom field. Body below has only the contact id + milestone.
-// Option B (needs a Private Integration token, scope contacts.write): call
-//   POST https://services.leadconnectorhq.com/contacts/{id}/tags  { tags: ["watched-vsl-50"] }
-//   and PUT /contacts/{id} with customFields. Not wired here on purpose.
+// Tags a contact in GHL. Off unless WATCH_GHL_SYNC=on and WATCH_GHL_TOKEN are set.
+// The inbound webhook cannot attach a tag to a contact, so this calls the contacts API directly.
+// The id must be alphanumeric, 10-30 chars. Failures are logged without the token and never thrown.
+const GHL_CONTACT_RE = /^[A-Za-z0-9]{10,30}$/;
+
 async function syncToGhl(contactId: string, milestone: string) {
-  const url = Deno.env.get("WATCH_GHL_WEBHOOK_URL");
-  if (!url || Deno.env.get("WATCH_GHL_SYNC") !== "on") return;
-  if (milestone !== "milestone_50" && milestone !== "milestone_100") return;
-  await fetch(url, {
-    method: "POST",
-    headers: { "content-type": "application/json" },
-    body: JSON.stringify({ contact_id: contactId, milestone, tag: milestone === "milestone_50" ? "watched-vsl-50" : "watched-vsl-100" }),
-  }).catch(() => {});
+  const tag = milestone === "milestone_50" ? "watched-vsl-50" : milestone === "milestone_100" ? "watched-vsl-100" : "";
+  const token = Deno.env.get("WATCH_GHL_TOKEN");
+  if (!tag || Deno.env.get("WATCH_GHL_SYNC") !== "on" || !token) return;
+  if (!GHL_CONTACT_RE.test(contactId)) return;
+  try {
+    const res = await fetch(`https://services.leadconnectorhq.com/contacts/${contactId}/tags`, {
+      method: "POST",
+      signal: AbortSignal.timeout(2500),
+      headers: {
+        Authorization: `Bearer ${token}`,
+        Version: "2021-07-28",
+        "Content-Type": "application/json",
+        Accept: "application/json",
+      },
+      body: JSON.stringify({ tags: [tag] }),
+    });
+    if (!res.ok) console.error("ghl tag sync failed", res.status);
+  } catch (err) {
+    console.error("ghl tag sync failed", err instanceof Error ? err.name : "error");
+  }
 }
 
 Deno.serve(async (req) => {
