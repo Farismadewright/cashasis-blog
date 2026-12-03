@@ -1,0 +1,45 @@
+{
+  "runId": "native-daily-20261203T140434Z",
+  "fence": 57,
+  "day": "2026-12-03",
+  "published": 0,
+  "held": 3,
+  "candidates": [
+    {
+      "slug": "year-end-tax-bill-after-selling-houston",
+      "intentKey": "year-end-tax-bill-after-selling-houston-variant-review",
+      "question": "What if the final tax bill differs from the closing proration?",
+      "status": "HOLD",
+      "gate": "originality",
+      "nearestOverlap": "/blog/property-tax-proration-selling-houston-house/",
+      "reason": "Current guide already separates current-year allocation, paid receipts, delinquency and escrow; it asks how the actual agreement handles final bill differences. Year-end wording adds no separate answer.",
+      "generationStarted": false,
+      "reservationRequired": false,
+      "reviewedAt": "2026-12-03T14:07:29.985886+00:00"
+    },
+    {
+      "slug": "missing-escrow-refund-check-house-sale-houston",
+      "intentKey": "missing-escrow-refund-check-house-sale-houston-variant-review",
+      "question": "Should I count a projected escrow refund as moving cash?",
+      "status": "HOLD",
+      "gate": "originality",
+      "nearestOverlap": "/blog/mortgage-escrow-refund-after-selling-houston-house/",
+      "reason": "Existing guide already distinguishes separate refund versus payoff netting, full-payment timing and confirmed available funds, with original labeled arithmetic. No refund-check synonym page warranted.",
+      "generationStarted": false,
+      "reservationRequired": false,
+      "reviewedAt": "2026-12-03T14:07:29.985886+00:00"
+    },
+    {
+      "slug": "termite-warranty-renew-before-houston-sale",
+      "intentKey": "termite-warranty-renew-before-houston-sale-variant-review",
+      "question": "Does renewing a termite warranty prove coverage transfers?",
+      "status": "HOLD",
+      "gate": "originality",
+      "nearestOverlap": "/blog/termite-report-before-selling-houston-house/",
+      "reason": "Existing guide distinguishes WDI findings, treatment, actual warranty terms and damage assessment, including renewal and ownership-change questions. No new renewal-only article adds verified value.",
+      "generationStarted": false,
+      "reservationRequired": false,
+      "reviewedAt": "2026-12-03T14:07:29.985886+00:00"
+    }
+  ]
+}

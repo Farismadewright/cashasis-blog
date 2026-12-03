@@ -1,0 +1,3679 @@
+{
+  "periodKey": "2026-11",
+  "status": "partial_attribution_revision_window",
+  "lastAttemptAt": "2026-12-03T14:07:29.985886+00:00",
+  "deliveryStatus": "not_delivered_incomplete_review",
+  "comparisonPeriods": {
+    "current": [
+      "2026-11-01",
+      "2026-11-30"
+    ],
+    "previous": [
+      "2026-10-01",
+      "2026-10-31"
+    ]
+  },
+  "GSCSettledThrough": "2026-12-01",
+  "GSC": {
+    "november": {
+      "kind": "kpis",
+      "title": "Performance \u00b7 last 30 days",
+      "source": "api \u00b7 through 2026-12-01",
+      "kpis": [
+        {
+          "label": "Clicks",
+          "kind": "num",
+          "value": 1,
+          "delta": -3,
+          "goodWhenUp": true
+        },
+        {
+          "label": "Impressions",
+          "kind": "num",
+          "value": 888,
+          "delta": -207,
+          "goodWhenUp": true
+        },
+        {
+          "label": "CTR",
+          "kind": "pctp",
+          "value": 0.11261261261261261,
+          "delta": -0.2526841910403554,
+          "deltaKind": "pctp",
+          "goodWhenUp": true
+        },
+        {
+          "label": "Avg position",
+          "kind": "pos",
+          "value": 27.75,
+          "delta": -13.199771689497716,
+          "deltaKind": "pos",
+          "goodWhenUp": false
+        }
+      ],
+      "range": {
+        "startDate": "2026-11-01",
+        "endDate": "2026-11-30",
+        "days": 30
+      },
+      "comparison": {
+        "startDate": "2026-10-02",
+        "endDate": "2026-10-31"
+      },
+      "current": {
+        "clicks": 1,
+        "impressions": 888,
+        "ctr": 0.11261261261261261,
+        "avgPosition": 27.75
+      },
+      "previous": {
+        "clicks": 4,
+        "impressions": 1095,
+        "ctr": 0.365296803652968,
+        "avgPosition": 40.949771689497716
+      },
+      "deltas": {
+        "clicks": -3,
+        "impressions": -207,
+        "ctrPoints": -0.2526841910403554,
+        "positionDelta": -13.199771689497716
+      },
+      "dailyRows": [
+        {
+          "date": "2026-11-01",
+          "clicks": 0,
+          "impressions": 40,
+          "ctr": 0,
+          "position": 43.5
+        },
+        {
+          "date": "2026-11-02",
+          "clicks": 0,
+          "impressions": 48,
+          "ctr": 0,
+          "position": 34.291666666666664
+        },
+        {
+          "date": "2026-11-03",
+          "clicks": 0,
+          "impressions": 76,
+          "ctr": 0,
+          "position": 31.55263157894737
+        },
+        {
+          "date": "2026-11-04",
+          "clicks": 1,
+          "impressions": 52,
+          "ctr": 1.9230769230769231,
+          "position": 25.576923076923077
+        },
+        {
+          "date": "2026-11-05",
+          "clicks": 0,
+          "impressions": 48,
+          "ctr": 0,
+          "position": 30.604166666666668
+        },
+        {
+          "date": "2026-11-06",
+          "clicks": 0,
+          "impressions": 57,
+          "ctr": 0,
+          "position": 35.70175438596491
+        },
+        {
+          "date": "2026-11-07",
+          "clicks": 0,
+          "impressions": 34,
+          "ctr": 0,
+          "position": 22.823529411764707
+        },
+        {
+          "date": "2026-11-08",
+          "clicks": 0,
+          "impressions": 51,
+          "ctr": 0,
+          "position": 36.254901960784316
+        },
+        {
+          "date": "2026-11-09",
+          "clicks": 0,
+          "impressions": 40,
+          "ctr": 0,
+          "position": 22.2
+        },
+        {
+          "date": "2026-11-10",
+          "clicks": 0,
+          "impressions": 7,
+          "ctr": 0,
+          "position": 11.714285714285714
+        },
+        {
+          "date": "2026-11-11",
+          "clicks": 0,
+          "impressions": 11,
+          "ctr": 0,
+          "position": 13.090909090909092
+        },
+        {
+          "date": "2026-11-12",
+          "clicks": 0,
+          "impressions": 25,
+          "ctr": 0,
+          "position": 26.28
+        },
+        {
+          "date": "2026-11-13",
+          "clicks": 0,
+          "impressions": 14,
+          "ctr": 0,
+          "position": 14.357142857142858
+        },
+        {
+          "date": "2026-11-14",
+          "clicks": 0,
+          "impressions": 8,
+          "ctr": 0,
+          "position": 15.125
+        },
+        {
+          "date": "2026-11-15",
+          "clicks": 0,
+          "impressions": 11,
+          "ctr": 0,
+          "position": 23.09090909090909
+        },
+        {
+          "date": "2026-11-16",
+          "clicks": 0,
+          "impressions": 35,
+          "ctr": 0,
+          "position": 23.8
+        },
+        {
+          "date": "2026-11-17",
+          "clicks": 0,
+          "impressions": 18,
+          "ctr": 0,
+          "position": 18.22222222222222
+        },
+        {
+          "date": "2026-11-18",
+          "clicks": 0,
+          "impressions": 20,
+          "ctr": 0,
+          "position": 17.65
+        },
+        {
+          "date": "2026-11-19",
+          "clicks": 0,
+          "impressions": 50,
+          "ctr": 0,
+          "position": 26.34
+        },
+        {
+          "date": "2026-11-20",
+          "clicks": 0,
+          "impressions": 14,
+          "ctr": 0,
+          "position": 15.642857142857142
+        },
+        {
+          "date": "2026-11-21",
+          "clicks": 0,
+          "impressions": 12,
+          "ctr": 0,
+          "position": 22.416666666666668
+        },
+        {
+          "date": "2026-11-22",
+          "clicks": 0,
+          "impressions": 15,
+          "ctr": 0,
+          "position": 20.933333333333334
+        },
+        {
+          "date": "2026-11-23",
+          "clicks": 0,
+          "impressions": 28,
+          "ctr": 0,
+          "position": 13.75
+        },
+        {
+          "date": "2026-11-24",
+          "clicks": 0,
+          "impressions": 25,
+          "ctr": 0,
+          "position": 19
+        },
+        {
+          "date": "2026-11-25",
+          "clicks": 0,
+          "impressions": 14,
+          "ctr": 0,
+          "position": 27.357142857142858
+        },
+        {
+          "date": "2026-11-26",
+          "clicks": 0,
+          "impressions": 26,
+          "ctr": 0,
+          "position": 44.80769230769231
+        },
+        {
+          "date": "2026-11-27",
+          "clicks": 0,
+          "impressions": 16,
+          "ctr": 0,
+          "position": 34.0625
+        },
+        {
+          "date": "2026-11-28",
+          "clicks": 0,
+          "impressions": 19,
+          "ctr": 0,
+          "position": 28.57894736842105
+        },
+        {
+          "date": "2026-11-29",
+          "clicks": 0,
+          "impressions": 29,
+          "ctr": 0,
+          "position": 32.13793103448276
+        },
+        {
+          "date": "2026-11-30",
+          "clicks": 0,
+          "impressions": 45,
+          "ctr": 0,
+          "position": 22.022222222222222
+        }
+      ],
+      "previousDailyRows": [
+        {
+          "date": "2026-10-02",
+          "clicks": 0,
+          "impressions": 2,
+          "ctr": 0,
+          "position": 7.5
+        },
+        {
+          "date": "2026-10-03",
+          "clicks": 1,
+          "impressions": 2,
+          "ctr": 50,
+          "position": 1
+        },
+        {
+          "date": "2026-10-04",
+          "clicks": 0,
+          "impressions": 3,
+          "ctr": 0,
+          "position": 41.333333333333336
+        },
+        {
+          "date": "2026-10-05",
+          "clicks": 1,
+          "impressions": 3,
+          "ctr": 33.33333333333333,
+          "position": 21.666666666666668
+        },
+        {
+          "date": "2026-10-06",
+          "clicks": 0,
+          "impressions": 3,
+          "ctr": 0,
+          "position": 9
+        },
+        {
+          "date": "2026-10-07",
+          "clicks": 0,
+          "impressions": 7,
+          "ctr": 0,
+          "position": 15.571428571428571
+        },
+        {
+          "date": "2026-10-08",
+          "clicks": 0,
+          "impressions": 71,
+          "ctr": 0,
+          "position": 47.88732394366197
+        },
+        {
+          "date": "2026-10-09",
+          "clicks": 1,
+          "impressions": 93,
+          "ctr": 1.0752688172043012,
+          "position": 59.25806451612903
+        },
+        {
+          "date": "2026-10-10",
+          "clicks": 0,
+          "impressions": 54,
+          "ctr": 0,
+          "position": 38.7037037037037
+        },
+        {
+          "date": "2026-10-11",
+          "clicks": 0,
+          "impressions": 53,
+          "ctr": 0,
+          "position": 57.924528301886795
+        },
+        {
+          "date": "2026-10-12",
+          "clicks": 0,
+          "impressions": 44,
+          "ctr": 0,
+          "position": 47.02272727272727
+        },
+        {
+          "date": "2026-10-13",
+          "clicks": 0,
+          "impressions": 112,
+          "ctr": 0,
+          "position": 36.651785714285715
+        },
+        {
+          "date": "2026-10-14",
+          "clicks": 0,
+          "impressions": 60,
+          "ctr": 0,
+          "position": 48.7
+        },
+        {
+          "date": "2026-10-15",
+          "clicks": 0,
+          "impressions": 41,
+          "ctr": 0,
+          "position": 37.5609756097561
+        },
+        {
+          "date": "2026-10-16",
+          "clicks": 0,
+          "impressions": 42,
+          "ctr": 0,
+          "position": 35.976190476190474
+        },
+        {
+          "date": "2026-10-17",
+          "clicks": 0,
+          "impressions": 11,
+          "ctr": 0,
+          "position": 32.81818181818181
+        },
+        {
+          "date": "2026-10-18",
+          "clicks": 0,
+          "impressions": 18,
+          "ctr": 0,
+          "position": 44.05555555555556
+        },
+        {
+          "date": "2026-10-19",
+          "clicks": 1,
+          "impressions": 20,
+          "ctr": 5,
+          "position": 31.05
+        },
+        {
+          "date": "2026-10-20",
+          "clicks": 0,
+          "impressions": 30,
+          "ctr": 0,
+          "position": 14.266666666666667
+        },
+        {
+          "date": "2026-10-21",
+          "clicks": 0,
+          "impressions": 22,
+          "ctr": 0,
+          "position": 22.727272727272727
+        },
+        {
+          "date": "2026-10-22",
+          "clicks": 0,
+          "impressions": 31,
+          "ctr": 0,
+          "position": 37.58064516129032
+        },
+        {
+          "date": "2026-10-23",
+          "clicks": 0,
+          "impressions": 11,
+          "ctr": 0,
+          "position": 35.72727272727273
+        },
+        {
+          "date": "2026-10-24",
+          "clicks": 0,
+          "impressions": 33,
+          "ctr": 0,
+          "position": 38.90909090909091
+        },
+        {
+          "date": "2026-10-25",
+          "clicks": 0,
+          "impressions": 64,
+          "ctr": 0,
+          "position": 48.640625
+        },
+        {
+          "date": "2026-10-26",
+          "clicks": 0,
+          "impressions": 30,
+          "ctr": 0,
+          "position": 37.9
+        },
+        {
+          "date": "2026-10-27",
+          "clicks": 0,
+          "impressions": 54,
+          "ctr": 0,
+          "position": 26.90740740740741
+        },
+        {
+          "date": "2026-10-28",
+          "clicks": 0,
+          "impressions": 47,
+          "ctr": 0,
+          "position": 32.06382978723404
+        },
+        {
+          "date": "2026-10-29",
+          "clicks": 0,
+          "impressions": 62,
+          "ctr": 0,
+          "position": 53.564516129032256
+        },
+        {
+          "date": "2026-10-30",
+          "clicks": 0,
+          "impressions": 30,
+          "ctr": 0,
+          "position": 25.566666666666666
+        },
+        {
+          "date": "2026-10-31",
+          "clicks": 0,
+          "impressions": 42,
+          "ctr": 0,
+          "position": 34.214285714285715
+        }
+      ],
+      "settledThrough": "2026-12-01",
+      "dataMaturity": {
+        "firstIncompleteDate": "2026-12-02",
+        "settledThrough": "2026-12-01",
+        "dateBasis": "America/Los_Angeles",
+        "source": "gsc-api-metadata",
+        "probe": {
+          "searchType": "web",
+          "startDate": "2026-11-24",
+          "endDate": "2026-12-03",
+          "dataState": "all"
+        }
+      },
+      "dataSource": "api",
+      "ordering": {
+        "dailyRows": {
+          "sortedBy": "date",
+          "sortOrder": "asc"
+        },
+        "previousDailyRows": {
+          "sortedBy": "date",
+          "sortOrder": "asc"
+        }
+      }
+    },
+    "october": {
+      "kind": "kpis",
+      "title": "Performance \u00b7 last 31 days",
+      "source": "api \u00b7 through 2026-12-01",
+      "kpis": [
+        {
+          "label": "Clicks",
+          "kind": "num",
+          "value": 4,
+          "delta": 0,
+          "goodWhenUp": true
+        },
+        {
+          "label": "Impressions",
+          "kind": "num",
+          "value": 1099,
+          "delta": 996,
+          "goodWhenUp": true
+        },
+        {
+          "label": "CTR",
+          "kind": "pctp",
+          "value": 0.3639672429481347,
+          "delta": -3.519527902682933,
+          "deltaKind": "pctp",
+          "goodWhenUp": true
+        },
+        {
+          "label": "Avg position",
+          "kind": "pos",
+          "value": 40.88808007279345,
+          "delta": 11.208468422308012,
+          "deltaKind": "pos",
+          "goodWhenUp": false
+        }
+      ],
+      "range": {
+        "startDate": "2026-10-01",
+        "endDate": "2026-10-31",
+        "days": 31
+      },
+      "comparison": {
+        "startDate": "2026-08-31",
+        "endDate": "2026-09-30"
+      },
+      "current": {
+        "clicks": 4,
+        "impressions": 1099,
+        "ctr": 0.3639672429481347,
+        "avgPosition": 40.88808007279345
+      },
+      "previous": {
+        "clicks": 4,
+        "impressions": 103,
+        "ctr": 3.8834951456310676,
+        "avgPosition": 29.679611650485437
+      },
+      "deltas": {
+        "clicks": 0,
+        "impressions": 996,
+        "ctrPoints": -3.519527902682933,
+        "positionDelta": 11.208468422308012
+      },
+      "dailyRows": [
+        {
+          "date": "2026-10-01",
+          "clicks": 0,
+          "impressions": 4,
+          "ctr": 0,
+          "position": 24
+        },
+        {
+          "date": "2026-10-02",
+          "clicks": 0,
+          "impressions": 2,
+          "ctr": 0,
+          "position": 7.5
+        },
+        {
+          "date": "2026-10-03",
+          "clicks": 1,
+          "impressions": 2,
+          "ctr": 50,
+          "position": 1
+        },
+        {
+          "date": "2026-10-04",
+          "clicks": 0,
+          "impressions": 3,
+          "ctr": 0,
+          "position": 41.333333333333336
+        },
+        {
+          "date": "2026-10-05",
+          "clicks": 1,
+          "impressions": 3,
+          "ctr": 33.33333333333333,
+          "position": 21.666666666666668
+        },
+        {
+          "date": "2026-10-06",
+          "clicks": 0,
+          "impressions": 3,
+          "ctr": 0,
+          "position": 9
+        },
+        {
+          "date": "2026-10-07",
+          "clicks": 0,
+          "impressions": 7,
+          "ctr": 0,
+          "position": 15.571428571428571
+        },
+        {
+          "date": "2026-10-08",
+          "clicks": 0,
+          "impressions": 71,
+          "ctr": 0,
+          "position": 47.88732394366197
+        },
+        {
+          "date": "2026-10-09",
+          "clicks": 1,
+          "impressions": 93,
+          "ctr": 1.0752688172043012,
+          "position": 59.25806451612903
+        },
+        {
+          "date": "2026-10-10",
+          "clicks": 0,
+          "impressions": 54,
+          "ctr": 0,
+          "position": 38.7037037037037
+        },
+        {
+          "date": "2026-10-11",
+          "clicks": 0,
+          "impressions": 53,
+          "ctr": 0,
+          "position": 57.924528301886795
+        },
+        {
+          "date": "2026-10-12",
+          "clicks": 0,
+          "impressions": 44,
+          "ctr": 0,
+          "position": 47.02272727272727
+        },
+        {
+          "date": "2026-10-13",
+          "clicks": 0,
+          "impressions": 112,
+          "ctr": 0,
+          "position": 36.651785714285715
+        },
+        {
+          "date": "2026-10-14",
+          "clicks": 0,
+          "impressions": 60,
+          "ctr": 0,
+          "position": 48.7
+        },
+        {
+          "date": "2026-10-15",
+          "clicks": 0,
+          "impressions": 41,
+          "ctr": 0,
+          "position": 37.5609756097561
+        },
+        {
+          "date": "2026-10-16",
+          "clicks": 0,
+          "impressions": 42,
+          "ctr": 0,
+          "position": 35.976190476190474
+        },
+        {
+          "date": "2026-10-17",
+          "clicks": 0,
+          "impressions": 11,
+          "ctr": 0,
+          "position": 32.81818181818181
+        },
+        {
+          "date": "2026-10-18",
+          "clicks": 0,
+          "impressions": 18,
+          "ctr": 0,
+          "position": 44.05555555555556
+        },
+        {
+          "date": "2026-10-19",
+          "clicks": 1,
+          "impressions": 20,
+          "ctr": 5,
+          "position": 31.05
+        },
+        {
+          "date": "2026-10-20",
+          "clicks": 0,
+          "impressions": 30,
+          "ctr": 0,
+          "position": 14.266666666666667
+        },
+        {
+          "date": "2026-10-21",
+          "clicks": 0,
+          "impressions": 22,
+          "ctr": 0,
+          "position": 22.727272727272727
+        },
+        {
+          "date": "2026-10-22",
+          "clicks": 0,
+          "impressions": 31,
+          "ctr": 0,
+          "position": 37.58064516129032
+        },
+        {
+          "date": "2026-10-23",
+          "clicks": 0,
+          "impressions": 11,
+          "ctr": 0,
+          "position": 35.72727272727273
+        },
+        {
+          "date": "2026-10-24",
+          "clicks": 0,
+          "impressions": 33,
+          "ctr": 0,
+          "position": 38.90909090909091
+        },
+        {
+          "date": "2026-10-25",
+          "clicks": 0,
+          "impressions": 64,
+          "ctr": 0,
+          "position": 48.640625
+        },
+        {
+          "date": "2026-10-26",
+          "clicks": 0,
+          "impressions": 30,
+          "ctr": 0,
+          "position": 37.9
+        },
+        {
+          "date": "2026-10-27",
+          "clicks": 0,
+          "impressions": 54,
+          "ctr": 0,
+          "position": 26.90740740740741
+        },
+        {
+          "date": "2026-10-28",
+          "clicks": 0,
+          "impressions": 47,
+          "ctr": 0,
+          "position": 32.06382978723404
+        },
+        {
+          "date": "2026-10-29",
+          "clicks": 0,
+          "impressions": 62,
+          "ctr": 0,
+          "position": 53.564516129032256
+        },
+        {
+          "date": "2026-10-30",
+          "clicks": 0,
+          "impressions": 30,
+          "ctr": 0,
+          "position": 25.566666666666666
+        },
+        {
+          "date": "2026-10-31",
+          "clicks": 0,
+          "impressions": 42,
+          "ctr": 0,
+          "position": 34.214285714285715
+        }
+      ],
+      "previousDailyRows": [
+        {
+          "date": "2026-08-31",
+          "clicks": 0,
+          "impressions": 16,
+          "ctr": 0,
+          "position": 38.3125
+        },
+        {
+          "date": "2026-09-01",
+          "clicks": 0,
+          "impressions": 3,
+          "ctr": 0,
+          "position": 45
+        },
+        {
+          "date": "2026-09-02",
+          "clicks": 0,
+          "impressions": 6,
+          "ctr": 0,
+          "position": 32.83333333333333
+        },
+        {
+          "date": "2026-09-03",
+          "clicks": 0,
+          "impressions": 0,
+          "ctr": 0,
+          "position": 0
+        },
+        {
+          "date": "2026-09-04",
+          "clicks": 0,
+          "impressions": 0,
+          "ctr": 0,
+          "position": 0
+        },
+        {
+          "date": "2026-09-05",
+          "clicks": 0,
+          "impressions": 0,
+          "ctr": 0,
+          "position": 0
+        },
+        {
+          "date": "2026-09-06",
+          "clicks": 0,
+          "impressions": 3,
+          "ctr": 0,
+          "position": 56.333333333333336
+        },
+        {
+          "date": "2026-09-07",
+          "clicks": 0,
+          "impressions": 10,
+          "ctr": 0,
+          "position": 43.1
+        },
+        {
+          "date": "2026-09-08",
+          "clicks": 0,
+          "impressions": 1,
+          "ctr": 0,
+          "position": 55
+        },
+        {
+          "date": "2026-09-09",
+          "clicks": 0,
+          "impressions": 7,
+          "ctr": 0,
+          "position": 50.42857142857143
+        },
+        {
+          "date": "2026-09-10",
+          "clicks": 0,
+          "impressions": 3,
+          "ctr": 0,
+          "position": 9
+        },
+        {
+          "date": "2026-09-11",
+          "clicks": 0,
+          "impressions": 0,
+          "ctr": 0,
+          "position": 0
+        },
+        {
+          "date": "2026-09-12",
+          "clicks": 0,
+          "impressions": 5,
+          "ctr": 0,
+          "position": 6.6
+        },
+        {
+          "date": "2026-09-13",
+          "clicks": 0,
+          "impressions": 5,
+          "ctr": 0,
+          "position": 37.6
+        },
+        {
+          "date": "2026-09-14",
+          "clicks": 0,
+          "impressions": 2,
+          "ctr": 0,
+          "position": 59.5
+        },
+        {
+          "date": "2026-09-15",
+          "clicks": 0,
+          "impressions": 1,
+          "ctr": 0,
+          "position": 30
+        },
+        {
+          "date": "2026-09-16",
+          "clicks": 0,
+          "impressions": 3,
+          "ctr": 0,
+          "position": 27
+        },
+        {
+          "date": "2026-09-17",
+          "clicks": 0,
+          "impressions": 1,
+          "ctr": 0,
+          "position": 5
+        },
+        {
+          "date": "2026-09-18",
+          "clicks": 0,
+          "impressions": 1,
+          "ctr": 0,
+          "position": 28
+        },
+        {
+          "date": "2026-09-19",
+          "clicks": 0,
+          "impressions": 3,
+          "ctr": 0,
+          "position": 9.333333333333334
+        },
+        {
+          "date": "2026-09-20",
+          "clicks": 1,
+          "impressions": 4,
+          "ctr": 25,
+          "position": 4.75
+        },
+        {
+          "date": "2026-09-21",
+          "clicks": 1,
+          "impressions": 5,
+          "ctr": 20,
+          "position": 2.6
+        },
+        {
+          "date": "2026-09-22",
+          "clicks": 0,
+          "impressions": 1,
+          "ctr": 0,
+          "position": 6
+        },
+        {
+          "date": "2026-09-23",
+          "clicks": 0,
+          "impressions": 2,
+          "ctr": 0,
+          "position": 39.5
+        },
+        {
+          "date": "2026-09-24",
+          "clicks": 0,
+          "impressions": 1,
+          "ctr": 0,
+          "position": 48
+        },
+        {
+          "date": "2026-09-25",
+          "clicks": 2,
+          "impressions": 7,
+          "ctr": 28.57142857142857,
+          "position": 17
+        },
+        {
+          "date": "2026-09-26",
+          "clicks": 0,
+          "impressions": 2,
+          "ctr": 0,
+          "position": 7.5
+        },
+        {
+          "date": "2026-09-27",
+          "clicks": 0,
+          "impressions": 6,
+          "ctr": 0,
+          "position": 31.5
+        },
+        {
+          "date": "2026-09-28",
+          "clicks": 0,
+          "impressions": 0,
+          "ctr": 0,
+          "position": 0
+        },
+        {
+          "date": "2026-09-29",
+          "clicks": 0,
+          "impressions": 2,
+          "ctr": 0,
+          "position": 8
+        },
+        {
+          "date": "2026-09-30",
+          "clicks": 0,
+          "impressions": 3,
+          "ctr": 0,
+          "position": 20.333333333333332
+        }
+      ],
+      "settledThrough": "2026-12-01",
+      "dataMaturity": {
+        "firstIncompleteDate": "2026-12-02",
+        "settledThrough": "2026-12-01",
+        "dateBasis": "America/Los_Angeles",
+        "source": "gsc-api-metadata",
+        "probe": {
+          "searchType": "web",
+          "startDate": "2026-11-24",
+          "endDate": "2026-12-03",
+          "dataState": "all"
+        }
+      },
+      "dataSource": "api",
+      "ordering": {
+        "dailyRows": {
+          "sortedBy": "date",
+          "sortOrder": "asc"
+        },
+        "previousDailyRows": {
+          "sortedBy": "date",
+          "sortOrder": "asc"
+        }
+      }
+    },
+    "comparisonUsesExplicitCalendarMonths": true,
+    "note": "Default November provider comparisonOct2\u201331 is not used as the full October baseline.",
+    "metrics": {
+      "current": {
+        "clicks": 1,
+        "impressions": 888,
+        "ctr": 0.11261261261261261,
+        "avgPosition": 27.75
+      },
+      "previous": {
+        "clicks": 4,
+        "impressions": 1099,
+        "ctr": 0.3639672429481347,
+        "avgPosition": 40.88808007279345
+      },
+      "impressionsPctChange": -19.1992720655141,
+      "clicksPctChange": -75.0,
+      "currentImpressionsPerDay": 29.6,
+      "previousImpressionsPerDay": 35.45161290322581,
+      "ctrPointChange": -0.2513546303355221,
+      "positionDelta": -13.13808007279345
+    }
+  },
+  "GA4": {
+    "organicSearchSite": {
+      "kind": "kpis",
+      "title": "GA4 \u00b7 cashasis",
+      "source": "ga4-api",
+      "kpis": [
+        {
+          "label": "Sessions",
+          "kind": "num",
+          "value": 5,
+          "delta": -12,
+          "goodWhenUp": true
+        },
+        {
+          "label": "Active users",
+          "kind": "num",
+          "value": 2,
+          "delta": -11,
+          "goodWhenUp": true
+        },
+        {
+          "label": "Engagement rate",
+          "kind": "pct",
+          "value": 0.4,
+          "delta": -0.0117647058823529,
+          "deltaKind": "pct",
+          "goodWhenUp": true
+        },
+        {
+          "label": "Key events",
+          "kind": "num",
+          "value": 0,
+          "delta": 0,
+          "goodWhenUp": true
+        }
+      ],
+      "range": {
+        "startDate": "2026-11-01",
+        "endDate": "2026-11-30"
+      },
+      "comparisonRange": {
+        "startDate": "2026-10-01",
+        "endDate": "2026-10-31"
+      },
+      "hasComparison": true,
+      "summary": {
+        "sessions": 5,
+        "activeUsers": 2,
+        "totalUsers": 4,
+        "newUsers": 2,
+        "screenPageViews": 5,
+        "engagementRate": 0.4,
+        "averageSessionDuration": 27.951699400000003,
+        "bounceRate": 0.6,
+        "eventCount": 20,
+        "keyEvents": 0
+      },
+      "prevSummary": {
+        "sessions": 17,
+        "activeUsers": 13,
+        "totalUsers": 13,
+        "newUsers": 10,
+        "screenPageViews": 20,
+        "engagementRate": 0.4117647058823529,
+        "averageSessionDuration": 163.1488538235294,
+        "bounceRate": 0.5882352941176471,
+        "eventCount": 76,
+        "keyEvents": 0
+      },
+      "timeseries": [
+        {
+          "date": "2026-11-01",
+          "sessions": 0,
+          "activeUsers": 0,
+          "totalUsers": 0,
+          "newUsers": 0,
+          "screenPageViews": 0,
+          "engagementRate": 0,
+          "averageSessionDuration": 0,
+          "bounceRate": 0,
+          "eventCount": 0,
+          "keyEvents": 0
+        },
+        {
+          "date": "2026-11-02",
+          "sessions": 0,
+          "activeUsers": 0,
+          "totalUsers": 0,
+          "newUsers": 0,
+          "screenPageViews": 0,
+          "engagementRate": 0,
+          "averageSessionDuration": 0,
+          "bounceRate": 0,
+          "eventCount": 0,
+          "keyEvents": 0
+        },
+        {
+          "date": "2026-11-03",
+          "sessions": 0,
+          "activeUsers": 0,
+          "totalUsers": 0,
+          "newUsers": 0,
+          "screenPageViews": 0,
+          "engagementRate": 0,
+          "averageSessionDuration": 0,
+          "bounceRate": 0,
+          "eventCount": 0,
+          "keyEvents": 0
+        },
+        {
+          "date": "2026-11-04",
+          "sessions": 2,
+          "activeUsers": 1,
+          "totalUsers": 1,
+          "newUsers": 1,
+          "screenPageViews": 2,
+          "engagementRate": 0.5,
+          "averageSessionDuration": 29.5077885,
+          "bounceRate": 0.5,
+          "eventCount": 10,
+          "keyEvents": 0
+        },
+        {
+          "date": "2026-11-05",
+          "sessions": 1,
+          "activeUsers": 0,
+          "totalUsers": 1,
+          "newUsers": 0,
+          "screenPageViews": 1,
+          "engagementRate": 0,
+          "averageSessionDuration": 0,
+          "bounceRate": 1,
+          "eventCount": 2,
+          "keyEvents": 0
+        },
+        {
+          "date": "2026-11-06",
+          "sessions": 0,
+          "activeUsers": 0,
+          "totalUsers": 0,
+          "newUsers": 0,
+          "screenPageViews": 0,
+          "engagementRate": 0,
+          "averageSessionDuration": 0,
+          "bounceRate": 0,
+          "eventCount": 0,
+          "keyEvents": 0
+        },
+        {
+          "date": "2026-11-07",
+          "sessions": 0,
+          "activeUsers": 0,
+          "totalUsers": 0,
+          "newUsers": 0,
+          "screenPageViews": 0,
+          "engagementRate": 0,
+          "averageSessionDuration": 0,
+          "bounceRate": 0,
+          "eventCount": 0,
+          "keyEvents": 0
+        },
+        {
+          "date": "2026-11-08",
+          "sessions": 1,
+          "activeUsers": 0,
+          "totalUsers": 1,
+          "newUsers": 0,
+          "screenPageViews": 1,
+          "engagementRate": 0,
+          "averageSessionDuration": 0,
+          "bounceRate": 1,
+          "eventCount": 2,
+          "keyEvents": 0
+        },
+        {
+          "date": "2026-11-09",
+          "sessions": 0,
+          "activeUsers": 0,
+          "totalUsers": 0,
+          "newUsers": 0,
+          "screenPageViews": 0,
+          "engagementRate": 0,
+          "averageSessionDuration": 0,
+          "bounceRate": 0,
+          "eventCount": 0,
+          "keyEvents": 0
+        },
+        {
+          "date": "2026-11-10",
+          "sessions": 0,
+          "activeUsers": 0,
+          "totalUsers": 0,
+          "newUsers": 0,
+          "screenPageViews": 0,
+          "engagementRate": 0,
+          "averageSessionDuration": 0,
+          "bounceRate": 0,
+          "eventCount": 0,
+          "keyEvents": 0
+        },
+        {
+          "date": "2026-11-11",
+          "sessions": 0,
+          "activeUsers": 0,
+          "totalUsers": 0,
+          "newUsers": 0,
+          "screenPageViews": 0,
+          "engagementRate": 0,
+          "averageSessionDuration": 0,
+          "bounceRate": 0,
+          "eventCount": 0,
+          "keyEvents": 0
+        },
+        {
+          "date": "2026-11-12",
+          "sessions": 0,
+          "activeUsers": 0,
+          "totalUsers": 0,
+          "newUsers": 0,
+          "screenPageViews": 0,
+          "engagementRate": 0,
+          "averageSessionDuration": 0,
+          "bounceRate": 0,
+          "eventCount": 0,
+          "keyEvents": 0
+        },
+        {
+          "date": "2026-11-13",
+          "sessions": 0,
+          "activeUsers": 0,
+          "totalUsers": 0,
+          "newUsers": 0,
+          "screenPageViews": 0,
+          "engagementRate": 0,
+          "averageSessionDuration": 0,
+          "bounceRate": 0,
+          "eventCount": 0,
+          "keyEvents": 0
+        },
+        {
+          "date": "2026-11-14",
+          "sessions": 1,
+          "activeUsers": 1,
+          "totalUsers": 1,
+          "newUsers": 1,
+          "screenPageViews": 1,
+          "engagementRate": 1,
+          "averageSessionDuration": 80.74292,
+          "bounceRate": 0,
+          "eventCount": 6,
+          "keyEvents": 0
+        },
+        {
+          "date": "2026-11-15",
+          "sessions": 0,
+          "activeUsers": 0,
+          "totalUsers": 0,
+          "newUsers": 0,
+          "screenPageViews": 0,
+          "engagementRate": 0,
+          "averageSessionDuration": 0,
+          "bounceRate": 0,
+          "eventCount": 0,
+          "keyEvents": 0
+        },
+        {
+          "date": "2026-11-16",
+          "sessions": 0,
+          "activeUsers": 0,
+          "totalUsers": 0,
+          "newUsers": 0,
+          "screenPageViews": 0,
+          "engagementRate": 0,
+          "averageSessionDuration": 0,
+          "bounceRate": 0,
+          "eventCount": 0,
+          "keyEvents": 0
+        },
+        {
+          "date": "2026-11-17",
+          "sessions": 0,
+          "activeUsers": 0,
+          "totalUsers": 0,
+          "newUsers": 0,
+          "screenPageViews": 0,
+          "engagementRate": 0,
+          "averageSessionDuration": 0,
+          "bounceRate": 0,
+          "eventCount": 0,
+          "keyEvents": 0
+        },
+        {
+          "date": "2026-11-18",
+          "sessions": 0,
+          "activeUsers": 0,
+          "totalUsers": 0,
+          "newUsers": 0,
+          "screenPageViews": 0,
+          "engagementRate": 0,
+          "averageSessionDuration": 0,
+          "bounceRate": 0,
+          "eventCount": 0,
+          "keyEvents": 0
+        },
+        {
+          "date": "2026-11-19",
+          "sessions": 0,
+          "activeUsers": 0,
+          "totalUsers": 0,
+          "newUsers": 0,
+          "screenPageViews": 0,
+          "engagementRate": 0,
+          "averageSessionDuration": 0,
+          "bounceRate": 0,
+          "eventCount": 0,
+          "keyEvents": 0
+        },
+        {
+          "date": "2026-11-20",
+          "sessions": 0,
+          "activeUsers": 0,
+          "totalUsers": 0,
+          "newUsers": 0,
+          "screenPageViews": 0,
+          "engagementRate": 0,
+          "averageSessionDuration": 0,
+          "bounceRate": 0,
+          "eventCount": 0,
+          "keyEvents": 0
+        },
+        {
+          "date": "2026-11-21",
+          "sessions": 0,
+          "activeUsers": 0,
+          "totalUsers": 0,
+          "newUsers": 0,
+          "screenPageViews": 0,
+          "engagementRate": 0,
+          "averageSessionDuration": 0,
+          "bounceRate": 0,
+          "eventCount": 0,
+          "keyEvents": 0
+        },
+        {
+          "date": "2026-11-22",
+          "sessions": 0,
+          "activeUsers": 0,
+          "totalUsers": 0,
+          "newUsers": 0,
+          "screenPageViews": 0,
+          "engagementRate": 0,
+          "averageSessionDuration": 0,
+          "bounceRate": 0,
+          "eventCount": 0,
+          "keyEvents": 0
+        },
+        {
+          "date": "2026-11-23",
+          "sessions": 0,
+          "activeUsers": 0,
+          "totalUsers": 0,
+          "newUsers": 0,
+          "screenPageViews": 0,
+          "engagementRate": 0,
+          "averageSessionDuration": 0,
+          "bounceRate": 0,
+          "eventCount": 0,
+          "keyEvents": 0
+        },
+        {
+          "date": "2026-11-24",
+          "sessions": 0,
+          "activeUsers": 0,
+          "totalUsers": 0,
+          "newUsers": 0,
+          "screenPageViews": 0,
+          "engagementRate": 0,
+          "averageSessionDuration": 0,
+          "bounceRate": 0,
+          "eventCount": 0,
+          "keyEvents": 0
+        },
+        {
+          "date": "2026-11-25",
+          "sessions": 0,
+          "activeUsers": 0,
+          "totalUsers": 0,
+          "newUsers": 0,
+          "screenPageViews": 0,
+          "engagementRate": 0,
+          "averageSessionDuration": 0,
+          "bounceRate": 0,
+          "eventCount": 0,
+          "keyEvents": 0
+        },
+        {
+          "date": "2026-11-26",
+          "sessions": 0,
+          "activeUsers": 0,
+          "totalUsers": 0,
+          "newUsers": 0,
+          "screenPageViews": 0,
+          "engagementRate": 0,
+          "averageSessionDuration": 0,
+          "bounceRate": 0,
+          "eventCount": 0,
+          "keyEvents": 0
+        },
+        {
+          "date": "2026-11-27",
+          "sessions": 0,
+          "activeUsers": 0,
+          "totalUsers": 0,
+          "newUsers": 0,
+          "screenPageViews": 0,
+          "engagementRate": 0,
+          "averageSessionDuration": 0,
+          "bounceRate": 0,
+          "eventCount": 0,
+          "keyEvents": 0
+        },
+        {
+          "date": "2026-11-28",
+          "sessions": 0,
+          "activeUsers": 0,
+          "totalUsers": 0,
+          "newUsers": 0,
+          "screenPageViews": 0,
+          "engagementRate": 0,
+          "averageSessionDuration": 0,
+          "bounceRate": 0,
+          "eventCount": 0,
+          "keyEvents": 0
+        },
+        {
+          "date": "2026-11-29",
+          "sessions": 0,
+          "activeUsers": 0,
+          "totalUsers": 0,
+          "newUsers": 0,
+          "screenPageViews": 0,
+          "engagementRate": 0,
+          "averageSessionDuration": 0,
+          "bounceRate": 0,
+          "eventCount": 0,
+          "keyEvents": 0
+        },
+        {
+          "date": "2026-11-30",
+          "sessions": 0,
+          "activeUsers": 0,
+          "totalUsers": 0,
+          "newUsers": 0,
+          "screenPageViews": 0,
+          "engagementRate": 0,
+          "averageSessionDuration": 0,
+          "bounceRate": 0,
+          "eventCount": 0,
+          "keyEvents": 0
+        }
+      ],
+      "prevTimeseries": [
+        {
+          "date": "2026-10-01",
+          "sessions": 0,
+          "activeUsers": 0,
+          "totalUsers": 0,
+          "newUsers": 0,
+          "screenPageViews": 0,
+          "engagementRate": 0,
+          "averageSessionDuration": 0,
+          "bounceRate": 0,
+          "eventCount": 0,
+          "keyEvents": 0
+        },
+        {
+          "date": "2026-10-02",
+          "sessions": 0,
+          "activeUsers": 0,
+          "totalUsers": 0,
+          "newUsers": 0,
+          "screenPageViews": 0,
+          "engagementRate": 0,
+          "averageSessionDuration": 0,
+          "bounceRate": 0,
+          "eventCount": 0,
+          "keyEvents": 0
+        },
+        {
+          "date": "2026-10-03",
+          "sessions": 1,
+          "activeUsers": 1,
+          "totalUsers": 1,
+          "newUsers": 0,
+          "screenPageViews": 4,
+          "engagementRate": 1,
+          "averageSessionDuration": 17.61863,
+          "bounceRate": 0,
+          "eventCount": 12,
+          "keyEvents": 0
+        },
+        {
+          "date": "2026-10-04",
+          "sessions": 0,
+          "activeUsers": 0,
+          "totalUsers": 0,
+          "newUsers": 0,
+          "screenPageViews": 0,
+          "engagementRate": 0,
+          "averageSessionDuration": 0,
+          "bounceRate": 0,
+          "eventCount": 0,
+          "keyEvents": 0
+        },
+        {
+          "date": "2026-10-05",
+          "sessions": 1,
+          "activeUsers": 0,
+          "totalUsers": 1,
+          "newUsers": 0,
+          "screenPageViews": 1,
+          "engagementRate": 0,
+          "averageSessionDuration": 0,
+          "bounceRate": 1,
+          "eventCount": 2,
+          "keyEvents": 0
+        },
+        {
+          "date": "2026-10-06",
+          "sessions": 0,
+          "activeUsers": 0,
+          "totalUsers": 0,
+          "newUsers": 0,
+          "screenPageViews": 0,
+          "engagementRate": 0,
+          "averageSessionDuration": 0,
+          "bounceRate": 0,
+          "eventCount": 0,
+          "keyEvents": 0
+        },
+        {
+          "date": "2026-10-07",
+          "sessions": 3,
+          "activeUsers": 2,
+          "totalUsers": 3,
+          "newUsers": 0,
+          "screenPageViews": 3,
+          "engagementRate": 0.6666666666666666,
+          "averageSessionDuration": 552.5889040000001,
+          "bounceRate": 0.3333333333333333,
+          "eventCount": 8,
+          "keyEvents": 0
+        },
+        {
+          "date": "2026-10-08",
+          "sessions": 0,
+          "activeUsers": 0,
+          "totalUsers": 0,
+          "newUsers": 0,
+          "screenPageViews": 0,
+          "engagementRate": 0,
+          "averageSessionDuration": 0,
+          "bounceRate": 0,
+          "eventCount": 0,
+          "keyEvents": 0
+        },
+        {
+          "date": "2026-10-09",
+          "sessions": 2,
+          "activeUsers": 2,
+          "totalUsers": 2,
+          "newUsers": 1,
+          "screenPageViews": 2,
+          "engagementRate": 0.5,
+          "averageSessionDuration": 21.3224275,
+          "bounceRate": 0.5,
+          "eventCount": 10,
+          "keyEvents": 0
+        },
+        {
+          "date": "2026-10-10",
+          "sessions": 0,
+          "activeUsers": 0,
+          "totalUsers": 0,
+          "newUsers": 0,
+          "screenPageViews": 0,
+          "engagementRate": 0,
+          "averageSessionDuration": 0,
+          "bounceRate": 0,
+          "eventCount": 0,
+          "keyEvents": 0
+        },
+        {
+          "date": "2026-10-11",
+          "sessions": 0,
+          "activeUsers": 0,
+          "totalUsers": 0,
+          "newUsers": 0,
+          "screenPageViews": 0,
+          "engagementRate": 0,
+          "averageSessionDuration": 0,
+          "bounceRate": 0,
+          "eventCount": 0,
+          "keyEvents": 0
+        },
+        {
+          "date": "2026-10-12",
+          "sessions": 0,
+          "activeUsers": 0,
+          "totalUsers": 0,
+          "newUsers": 0,
+          "screenPageViews": 0,
+          "engagementRate": 0,
+          "averageSessionDuration": 0,
+          "bounceRate": 0,
+          "eventCount": 0,
+          "keyEvents": 0
+        },
+        {
+          "date": "2026-10-13",
+          "sessions": 0,
+          "activeUsers": 0,
+          "totalUsers": 0,
+          "newUsers": 0,
+          "screenPageViews": 0,
+          "engagementRate": 0,
+          "averageSessionDuration": 0,
+          "bounceRate": 0,
+          "eventCount": 0,
+          "keyEvents": 0
+        },
+        {
+          "date": "2026-10-14",
+          "sessions": 0,
+          "activeUsers": 0,
+          "totalUsers": 0,
+          "newUsers": 0,
+          "screenPageViews": 0,
+          "engagementRate": 0,
+          "averageSessionDuration": 0,
+          "bounceRate": 0,
+          "eventCount": 0,
+          "keyEvents": 0
+        },
+        {
+          "date": "2026-10-15",
+          "sessions": 4,
+          "activeUsers": 3,
+          "totalUsers": 3,
+          "newUsers": 3,
+          "screenPageViews": 4,
+          "engagementRate": 0.25,
+          "averageSessionDuration": 39.78704125,
+          "bounceRate": 0.75,
+          "eventCount": 19,
+          "keyEvents": 0
+        },
+        {
+          "date": "2026-10-16",
+          "sessions": 1,
+          "activeUsers": 1,
+          "totalUsers": 1,
+          "newUsers": 1,
+          "screenPageViews": 1,
+          "engagementRate": 0,
+          "averageSessionDuration": 4.707943,
+          "bounceRate": 1,
+          "eventCount": 4,
+          "keyEvents": 0
+        },
+        {
+          "date": "2026-10-17",
+          "sessions": 1,
+          "activeUsers": 1,
+          "totalUsers": 1,
+          "newUsers": 1,
+          "screenPageViews": 1,
+          "engagementRate": 0,
+          "averageSessionDuration": 4.736424,
+          "bounceRate": 1,
+          "eventCount": 4,
+          "keyEvents": 0
+        },
+        {
+          "date": "2026-10-18",
+          "sessions": 0,
+          "activeUsers": 0,
+          "totalUsers": 0,
+          "newUsers": 0,
+          "screenPageViews": 0,
+          "engagementRate": 0,
+          "averageSessionDuration": 0,
+          "bounceRate": 0,
+          "eventCount": 0,
+          "keyEvents": 0
+        },
+        {
+          "date": "2026-10-19",
+          "sessions": 3,
+          "activeUsers": 3,
+          "totalUsers": 3,
+          "newUsers": 3,
+          "screenPageViews": 3,
+          "engagementRate": 0.3333333333333333,
+          "averageSessionDuration": 274.8743623333333,
+          "bounceRate": 0.6666666666666666,
+          "eventCount": 12,
+          "keyEvents": 0
+        },
+        {
+          "date": "2026-10-20",
+          "sessions": 0,
+          "activeUsers": 0,
+          "totalUsers": 0,
+          "newUsers": 0,
+          "screenPageViews": 0,
+          "engagementRate": 0,
+          "averageSessionDuration": 0,
+          "bounceRate": 0,
+          "eventCount": 0,
+          "keyEvents": 0
+        },
+        {
+          "date": "2026-10-21",
+          "sessions": 0,
+          "activeUsers": 0,
+          "totalUsers": 0,
+          "newUsers": 0,
+          "screenPageViews": 0,
+          "engagementRate": 0,
+          "averageSessionDuration": 0,
+          "bounceRate": 0,
+          "eventCount": 0,
+          "keyEvents": 0
+        },
+        {
+          "date": "2026-10-22",
+          "sessions": 0,
+          "activeUsers": 0,
+          "totalUsers": 0,
+          "newUsers": 0,
+          "screenPageViews": 0,
+          "engagementRate": 0,
+          "averageSessionDuration": 0,
+          "bounceRate": 0,
+          "eventCount": 0,
+          "keyEvents": 0
+        },
+        {
+          "date": "2026-10-23",
+          "sessions": 0,
+          "activeUsers": 0,
+          "totalUsers": 0,
+          "newUsers": 0,
+          "screenPageViews": 0,
+          "engagementRate": 0,
+          "averageSessionDuration": 0,
+          "bounceRate": 0,
+          "eventCount": 0,
+          "keyEvents": 0
+        },
+        {
+          "date": "2026-10-24",
+          "sessions": 0,
+          "activeUsers": 0,
+          "totalUsers": 0,
+          "newUsers": 0,
+          "screenPageViews": 0,
+          "engagementRate": 0,
+          "averageSessionDuration": 0,
+          "bounceRate": 0,
+          "eventCount": 0,
+          "keyEvents": 0
+        },
+        {
+          "date": "2026-10-25",
+          "sessions": 0,
+          "activeUsers": 0,
+          "totalUsers": 0,
+          "newUsers": 0,
+          "screenPageViews": 0,
+          "engagementRate": 0,
+          "averageSessionDuration": 0,
+          "bounceRate": 0,
+          "eventCount": 0,
+          "keyEvents": 0
+        },
+        {
+          "date": "2026-10-26",
+          "sessions": 1,
+          "activeUsers": 1,
+          "totalUsers": 1,
+          "newUsers": 1,
+          "screenPageViews": 1,
+          "engagementRate": 1,
+          "averageSessionDuration": 62.284699,
+          "bounceRate": 0,
+          "eventCount": 5,
+          "keyEvents": 0
+        },
+        {
+          "date": "2026-10-27",
+          "sessions": 0,
+          "activeUsers": 0,
+          "totalUsers": 0,
+          "newUsers": 0,
+          "screenPageViews": 0,
+          "engagementRate": 0,
+          "averageSessionDuration": 0,
+          "bounceRate": 0,
+          "eventCount": 0,
+          "keyEvents": 0
+        },
+        {
+          "date": "2026-10-28",
+          "sessions": 0,
+          "activeUsers": 0,
+          "totalUsers": 0,
+          "newUsers": 0,
+          "screenPageViews": 0,
+          "engagementRate": 0,
+          "averageSessionDuration": 0,
+          "bounceRate": 0,
+          "eventCount": 0,
+          "keyEvents": 0
+        },
+        {
+          "date": "2026-10-29",
+          "sessions": 0,
+          "activeUsers": 0,
+          "totalUsers": 0,
+          "newUsers": 0,
+          "screenPageViews": 0,
+          "engagementRate": 0,
+          "averageSessionDuration": 0,
+          "bounceRate": 0,
+          "eventCount": 0,
+          "keyEvents": 0
+        },
+        {
+          "date": "2026-10-30",
+          "sessions": 0,
+          "activeUsers": 0,
+          "totalUsers": 0,
+          "newUsers": 0,
+          "screenPageViews": 0,
+          "engagementRate": 0,
+          "averageSessionDuration": 0,
+          "bounceRate": 0,
+          "eventCount": 0,
+          "keyEvents": 0
+        },
+        {
+          "date": "2026-10-31",
+          "sessions": 0,
+          "activeUsers": 0,
+          "totalUsers": 0,
+          "newUsers": 0,
+          "screenPageViews": 0,
+          "engagementRate": 0,
+          "averageSessionDuration": 0,
+          "bounceRate": 0,
+          "eventCount": 0,
+          "keyEvents": 0
+        }
+      ],
+      "currencyCode": "USD",
+      "timeZone": "America/Chicago",
+      "dataSource": "ga4-api",
+      "siteScope": null,
+      "comparisonHasData": true,
+      "ordering": {
+        "timeseries": {
+          "sortedBy": "date",
+          "sortOrder": "asc"
+        },
+        "prevTimeseries": {
+          "sortedBy": "date",
+          "sortOrder": "asc"
+        }
+      }
+    },
+    "organicSearchBlogLandingRows": {
+      "siteUrl": "https://www.cashasis.com/",
+      "propertyId": "properties/439983808",
+      "siteScope": null,
+      "dataSource": "ga4-api",
+      "timeZone": "America/Chicago",
+      "range": {
+        "startDate": "2026-11-01",
+        "endDate": "2026-11-30"
+      },
+      "comparisonRange": {
+        "startDate": "2026-10-01",
+        "endDate": "2026-10-31"
+      },
+      "hasComparison": true,
+      "dimension": "landingPage",
+      "secondaryDimension": null,
+      "metrics": [
+        "sessions",
+        "activeUsers",
+        "bounceRate",
+        "keyEvents",
+        "totalRevenue"
+      ],
+      "rowCount": 7,
+      "totalRows": 7,
+      "truncated": false,
+      "listKey": "rows",
+      "sortedBy": "sessions",
+      "sortOrder": "desc",
+      "rows": [
+        {
+          "key": "/blog/paid-off-mortgage-lien-release-houston",
+          "sessions": 1,
+          "prevSessions": 0,
+          "activeUsers": 1,
+          "prevActiveUsers": 0,
+          "bounceRate": 0,
+          "prevBounceRate": 0,
+          "keyEvents": 0,
+          "prevKeyEvents": 0,
+          "totalRevenue": 0,
+          "prevTotalRevenue": 0
+        },
+        {
+          "key": "/blog/dont-live-in-area-vacant-property-risk",
+          "sessions": 0,
+          "prevSessions": 2,
+          "activeUsers": 0,
+          "prevActiveUsers": 2,
+          "bounceRate": 0,
+          "prevBounceRate": 1,
+          "keyEvents": 0,
+          "prevKeyEvents": 0,
+          "totalRevenue": 0,
+          "prevTotalRevenue": 0
+        },
+        {
+          "key": "/blog/existing-survey-when-selling-texas-house",
+          "sessions": 0,
+          "prevSessions": 1,
+          "activeUsers": 0,
+          "prevActiveUsers": 1,
+          "bounceRate": 0,
+          "prevBounceRate": 0,
+          "keyEvents": 0,
+          "prevKeyEvents": 0,
+          "totalRevenue": 0,
+          "prevTotalRevenue": 0
+        },
+        {
+          "key": "/blog/sell-house-behind-on-taxes-houston",
+          "sessions": 0,
+          "prevSessions": 2,
+          "activeUsers": 0,
+          "prevActiveUsers": 1,
+          "bounceRate": 0,
+          "prevBounceRate": 0.5,
+          "keyEvents": 0,
+          "prevKeyEvents": 0,
+          "totalRevenue": 0,
+          "prevTotalRevenue": 0
+        },
+        {
+          "key": "/blog/sell-house-fast-fort-bend-county-tx",
+          "sessions": 0,
+          "prevSessions": 1,
+          "activeUsers": 0,
+          "prevActiveUsers": 1,
+          "bounceRate": 0,
+          "prevBounceRate": 0,
+          "keyEvents": 0,
+          "prevKeyEvents": 0,
+          "totalRevenue": 0,
+          "prevTotalRevenue": 0
+        },
+        {
+          "key": "/blog/selling-as-is-what-it-actually-means",
+          "sessions": 0,
+          "prevSessions": 1,
+          "activeUsers": 0,
+          "prevActiveUsers": 1,
+          "bounceRate": 0,
+          "prevBounceRate": 1,
+          "keyEvents": 0,
+          "prevKeyEvents": 0,
+          "totalRevenue": 0,
+          "prevTotalRevenue": 0
+        },
+        {
+          "key": "/blog/what-can-you-skip-selling-cash-as-is",
+          "sessions": 0,
+          "prevSessions": 1,
+          "activeUsers": 0,
+          "prevActiveUsers": 1,
+          "bounceRate": 0,
+          "prevBounceRate": 1,
+          "keyEvents": 0,
+          "prevKeyEvents": 0,
+          "totalRevenue": 0,
+          "prevTotalRevenue": 0
+        }
+      ]
+    },
+    "note": "Original Organic Search session attribution and allowed hostnames; not all CTA sessions. Full requested rows returned, no missing October baseline here. Raw/key events are not validated sellers."
+  },
+  "maturityAssessment": {
+    "status": "partial_attribution_revision_window",
+    "asOf": "2026-12-03",
+    "source": "https://support.google.com/analytics/answer/11198161",
+    "sourceAccessedAt": "2026-12-03",
+    "typicalProcessing": "24\u201348hours; not guarantee",
+    "lateArrivalWindowDays": 7,
+    "keyEventAttributionRevisionWindowDays": 12,
+    "reason": "Fresh official documentation retains late-arrival and attribution revision windows; November30 still inside both. Do not mark completed or delivered from this partial snapshot.",
+    "nextExistingRunReassessment": "2026-12-08",
+    "finalAttributionReassessmentNoEarlierThan": "2026-12-13",
+    "requiredWatermarkForever": false
+  },
+  "currentIndexingCoverage": {
+    "eligibleSitemapURLs": 226,
+    "eligibleBlogArticles": 198,
+    "retainedActualInspectionCoverage": 226,
+    "retainedActualBlogCoverage": 198,
+    "indexedTotal": 209,
+    "indexedBlogArticles": 182,
+    "unavailable": 0,
+    "latestObservationRange": [
+      "2026-11-06T14:40:39.257021+00:00",
+      "2026-12-02T14:48:55.975605+00:00"
+    ],
+    "basis": "Retained actual Google observations on mixed dates; zero new URL inspections today, not a current census.",
+    "observedAt": "2026-12-03T14:07:29.985886+00:00"
+  },
+  "historicalIndexingLimit": "No current December observation backdated into November month-end coverage; use retained comparable dated snapshots only in final review.",
+  "pageEvidence": {
+    "siteUrl": "https://www.cashasis.com/",
+    "startDate": "2026-11-01",
+    "endDate": "2026-11-30",
+    "dimensions": [
+      "page"
+    ],
+    "searchType": "web",
+    "rowCount": 98,
+    "listKey": "rows",
+    "sortedBy": "clicks",
+    "sortOrder": "desc",
+    "coverage": {
+      "rowsReturned": 98,
+      "rowsTotal": 98,
+      "clicksCovered": 1,
+      "impressionsCovered": 1,
+      "hiddenClicksShare": 0,
+      "hiddenImpressionsShare": 0,
+      "totalsFrom": "get_site_summary",
+      "siteTotals": {
+        "clicks": 1,
+        "impressions": 888,
+        "ctrPercent": 0.11,
+        "avgPositionWeighted": 27.75
+      },
+      "scope": "property",
+      "sharesOf": "siteTotals"
+    },
+    "rows": [
+      {
+        "keys": [
+          "https://www.cashasis.com/"
+        ],
+        "clicks": 1,
+        "impressions": 39,
+        "ctr": 2.564102564102564,
+        "position": 31.384615384615383
+      },
+      {
+        "keys": [
+          "https://www.cashasis.com/accessibility/"
+        ],
+        "clicks": 0,
+        "impressions": 4,
+        "ctr": 0,
+        "position": 6.25
+      },
+      {
+        "keys": [
+          "https://www.cashasis.com/after-you-sign/"
+        ],
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 8
+      },
+      {
+        "keys": [
+          "https://www.cashasis.com/blog/cash-as-is-vs-listing/"
+        ],
+        "clicks": 0,
+        "impressions": 5,
+        "ctr": 0,
+        "position": 7.2
+      },
+      {
+        "keys": [
+          "https://www.cashasis.com/blog/cash-offer-while-house-listed-houston/"
+        ],
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 7
+      },
+      {
+        "keys": [
+          "https://www.cashasis.com/blog/empty-house-problems-dont-wait/"
+        ],
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 9
+      },
+      {
+        "keys": [
+          "https://www.cashasis.com/blog/existing-survey-when-selling-texas-house/"
+        ],
+        "clicks": 0,
+        "impressions": 6,
+        "ctr": 0,
+        "position": 12.166666666666666
+      },
+      {
+        "keys": [
+          "https://www.cashasis.com/blog/federal-tax-lien-selling-houston-house/"
+        ],
+        "clicks": 0,
+        "impressions": 4,
+        "ctr": 0,
+        "position": 51.75
+      },
+      {
+        "keys": [
+          "https://www.cashasis.com/blog/fha-appraisal-repairs-selling-houston-house/"
+        ],
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 41
+      },
+      {
+        "keys": [
+          "https://www.cashasis.com/blog/fha-partial-claim-selling-houston-house/"
+        ],
+        "clicks": 0,
+        "impressions": 2,
+        "ctr": 0,
+        "position": 87.5
+      },
+      {
+        "keys": [
+          "https://www.cashasis.com/blog/firpta-withholding-selling-houston-house/"
+        ],
+        "clicks": 0,
+        "impressions": 3,
+        "ctr": 0,
+        "position": 37
+      },
+      {
+        "keys": [
+          "https://www.cashasis.com/blog/hcad-tax-value-vs-cash-offer-harris-county/"
+        ],
+        "clicks": 0,
+        "impressions": 5,
+        "ctr": 0,
+        "position": 24.8
+      },
+      {
+        "keys": [
+          "https://www.cashasis.com/blog/hoa-resale-documents-texas-house-sale/"
+        ],
+        "clicks": 0,
+        "impressions": 8,
+        "ctr": 0,
+        "position": 7.125
+      },
+      {
+        "keys": [
+          "https://www.cashasis.com/blog/home-warranty-plan-selling-houston-house/"
+        ],
+        "clicks": 0,
+        "impressions": 3,
+        "ctr": 0,
+        "position": 25
+      },
+      {
+        "keys": [
+          "https://www.cashasis.com/blog/houston-condo-special-assessment-sale-records/"
+        ],
+        "clicks": 0,
+        "impressions": 2,
+        "ctr": 0,
+        "position": 79.5
+      },
+      {
+        "keys": [
+          "https://www.cashasis.com/blog/houston-september-2026-market-selling-timeline/"
+        ],
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 6
+      },
+      {
+        "keys": [
+          "https://www.cashasis.com/blog/how-late-sell-before-foreclosure-texas/"
+        ],
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 9
+      },
+      {
+        "keys": [
+          "https://www.cashasis.com/blog/inherited-house-probate-detroit/"
+        ],
+        "clicks": 0,
+        "impressions": 2,
+        "ctr": 0,
+        "position": 7.5
+      },
+      {
+        "keys": [
+          "https://www.cashasis.com/blog/inherited-property-leave-belongings-as-is/"
+        ],
+        "clicks": 0,
+        "impressions": 4,
+        "ctr": 0,
+        "position": 2.5
+      },
+      {
+        "keys": [
+          "https://www.cashasis.com/blog/mold-remediation-certificate-selling-texas-house/"
+        ],
+        "clicks": 0,
+        "impressions": 11,
+        "ctr": 0,
+        "position": 71.63636363636364
+      },
+      {
+        "keys": [
+          "https://www.cashasis.com/blog/mortgage-escrow-refund-after-selling-houston-house/"
+        ],
+        "clicks": 0,
+        "impressions": 7,
+        "ctr": 0,
+        "position": 22.857142857142858
+      },
+      {
+        "keys": [
+          "https://www.cashasis.com/blog/need-time-move-after-selling-houston-house/"
+        ],
+        "clicks": 0,
+        "impressions": 2,
+        "ctr": 0,
+        "position": 9
+      },
+      {
+        "keys": [
+          "https://www.cashasis.com/blog/one-heir-refuses-sell-house-texas/"
+        ],
+        "clicks": 0,
+        "impressions": 10,
+        "ctr": 0,
+        "position": 18.6
+      },
+      {
+        "keys": [
+          "https://www.cashasis.com/blog/paid-off-mortgage-lien-release-houston/"
+        ],
+        "clicks": 0,
+        "impressions": 32,
+        "ctr": 0,
+        "position": 12.625
+      },
+      {
+        "keys": [
+          "https://www.cashasis.com/blog/power-of-attorney-selling-houston-house/"
+        ],
+        "clicks": 0,
+        "impressions": 7,
+        "ctr": 0,
+        "position": 52.142857142857146
+      },
+      {
+        "keys": [
+          "https://www.cashasis.com/blog/private-transfer-fee-selling-houston-house/"
+        ],
+        "clicks": 0,
+        "impressions": 6,
+        "ctr": 0,
+        "position": 60.166666666666664
+      },
+      {
+        "keys": [
+          "https://www.cashasis.com/blog/property-deed-alert-before-selling-harris-county/"
+        ],
+        "clicks": 0,
+        "impressions": 8,
+        "ctr": 0,
+        "position": 10
+      },
+      {
+        "keys": [
+          "https://www.cashasis.com/blog/property-tax-proration-selling-houston-house/"
+        ],
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 1
+      },
+      {
+        "keys": [
+          "https://www.cashasis.com/blog/replace-air-conditioner-before-selling-houston-house/"
+        ],
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 55
+      },
+      {
+        "keys": [
+          "https://www.cashasis.com/blog/security-deposit-when-selling-texas-rental/"
+        ],
+        "clicks": 0,
+        "impressions": 13,
+        "ctr": 0,
+        "position": 36.69230769230769
+      },
+      {
+        "keys": [
+          "https://www.cashasis.com/blog/sell-before-foreclosure-sale/"
+        ],
+        "clicks": 0,
+        "impressions": 6,
+        "ctr": 0,
+        "position": 10
+      },
+      {
+        "keys": [
+          "https://www.cashasis.com/blog/sell-before-foreclosure-texas/"
+        ],
+        "clicks": 0,
+        "impressions": 2,
+        "ctr": 0,
+        "position": 32.5
+      },
+      {
+        "keys": [
+          "https://www.cashasis.com/blog/sell-fire-damaged-house-detroit/"
+        ],
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 20
+      },
+      {
+        "keys": [
+          "https://www.cashasis.com/blog/sell-house-as-is-houston/"
+        ],
+        "clicks": 0,
+        "impressions": 91,
+        "ctr": 0,
+        "position": 63.23076923076923
+      },
+      {
+        "keys": [
+          "https://www.cashasis.com/blog/sell-house-behind-on-taxes-houston/"
+        ],
+        "clicks": 0,
+        "impressions": 30,
+        "ctr": 0,
+        "position": 12.2
+      },
+      {
+        "keys": [
+          "https://www.cashasis.com/blog/sell-house-delinquent-property-taxes-texas/"
+        ],
+        "clicks": 0,
+        "impressions": 45,
+        "ctr": 0,
+        "position": 14.777777777777779
+      },
+      {
+        "keys": [
+          "https://www.cashasis.com/blog/sell-house-fast-baytown-tx/"
+        ],
+        "clicks": 0,
+        "impressions": 3,
+        "ctr": 0,
+        "position": 15
+      },
+      {
+        "keys": [
+          "https://www.cashasis.com/blog/sell-house-fast-cypress-tx/"
+        ],
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 38
+      },
+      {
+        "keys": [
+          "https://www.cashasis.com/blog/sell-house-fast-fort-bend-county-tx/"
+        ],
+        "clicks": 0,
+        "impressions": 12,
+        "ctr": 0,
+        "position": 22.083333333333332
+      },
+      {
+        "keys": [
+          "https://www.cashasis.com/blog/sell-house-fast-harris-county-tx/"
+        ],
+        "clicks": 0,
+        "impressions": 4,
+        "ctr": 0,
+        "position": 16.25
+      },
+      {
+        "keys": [
+          "https://www.cashasis.com/blog/sell-house-fast-katy-question/"
+        ],
+        "clicks": 0,
+        "impressions": 3,
+        "ctr": 0,
+        "position": 6
+      },
+      {
+        "keys": [
+          "https://www.cashasis.com/blog/sell-house-fast-missouri-city-tx/"
+        ],
+        "clicks": 0,
+        "impressions": 113,
+        "ctr": 0,
+        "position": 15.424778761061948
+      },
+      {
+        "keys": [
+          "https://www.cashasis.com/blog/sell-house-multiple-owners-heirs-houston/"
+        ],
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 10
+      },
+      {
+        "keys": [
+          "https://www.cashasis.com/blog/sell-house-needs-repairs-baytown-tx/"
+        ],
+        "clicks": 0,
+        "impressions": 6,
+        "ctr": 0,
+        "position": 5.666666666666667
+      },
+      {
+        "keys": [
+          "https://www.cashasis.com/blog/sell-house-needs-repairs-cypress-tx/"
+        ],
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 2
+      },
+      {
+        "keys": [
+          "https://www.cashasis.com/blog/sell-house-needs-repairs-humble-tx/"
+        ],
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 1
+      },
+      {
+        "keys": [
+          "https://www.cashasis.com/blog/sell-house-needs-repairs-spring-tx/"
+        ],
+        "clicks": 0,
+        "impressions": 11,
+        "ctr": 0,
+        "position": 12.454545454545455
+      },
+      {
+        "keys": [
+          "https://www.cashasis.com/blog/sell-house-owner-died-texas/"
+        ],
+        "clicks": 0,
+        "impressions": 15,
+        "ctr": 0,
+        "position": 6.733333333333333
+      },
+      {
+        "keys": [
+          "https://www.cashasis.com/blog/sell-house-with-liens-houston/"
+        ],
+        "clicks": 0,
+        "impressions": 3,
+        "ctr": 0,
+        "position": 21
+      },
+      {
+        "keys": [
+          "https://www.cashasis.com/blog/sell-house-without-realtor-houston/"
+        ],
+        "clicks": 0,
+        "impressions": 3,
+        "ctr": 0,
+        "position": 21
+      },
+      {
+        "keys": [
+          "https://www.cashasis.com/blog/sell-house-without-repairs-houston/"
+        ],
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 17
+      },
+      {
+        "keys": [
+          "https://www.cashasis.com/blog/sell-inherited-house-katy-tx/"
+        ],
+        "clicks": 0,
+        "impressions": 5,
+        "ctr": 0,
+        "position": 19
+      },
+      {
+        "keys": [
+          "https://www.cashasis.com/blog/sell-inherited-house-montgomery-county/"
+        ],
+        "clicks": 0,
+        "impressions": 16,
+        "ctr": 0,
+        "position": 15
+      },
+      {
+        "keys": [
+          "https://www.cashasis.com/blog/sell-inherited-house-spring-tx/"
+        ],
+        "clicks": 0,
+        "impressions": 7,
+        "ctr": 0,
+        "position": 11
+      },
+      {
+        "keys": [
+          "https://www.cashasis.com/blog/sell-inherited-house-sugar-land/"
+        ],
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 15
+      },
+      {
+        "keys": [
+          "https://www.cashasis.com/blog/sell-preforeclosure-house-montgomery-county/"
+        ],
+        "clicks": 0,
+        "impressions": 3,
+        "ctr": 0,
+        "position": 12.333333333333334
+      },
+      {
+        "keys": [
+          "https://www.cashasis.com/blog/sell-property-with-delinquent-taxes/"
+        ],
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 11
+      },
+      {
+        "keys": [
+          "https://www.cashasis.com/blog/sell-rental-property-spring-tx/"
+        ],
+        "clicks": 0,
+        "impressions": 6,
+        "ctr": 0,
+        "position": 2.666666666666667
+      },
+      {
+        "keys": [
+          "https://www.cashasis.com/blog/sell-rental-with-tenants-texas/"
+        ],
+        "clicks": 0,
+        "impressions": 7,
+        "ctr": 0,
+        "position": 34.57142857142857
+      },
+      {
+        "keys": [
+          "https://www.cashasis.com/blog/sell-texas-house-with-property-tax-deferral/"
+        ],
+        "clicks": 0,
+        "impressions": 2,
+        "ctr": 0,
+        "position": 39
+      },
+      {
+        "keys": [
+          "https://www.cashasis.com/blog/sell-vacant-house-baytown-tx/"
+        ],
+        "clicks": 0,
+        "impressions": 5,
+        "ctr": 0,
+        "position": 10.4
+      },
+      {
+        "keys": [
+          "https://www.cashasis.com/blog/sell-vacant-house-missouri-city-tx/"
+        ],
+        "clicks": 0,
+        "impressions": 67,
+        "ctr": 0,
+        "position": 28.776119402985074
+      },
+      {
+        "keys": [
+          "https://www.cashasis.com/blog/sell-vacant-house-spring-tx/"
+        ],
+        "clicks": 0,
+        "impressions": 4,
+        "ctr": 0,
+        "position": 6.5
+      },
+      {
+        "keys": [
+          "https://www.cashasis.com/blog/selling-as-is-what-it-actually-means/"
+        ],
+        "clicks": 0,
+        "impressions": 11,
+        "ctr": 0,
+        "position": 8.90909090909091
+      },
+      {
+        "keys": [
+          "https://www.cashasis.com/blog/selling-fort-bend-house-septic-system/"
+        ],
+        "clicks": 0,
+        "impressions": 6,
+        "ctr": 0,
+        "position": 6.666666666666667
+      },
+      {
+        "keys": [
+          "https://www.cashasis.com/blog/selling-house-houston-historic-district/"
+        ],
+        "clicks": 0,
+        "impressions": 6,
+        "ctr": 0,
+        "position": 30.166666666666668
+      },
+      {
+        "keys": [
+          "https://www.cashasis.com/blog/selling-houston-area-house-private-water-well/"
+        ],
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 10
+      },
+      {
+        "keys": [
+          "https://www.cashasis.com/blog/selling-houston-house-from-out-of-state-signing/"
+        ],
+        "clicks": 0,
+        "impressions": 3,
+        "ctr": 0,
+        "position": 53.666666666666664
+      },
+      {
+        "keys": [
+          "https://www.cashasis.com/blog/selling-houston-house-mortgage-forbearance/"
+        ],
+        "clicks": 0,
+        "impressions": 2,
+        "ctr": 0,
+        "position": 24.5
+      },
+      {
+        "keys": [
+          "https://www.cashasis.com/blog/selling-houston-house-open-heloc/"
+        ],
+        "clicks": 0,
+        "impressions": 3,
+        "ctr": 0,
+        "position": 26.333333333333332
+      },
+      {
+        "keys": [
+          "https://www.cashasis.com/blog/selling-houston-house-pending-property-tax-protest/"
+        ],
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 11
+      },
+      {
+        "keys": [
+          "https://www.cashasis.com/blog/selling-houston-house-reverse-mortgage/"
+        ],
+        "clicks": 0,
+        "impressions": 8,
+        "ctr": 0,
+        "position": 40
+      },
+      {
+        "keys": [
+          "https://www.cashasis.com/blog/selling-houston-house-roof-damage-repair-or-as-is/"
+        ],
+        "clicks": 0,
+        "impressions": 2,
+        "ctr": 0,
+        "position": 20
+      },
+      {
+        "keys": [
+          "https://www.cashasis.com/blog/selling-houston-house-sba-disaster-loan-lien/"
+        ],
+        "clicks": 0,
+        "impressions": 2,
+        "ctr": 0,
+        "position": 2.5
+      },
+      {
+        "keys": [
+          "https://www.cashasis.com/blog/selling-houston-house-sewer-line-problem/"
+        ],
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 1
+      },
+      {
+        "keys": [
+          "https://www.cashasis.com/blog/selling-houston-house-solar-panels-contract-checklist/"
+        ],
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 1
+      },
+      {
+        "keys": [
+          "https://www.cashasis.com/blog/selling-houston-house-suspected-asbestos/"
+        ],
+        "clicks": 0,
+        "impressions": 5,
+        "ctr": 0,
+        "position": 38
+      },
+      {
+        "keys": [
+          "https://www.cashasis.com/blog/selling-houston-house-va-loan-assumption/"
+        ],
+        "clicks": 0,
+        "impressions": 4,
+        "ctr": 0,
+        "position": 28.25
+      },
+      {
+        "keys": [
+          "https://www.cashasis.com/blog/still-paying-unused-property/"
+        ],
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 6
+      },
+      {
+        "keys": [
+          "https://www.cashasis.com/blog/stop-foreclosure-houston/"
+        ],
+        "clicks": 0,
+        "impressions": 88,
+        "ctr": 0,
+        "position": 44.18181818181818
+      },
+      {
+        "keys": [
+          "https://www.cashasis.com/blog/termite-report-before-selling-houston-house/"
+        ],
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 1
+      },
+      {
+        "keys": [
+          "https://www.cashasis.com/blog/understanding-your-pre-foreclosure-timeline/"
+        ],
+        "clicks": 0,
+        "impressions": 2,
+        "ctr": 0,
+        "position": 6.5
+      },
+      {
+        "keys": [
+          "https://www.cashasis.com/blog/vacant-house-insurance-while-selling-houston/"
+        ],
+        "clicks": 0,
+        "impressions": 23,
+        "ctr": 0,
+        "position": 20.608695652173914
+      },
+      {
+        "keys": [
+          "https://www.cashasis.com/blog/water-district-notice-selling-houston-area-house/"
+        ],
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 10
+      },
+      {
+        "keys": [
+          "https://www.cashasis.com/blog/what-happens-back-taxes-when-you-sell/"
+        ],
+        "clicks": 0,
+        "impressions": 2,
+        "ctr": 0,
+        "position": 4.5
+      },
+      {
+        "keys": [
+          "https://www.cashasis.com/blog/when-to-transfer-utilities-selling-houston-house/"
+        ],
+        "clicks": 0,
+        "impressions": 13,
+        "ctr": 0,
+        "position": 5
+      },
+      {
+        "keys": [
+          "https://www.cashasis.com/careers/"
+        ],
+        "clicks": 0,
+        "impressions": 5,
+        "ctr": 0,
+        "position": 5
+      },
+      {
+        "keys": [
+          "https://www.cashasis.com/closing-timeline/"
+        ],
+        "clicks": 0,
+        "impressions": 14,
+        "ctr": 0,
+        "position": 7.071428571428571
+      },
+      {
+        "keys": [
+          "https://www.cashasis.com/compare-the-net/"
+        ],
+        "clicks": 0,
+        "impressions": 2,
+        "ctr": 0,
+        "position": 7.5
+      },
+      {
+        "keys": [
+          "https://www.cashasis.com/disclaimer/"
+        ],
+        "clicks": 0,
+        "impressions": 4,
+        "ctr": 0,
+        "position": 5.75
+      },
+      {
+        "keys": [
+          "https://www.cashasis.com/fix-it-or-sell-it/"
+        ],
+        "clicks": 0,
+        "impressions": 24,
+        "ctr": 0,
+        "position": 49.416666666666664
+      },
+      {
+        "keys": [
+          "https://www.cashasis.com/lending-partners/"
+        ],
+        "clicks": 0,
+        "impressions": 7,
+        "ctr": 0,
+        "position": 46.57142857142857
+      },
+      {
+        "keys": [
+          "https://www.cashasis.com/privacy/"
+        ],
+        "clicks": 0,
+        "impressions": 4,
+        "ctr": 0,
+        "position": 3.25
+      },
+      {
+        "keys": [
+          "https://www.cashasis.com/referrals/"
+        ],
+        "clicks": 0,
+        "impressions": 4,
+        "ctr": 0,
+        "position": 5.25
+      },
+      {
+        "keys": [
+          "https://www.cashasis.com/seller-faq/"
+        ],
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 9
+      },
+      {
+        "keys": [
+          "https://www.cashasis.com/sms-tcpa/"
+        ],
+        "clicks": 0,
+        "impressions": 4,
+        "ctr": 0,
+        "position": 9
+      },
+      {
+        "keys": [
+          "https://www.cashasis.com/terms/"
+        ],
+        "clicks": 0,
+        "impressions": 7,
+        "ctr": 0,
+        "position": 3.7142857142857144
+      },
+      {
+        "keys": [
+          "https://www.cashasis.com/the-cost-of-waiting/"
+        ],
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 11
+      }
+    ],
+    "pagination": {
+      "limit": 250,
+      "offset": 0,
+      "returned": 98,
+      "hasMore": false,
+      "note": "Showing all 98 rows."
+    },
+    "dataSource": "api",
+    "settledThrough": "2026-12-01",
+    "dataMaturity": {
+      "firstIncompleteDate": "2026-12-02",
+      "settledThrough": "2026-12-01",
+      "dateBasis": "America/Los_Angeles",
+      "source": "gsc-api-metadata",
+      "probe": {
+        "searchType": "web",
+        "startDate": "2026-11-24",
+        "endDate": "2026-12-03",
+        "dataState": "all"
+      }
+    }
+  },
+  "priorities": [
+    "Review MissouriCity commercial versus vacancy first answer/query roles before more city pages.",
+    "Review broad Houston/Texas tax claims and scope before approved revisions.",
+    "Keep paid-mortgage release guide as distinct useful support; no automatic lengthening."
+  ],
+  "validatedSellerLeads": null,
+  "qualifiedSellerLeads": null,
+  "agreements": null,
+  "fundedRetainedGP": null,
+  "remainingReview": [
+    "Reassess traffic late arrivals and final attribution in existing daily runs.",
+    "Complete comparable query-position and November publication/held inventory before final delivery.",
+    "Validate seller outcomes only if actual deduplicated evidence becomes available."
+  ],
+  "newDashboard": false,
+  "queryPageEvidence": {
+    "current": {
+      "siteUrl": "https://www.cashasis.com/",
+      "startDate": "2026-11-01",
+      "endDate": "2026-11-30",
+      "dimensions": [
+        "query",
+        "page"
+      ],
+      "searchType": "web",
+      "rowCount": 31,
+      "listKey": "rows",
+      "sortedBy": "clicks",
+      "sortOrder": "desc",
+      "coverage": {
+        "rowsReturned": 31,
+        "rowsTotal": 31,
+        "clicksCovered": null,
+        "impressionsCovered": 0.7526,
+        "hiddenClicksShare": null,
+        "hiddenImpressionsShare": 0.2474,
+        "totalsFrom": "get_site_summary",
+        "siteTotals": {
+          "clicks": 1,
+          "impressions": 888,
+          "ctrPercent": 0.11,
+          "avgPositionWeighted": 27.75
+        },
+        "scope": "filtered",
+        "sharesOf": "filteredTotals",
+        "filteredTotals": {
+          "clicks": 0,
+          "impressions": 287,
+          "ctrPercent": 0,
+          "avgPositionWeighted": 17.79
+        }
+      },
+      "rows": [
+        {
+          "keys": [
+            "behind on mortgage sell house houston",
+            "https://www.cashasis.com/blog/paid-off-mortgage-lien-release-houston/"
+          ],
+          "clicks": 0,
+          "impressions": 1,
+          "ctr": 0,
+          "position": 56
+        },
+        {
+          "keys": [
+            "cash home buyers missouri city tx",
+            "https://www.cashasis.com/blog/sell-house-fast-missouri-city-tx/"
+          ],
+          "clicks": 0,
+          "impressions": 3,
+          "ctr": 0,
+          "position": 20
+        },
+        {
+          "keys": [
+            "sell house after job loss missouri city tx",
+            "https://www.cashasis.com/blog/sell-vacant-house-missouri-city-tx/"
+          ],
+          "clicks": 0,
+          "impressions": 1,
+          "ctr": 0,
+          "position": 39
+        },
+        {
+          "keys": [
+            "sell house due to retirement missouri city tx",
+            "https://www.cashasis.com/blog/sell-vacant-house-missouri-city-tx/"
+          ],
+          "clicks": 0,
+          "impressions": 3,
+          "ctr": 0,
+          "position": 19.333333333333332
+        },
+        {
+          "keys": [
+            "sell house with delinquent taxes",
+            "https://www.cashasis.com/blog/sell-house-behind-on-taxes-houston/"
+          ],
+          "clicks": 0,
+          "impressions": 4,
+          "ctr": 0,
+          "position": 14.25
+        },
+        {
+          "keys": [
+            "sell house with delinquent taxes",
+            "https://www.cashasis.com/blog/sell-house-delinquent-property-taxes-texas/"
+          ],
+          "clicks": 0,
+          "impressions": 9,
+          "ctr": 0,
+          "position": 19.333333333333332
+        },
+        {
+          "keys": [
+            "sell house with delinquent taxes texas",
+            "https://www.cashasis.com/blog/sell-house-delinquent-property-taxes-texas/"
+          ],
+          "clicks": 0,
+          "impressions": 7,
+          "ctr": 0,
+          "position": 23
+        },
+        {
+          "keys": [
+            "sell house with deliquent taxes",
+            "https://www.cashasis.com/blog/sell-house-behind-on-taxes-houston/"
+          ],
+          "clicks": 0,
+          "impressions": 7,
+          "ctr": 0,
+          "position": 7.428571428571429
+        },
+        {
+          "keys": [
+            "sell house with deliquent taxes",
+            "https://www.cashasis.com/blog/sell-house-delinquent-property-taxes-texas/"
+          ],
+          "clicks": 0,
+          "impressions": 6,
+          "ctr": 0,
+          "position": 8.666666666666668
+        },
+        {
+          "keys": [
+            "sell house with deliquent taxes houston",
+            "https://www.cashasis.com/blog/sell-house-behind-on-taxes-houston/"
+          ],
+          "clicks": 0,
+          "impressions": 3,
+          "ctr": 0,
+          "position": 9.666666666666666
+        },
+        {
+          "keys": [
+            "sell my home sienna tx",
+            "https://www.cashasis.com/blog/sell-house-fast-missouri-city-tx/"
+          ],
+          "clicks": 0,
+          "impressions": 3,
+          "ctr": 0,
+          "position": 24
+        },
+        {
+          "keys": [
+            "sell my house during bankruptcy missouri city tx",
+            "https://www.cashasis.com/blog/sell-house-fast-missouri-city-tx/"
+          ],
+          "clicks": 0,
+          "impressions": 1,
+          "ctr": 0,
+          "position": 13
+        },
+        {
+          "keys": [
+            "sell my house fast in missouri city",
+            "https://www.cashasis.com/blog/sell-house-fast-missouri-city-tx/"
+          ],
+          "clicks": 0,
+          "impressions": 10,
+          "ctr": 0,
+          "position": 18.8
+        },
+        {
+          "keys": [
+            "sell my house fast in texas city",
+            "https://www.cashasis.com/blog/sell-house-fast-missouri-city-tx/"
+          ],
+          "clicks": 0,
+          "impressions": 2,
+          "ctr": 0,
+          "position": 14
+        },
+        {
+          "keys": [
+            "sell my house fast missouri city",
+            "https://www.cashasis.com/blog/sell-house-fast-missouri-city-tx/"
+          ],
+          "clicks": 0,
+          "impressions": 4,
+          "ctr": 0,
+          "position": 6
+        },
+        {
+          "keys": [
+            "sell my house fast missouri city tx",
+            "https://www.cashasis.com/blog/sell-house-fast-missouri-city-tx/"
+          ],
+          "clicks": 0,
+          "impressions": 17,
+          "ctr": 0,
+          "position": 10.294117647058824
+        },
+        {
+          "keys": [
+            "sell my house fast missouri city tx",
+            "https://www.cashasis.com/blog/sell-vacant-house-missouri-city-tx/"
+          ],
+          "clicks": 0,
+          "impressions": 21,
+          "ctr": 0,
+          "position": 29.571428571428573
+        },
+        {
+          "keys": [
+            "sell my house fast texas city",
+            "https://www.cashasis.com/blog/sell-house-fast-missouri-city-tx/"
+          ],
+          "clicks": 0,
+          "impressions": 10,
+          "ctr": 0,
+          "position": 13.7
+        },
+        {
+          "keys": [
+            "sell my house fast texas city tx",
+            "https://www.cashasis.com/blog/sell-house-fast-missouri-city-tx/"
+          ],
+          "clicks": 0,
+          "impressions": 6,
+          "ctr": 0,
+          "position": 11.833333333333334
+        },
+        {
+          "keys": [
+            "sell my house missouri city tx",
+            "https://www.cashasis.com/blog/sell-house-fast-missouri-city-tx/"
+          ],
+          "clicks": 0,
+          "impressions": 7,
+          "ctr": 0,
+          "position": 14
+        },
+        {
+          "keys": [
+            "sell my house missouri city tx",
+            "https://www.cashasis.com/blog/sell-vacant-house-missouri-city-tx/"
+          ],
+          "clicks": 0,
+          "impressions": 15,
+          "ctr": 0,
+          "position": 43.93333333333333
+        },
+        {
+          "keys": [
+            "sell my house sienna tx",
+            "https://www.cashasis.com/blog/sell-house-fast-missouri-city-tx/"
+          ],
+          "clicks": 0,
+          "impressions": 2,
+          "ctr": 0,
+          "position": 28.5
+        },
+        {
+          "keys": [
+            "sell with delinquent taxes",
+            "https://www.cashasis.com/blog/sell-house-behind-on-taxes-houston/"
+          ],
+          "clicks": 0,
+          "impressions": 6,
+          "ctr": 0,
+          "position": 14.333333333333334
+        },
+        {
+          "keys": [
+            "sell with delinquent taxes",
+            "https://www.cashasis.com/blog/sell-house-delinquent-property-taxes-texas/"
+          ],
+          "clicks": 0,
+          "impressions": 11,
+          "ctr": 0,
+          "position": 14.363636363636363
+        },
+        {
+          "keys": [
+            "sell with deliquent taxes",
+            "https://www.cashasis.com/blog/sell-house-behind-on-taxes-houston/"
+          ],
+          "clicks": 0,
+          "impressions": 2,
+          "ctr": 0,
+          "position": 9
+        },
+        {
+          "keys": [
+            "sell with deliquent taxes",
+            "https://www.cashasis.com/blog/sell-house-delinquent-property-taxes-texas/"
+          ],
+          "clicks": 0,
+          "impressions": 3,
+          "ctr": 0,
+          "position": 10.333333333333334
+        },
+        {
+          "keys": [
+            "sell your house fast in missouri city tx",
+            "https://www.cashasis.com/blog/sell-house-fast-missouri-city-tx/"
+          ],
+          "clicks": 0,
+          "impressions": 7,
+          "ctr": 0,
+          "position": 13.428571428571429
+        },
+        {
+          "keys": [
+            "sell your house fast in missouri city tx",
+            "https://www.cashasis.com/blog/sell-vacant-house-missouri-city-tx/"
+          ],
+          "clicks": 0,
+          "impressions": 1,
+          "ctr": 0,
+          "position": 58
+        },
+        {
+          "keys": [
+            "we buy houses missouri city",
+            "https://www.cashasis.com/blog/sell-house-fast-missouri-city-tx/"
+          ],
+          "clicks": 0,
+          "impressions": 23,
+          "ctr": 0,
+          "position": 20.652173913043477
+        },
+        {
+          "keys": [
+            "we buy houses missouri city tx",
+            "https://www.cashasis.com/blog/sell-house-fast-missouri-city-tx/"
+          ],
+          "clicks": 0,
+          "impressions": 9,
+          "ctr": 0,
+          "position": 16
+        },
+        {
+          "keys": [
+            "we buy houses missouri city tx",
+            "https://www.cashasis.com/blog/sell-vacant-house-missouri-city-tx/"
+          ],
+          "clicks": 0,
+          "impressions": 12,
+          "ctr": 0,
+          "position": 21.333333333333332
+        }
+      ],
+      "pagination": {
+        "limit": 250,
+        "offset": 0,
+        "returned": 31,
+        "hasMore": false,
+        "note": "Showing all 31 rows."
+      },
+      "dataSource": "api",
+      "settledThrough": "2026-12-01",
+      "dataMaturity": {
+        "firstIncompleteDate": "2026-12-02",
+        "settledThrough": "2026-12-01",
+        "dateBasis": "America/Los_Angeles",
+        "source": "gsc-api-metadata",
+        "probe": {
+          "searchType": "web",
+          "startDate": "2026-11-24",
+          "endDate": "2026-12-03",
+          "dataState": "all"
+        }
+      }
+    },
+    "previous": {
+      "siteUrl": "https://www.cashasis.com/",
+      "startDate": "2026-10-01",
+      "endDate": "2026-10-31",
+      "dimensions": [
+        "query",
+        "page"
+      ],
+      "searchType": "web",
+      "rowCount": 18,
+      "listKey": "rows",
+      "sortedBy": "clicks",
+      "sortOrder": "desc",
+      "coverage": {
+        "rowsReturned": 18,
+        "rowsTotal": 18,
+        "clicksCovered": null,
+        "impressionsCovered": 0.6927,
+        "hiddenClicksShare": null,
+        "hiddenImpressionsShare": 0.3073,
+        "totalsFrom": "get_site_summary",
+        "siteTotals": {
+          "clicks": 4,
+          "impressions": 1099,
+          "ctrPercent": 0.36,
+          "avgPositionWeighted": 40.89
+        },
+        "scope": "filtered",
+        "sharesOf": "filteredTotals",
+        "filteredTotals": {
+          "clicks": 0,
+          "impressions": 192,
+          "ctrPercent": 0,
+          "avgPositionWeighted": 16.97
+        }
+      },
+      "rows": [
+        {
+          "keys": [
+            "behind on mortgage sell house houston",
+            "https://www.cashasis.com/blog/paid-off-mortgage-lien-release-houston/"
+          ],
+          "clicks": 0,
+          "impressions": 1,
+          "ctr": 0,
+          "position": 64
+        },
+        {
+          "keys": [
+            "cash home buyers missouri city tx",
+            "https://www.cashasis.com/blog/sell-house-fast-missouri-city-tx/"
+          ],
+          "clicks": 0,
+          "impressions": 7,
+          "ctr": 0,
+          "position": 15.714285714285714
+        },
+        {
+          "keys": [
+            "sell house behind on taxes",
+            "https://www.cashasis.com/blog/sell-house-behind-on-taxes-houston/"
+          ],
+          "clicks": 0,
+          "impressions": 1,
+          "ctr": 0,
+          "position": 63
+        },
+        {
+          "keys": [
+            "sell house with delinquent taxes",
+            "https://www.cashasis.com/blog/sell-house-behind-on-taxes-houston/"
+          ],
+          "clicks": 0,
+          "impressions": 1,
+          "ctr": 0,
+          "position": 14
+        },
+        {
+          "keys": [
+            "sell house with delinquent taxes",
+            "https://www.cashasis.com/blog/sell-house-delinquent-property-taxes-texas/"
+          ],
+          "clicks": 0,
+          "impressions": 4,
+          "ctr": 0,
+          "position": 18
+        },
+        {
+          "keys": [
+            "sell house with deliquent taxes",
+            "https://www.cashasis.com/blog/sell-house-delinquent-property-taxes-texas/"
+          ],
+          "clicks": 0,
+          "impressions": 4,
+          "ctr": 0,
+          "position": 7
+        },
+        {
+          "keys": [
+            "sell my home sienna tx",
+            "https://www.cashasis.com/blog/sell-house-fast-missouri-city-tx/"
+          ],
+          "clicks": 0,
+          "impressions": 2,
+          "ctr": 0,
+          "position": 45.5
+        },
+        {
+          "keys": [
+            "sell my house fast in missouri city",
+            "https://www.cashasis.com/blog/sell-house-fast-missouri-city-tx/"
+          ],
+          "clicks": 0,
+          "impressions": 24,
+          "ctr": 0,
+          "position": 13.833333333333334
+        },
+        {
+          "keys": [
+            "sell my house fast missouri city",
+            "https://www.cashasis.com/blog/sell-house-fast-missouri-city-tx/"
+          ],
+          "clicks": 0,
+          "impressions": 12,
+          "ctr": 0,
+          "position": 14
+        },
+        {
+          "keys": [
+            "sell my house fast missouri city tx",
+            "https://www.cashasis.com/blog/sell-house-fast-missouri-city-tx/"
+          ],
+          "clicks": 0,
+          "impressions": 30,
+          "ctr": 0,
+          "position": 15.033333333333333
+        },
+        {
+          "keys": [
+            "sell my house missouri city tx",
+            "https://www.cashasis.com/blog/sell-house-fast-missouri-city-tx/"
+          ],
+          "clicks": 0,
+          "impressions": 2,
+          "ctr": 0,
+          "position": 35
+        },
+        {
+          "keys": [
+            "sell my house sienna tx",
+            "https://www.cashasis.com/blog/sell-house-fast-missouri-city-tx/"
+          ],
+          "clicks": 0,
+          "impressions": 2,
+          "ctr": 0,
+          "position": 44.5
+        },
+        {
+          "keys": [
+            "sell with delinquent taxes",
+            "https://www.cashasis.com/blog/sell-house-behind-on-taxes-houston/"
+          ],
+          "clicks": 0,
+          "impressions": 1,
+          "ctr": 0,
+          "position": 16
+        },
+        {
+          "keys": [
+            "sell with deliquent taxes",
+            "https://www.cashasis.com/blog/sell-house-behind-on-taxes-houston/"
+          ],
+          "clicks": 0,
+          "impressions": 1,
+          "ctr": 0,
+          "position": 11
+        },
+        {
+          "keys": [
+            "sell your house fast in missouri city tx",
+            "https://www.cashasis.com/blog/sell-house-fast-missouri-city-tx/"
+          ],
+          "clicks": 0,
+          "impressions": 7,
+          "ctr": 0,
+          "position": 11.428571428571429
+        },
+        {
+          "keys": [
+            "texas tax deed sales law",
+            "https://www.cashasis.com/blog/sell-house-delinquent-property-taxes-texas/"
+          ],
+          "clicks": 0,
+          "impressions": 1,
+          "ctr": 0,
+          "position": 26
+        },
+        {
+          "keys": [
+            "we buy houses missouri city",
+            "https://www.cashasis.com/blog/sell-house-fast-missouri-city-tx/"
+          ],
+          "clicks": 0,
+          "impressions": 15,
+          "ctr": 0,
+          "position": 12.533333333333333
+        },
+        {
+          "keys": [
+            "we buy houses missouri city tx",
+            "https://www.cashasis.com/blog/sell-house-fast-missouri-city-tx/"
+          ],
+          "clicks": 0,
+          "impressions": 18,
+          "ctr": 0,
+          "position": 15.222222222222221
+        }
+      ],
+      "pagination": {
+        "limit": 250,
+        "offset": 0,
+        "returned": 18,
+        "hasMore": false,
+        "note": "Showing all 18 rows."
+      },
+      "dataSource": "api",
+      "settledThrough": "2026-12-01",
+      "dataMaturity": {
+        "firstIncompleteDate": "2026-12-02",
+        "settledThrough": "2026-12-01",
+        "dateBasis": "America/Los_Angeles",
+        "source": "gsc-api-metadata",
+        "probe": {
+          "searchType": "web",
+          "startDate": "2026-11-24",
+          "endDate": "2026-12-03",
+          "dataState": "all"
+        }
+      }
+    }
+  },
+  "queryEvidenceLimit": "Complete requested focused rows; anonymized query omissions remain. No sustained same-query gains inferred from different page mixtures."
+}

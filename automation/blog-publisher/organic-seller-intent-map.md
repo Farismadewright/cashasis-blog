@@ -358,3 +358,11 @@ Blog GSC Oct25–31:322 impressions/0clicks versus144/0, weighted average positi
 - Insurance-estimate proceeds, post-closing protest adjustment and listing-expiration broker-fee variants held for existing dedicated coverage; no article or live rewrite.
 - Detroit fire guide has two actual CNI observationsNov30/Dec2 after retained indexed evidenceNov2. Live eligibility passes; contextual-link gap persists and insurance-payout wording needs scoped editorial review. Cause not established; no automatic indexing request or unapproved rewrite. Houston listed-sale guide remains indexed.
 - Fresh GSC maturity metadata unavailable (probe deadline). ReturnedNov2–29 data remains803impressions/1click; no newly verified full-November settlement. Monthly report remains retryable. GA4 same returned period1originalOrganicSearch blog session/keyEvents0; validated sellers,agreements and funded retained GP unavailable. Existing Lead Acquisition Engine/COO evidence: `automation/blog-publisher/runs/2026-12-02.json`.
+
+
+### December3,2026 — retained organic acquisition evidence
+
+- Year-end tax-proration, moving-cash escrow and termite-warranty renewal variants held for current dedicated coverage. No new article or protected-source changes; ownerPR56–59preserved.
+- FullNovember GSC888impressions/1click/position27.75 versus fullOctober1099/4/40.89; months30versus31days. Site originalOrganicSearch sessions5versus17 and blog landing1versus8;recorded keyEvents0. These are partial monthly observations while late arrivals and attribution can revise, not validated sellers or a joined funnel.
+- Current inventory226URLs/198blogs matches retained monitoring. No Google inspections due at actual run time; no new status inferred from impressions. Prior Detroit fire regression alert remains delivered and unresolved.
+- November review remains partial; reassess late trafficDecember8 and final attribution no earlier thanDecember13 inside the same existing run. Validated sellers,agreements and funded retained GP unavailable. Existing Lead Acquisition Engine/COO evidence: `automation/blog-publisher/runs/2026-11-monthly.json` and `runs/2026-12-03.json`.
