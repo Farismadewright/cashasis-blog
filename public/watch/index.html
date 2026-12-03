@@ -33,8 +33,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Poppins:wght@700;800&display=swap" rel="stylesheet">
-<link rel="preload" as="image" href="/watch/poster-9x16.jpg" media="(max-width:899px)" fetchpriority="high">
-<link rel="preload" as="image" href="/watch/poster-16x9.jpg" media="(min-width:900px)" fetchpriority="high">
+<link rel="preload" as="image" href="/watch/poster-16x9.jpg" fetchpriority="high">
 <style>
 :root{
   --bg:#FAF7F2;--bg2:#F3EEE6;--card:#fff;--line:#E7E0D5;
@@ -79,9 +78,9 @@ nav{display:flex;align-items:center;justify-content:space-between;gap:12px;paddi
 .hero .sub{font-size:clamp(16px,4.2vw,20px);color:var(--muted);margin:12px auto 0;line-height:1.4;font-weight:500}
 
 /* video stage */
-.stage{position:relative;display:flex;justify-content:center;margin-top:22px;isolation:isolate}
+.stage{position:relative;display:flex;justify-content:center;width:100%;max-width:100%;margin-top:22px;isolation:isolate}
 .stage::before{content:"";position:absolute;inset:-6% -2% -10%;z-index:-1;background:radial-gradient(closest-side,rgba(251,98,0,.30),rgba(251,98,0,0) 70%);filter:blur(26px);opacity:.75}
-.player{position:relative;width:min(100%,max(290px,calc((100svh - 150px)*9/16)));aspect-ratio:9/16;background:var(--navy-d);border-radius:24px;overflow:hidden;box-shadow:var(--sh-2);transform:translateZ(0)}
+.player{position:relative;width:100%;max-width:100%;min-width:0;aspect-ratio:16/9;background:var(--navy-d);border-radius:24px;overflow:hidden;box-shadow:var(--sh-2);transform:translateZ(0)}
 .player::after{content:"";position:absolute;inset:0;border-radius:inherit;pointer-events:none;box-shadow:inset 0 0 0 1px rgba(255,255,255,.14)}
 .player video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;background:var(--navy-d)}
 .play-ov{position:absolute;inset:0;z-index:2;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:18px;width:100%;border:0;color:#fff;background:linear-gradient(180deg,rgba(0,15,46,.12) 0%,rgba(0,15,46,.18) 40%,rgba(0,15,46,.72) 100%);-webkit-tap-highlight-color:transparent;transition:opacity .35s var(--ease)}
@@ -239,14 +238,14 @@ if(/^(www\.)?cashasis\.com$/i.test(location.hostname)){fbq('init','9922656730724
 
     <div class="stage rv" style="--d:.18s">
       <div class="player" id="player">
-        <video id="vsl" playsinline webkit-playsinline preload="metadata" poster="/watch/poster-9x16.jpg" aria-label="How CashAsIs buys houses as-is"></video>
+        <video id="vsl" playsinline webkit-playsinline preload="metadata" poster="/watch/poster-16x9.jpg" aria-label="How CashAsIs buys houses as-is"></video>
         <button type="button" class="play-ov" id="playBtn" aria-label="Play the video with sound, 1 minute 23 seconds">
           <span class="pb"><svg width="34" height="34" viewBox="0 0 24 24" fill="#FB6200" aria-hidden="true"><path d="M7 4.5v15a1 1 0 0 0 1.5.86l12.3-7.5a1 1 0 0 0 0-1.72L8.5 3.64A1 1 0 0 0 7 4.5z"/></svg></span>
           <span class="pill">Play with sound <i></i> <b>1:23</b></span>
         </button>
       </div>
     </div>
-    <noscript><p style="margin-top:12px"><a class="btn btn-orange" href="/watch/cashasis-vsl-9x16.mp4">Watch the video</a></p></noscript>
+    <noscript><p style="margin-top:12px"><a class="btn btn-orange" href="/watch/cashasis-vsl-16x9.mp4">Watch the video</a></p></noscript>
 
     <div class="cta rv" id="cta">
       <a data-cashasis-call id="callMain" class="btn btn-orange call-btn" href="tel:+13465846365"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg>Call (346) 584-6365</a>
@@ -346,23 +345,21 @@ if(/^(www\.)?cashasis\.com$/i.test(location.hostname)){fbq('init','9922656730724
 
 <script>
 (function(){
-  /* ---------- video: 9:16 on phones, 16:9 on desktop ---------- */
+  /* ---------- video: horizontal 16:9 at every width ---------- */
   var v=document.getElementById('vsl'),player=document.getElementById('player'),btn=document.getElementById('playBtn');
-  var mq=window.matchMedia('(min-width:900px)');
   var fired={};
   function track(name,extra){
     if(!/^(www\.)?cashasis\.com$/i.test(location.hostname))return;
     try{if(typeof gtag==='function')gtag('event',name,extra||{});}catch(e){}
   }
   function pick(){
-    var wide=mq.matches,src=wide?'/watch/cashasis-vsl-16x9.mp4':'/watch/cashasis-vsl-9x16.mp4',poster=wide?'/watch/poster-16x9.jpg':'/watch/poster-9x16.jpg';
+    var src='/watch/cashasis-vsl-16x9.mp4',poster='/watch/poster-16x9.jpg';
     if(v.getAttribute('data-src')===src)return;
     var t=v.currentTime||0,was=!v.paused&&!!v.getAttribute('data-src');
     v.setAttribute('data-src',src);v.poster=poster;v.src=src;
     if(t>0){v.addEventListener('loadedmetadata',function f(){v.currentTime=t;v.removeEventListener('loadedmetadata',f);if(was)v.play().catch(function(){});});}
   }
   pick();
-  (mq.addEventListener?mq.addEventListener('change',pick):mq.addListener(pick));
   function start(){
     v.muted=false;v.volume=1;v.controls=true;
     player.classList.add('started');
@@ -377,11 +374,26 @@ if(/^(www\.)?cashasis\.com$/i.test(location.hostname)){fbq('init','9922656730724
   });
   v.addEventListener('ended',function(){track('video_complete',{video_title:'cashasis-vsl'});});
 
-  /* ---------- sticky call bar once main call button is off-screen ---------- */
+  /* ---------- sticky call bar only after the video has scrolled past ---------- */
   var sticky=document.getElementById('sticky'),main=document.getElementById('callMain');
-  if('IntersectionObserver' in window&&main){
-    new IntersectionObserver(function(es){var e=es[0];var show=e.intersectionRatio<0.99;sticky.classList.toggle('show',show);sticky.setAttribute('aria-hidden',show?'false':'true');
-      [].forEach.call(sticky.querySelectorAll('a'),function(a){a.tabIndex=show?0:-1;});},{threshold:[0,0.99,1]}).observe(main);
+  if('IntersectionObserver' in window&&player&&main){
+    var videoPast=false,callOff=false;
+    function syncSticky(){
+      var show=videoPast&&callOff;
+      sticky.classList.toggle('show',show);
+      sticky.setAttribute('aria-hidden',show?'false':'true');
+      [].forEach.call(sticky.querySelectorAll('a'),function(a){a.tabIndex=show?0:-1;});
+    }
+    new IntersectionObserver(function(es){
+      var e=es[0];
+      videoPast=e.boundingClientRect.bottom<=0;
+      syncSticky();
+    },{threshold:[0,1]}).observe(player);
+    new IntersectionObserver(function(es){
+      var e=es[0];
+      callOff=e.intersectionRatio<0.99;
+      syncSticky();
+    },{threshold:[0,0.99,1]}).observe(main);
   }
 
   /* ---------- offer form: same flow + endpoints as the homepage form ---------- */
