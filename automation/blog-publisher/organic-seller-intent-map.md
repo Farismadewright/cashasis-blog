@@ -373,3 +373,11 @@ Blog GSC Oct25–31:322 impressions/0clicks versus144/0, weighted average positi
 - Distinct missing-recorded-deed-copy candidate identified after inventory/overlap review and current primary Harris Clerk/TDI reads. Held before drafting or native image generation because required GHL seller-message read failed twice; no fabricated seller concern or quota filler. One candidate held, two unused capacity slots.
 - GSCNov4–Dec1:754impressions/1click/position26.59;GA4 originalOrganicSearch blog1session/keyEvents0. Validated sellers,agreements and funded retained GP unavailable. Existing page-role and first-answer priorities remain before additional volume.
 - No Google inspections due at actual run time; retained mixed-date coverage unchanged. November review remains partial until retained maturity reassessments; no new dashboard, subscription or paid API. Existing Lead Acquisition Engine/COO evidence: `automation/blog-publisher/runs/2026-12-04.json`.
+
+
+### December5,2026 — retained acquisition monitoring evidence
+
+- Missing-deed-copy candidate remains held before generation because required GHL read-only seller review returns the same internal connector error; existing alert deliveredDecember4, not repeated. One held decision, two unused capacity slots.
+- Eleven actual due Google inspections:ten known CNI results unchanged and easement guide indexed. Fresh local eligibility and link checks retained, including unresolved Detroit foreclosure contextual-link gap; no new Google causation claim or automatic rewrite.
+- GSCNov5–Dec2:725impressions/0clicks/position26.43. Prior single click outside shifted window; no sustained-loss inference. GA4 originalOrganicSearch blog3sessions/keyEvents0, with2sessions on escrow-refund guide and1on paid-mortgage release. No validated sellers,agreements or funded retained GP established.
+- November review stays partial under retained maturity reassessments. Existing Lead Acquisition Engine/COO evidence: `automation/blog-publisher/runs/2026-12-05.json`.
