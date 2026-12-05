@@ -3,8 +3,9 @@
     "runId": "native-daily-20261205T143817Z",
     "fence": 59,
     "issuedAt": "2026-12-05T14:38:17.330Z",
-    "expiresAt": "2026-12-05T16:38:17.330Z",
-    "released": false
+    "expiresAt": "2026-12-05T14:42:33.225Z",
+    "released": true,
+    "releasedAt": "2026-12-05T14:42:33.225Z"
   },
   "ledger": [
     {
@@ -1539,29 +1540,34 @@
   ],
   "externalApiSpendLimitUSD": 0,
   "lastRun": {
-    "runId": "native-daily-20261204T140837Z",
-    "fence": 58,
-    "day": "2026-12-04",
+    "runId": "native-daily-20261205T143817Z",
+    "fence": 59,
+    "day": "2026-12-05",
     "status": "completed_with_publishing_hold",
     "published": 0,
     "held": 1,
     "unusedCapacity": 2,
     "articles": [],
-    "record": "automation/blog-publisher/runs/2026-12-04.json",
-    "evidenceCommit": "b481347ee3d20a33748313d18ca15cd0b05ca8b7",
-    "monitoringCommit": "3516b3edf99bf7a6c79e458ce9e689acb0c3f2cd",
-    "actualGoogleInspections": 0,
-    "successfulGoogleResults": 0,
+    "record": "automation/blog-publisher/runs/2026-12-05.json",
+    "evidenceCommit": "3d1cdd17e63a2741ac48d3dc3958442749a59125",
+    "monitoringCommit": "914aef8a9528895456d44ce6f5573932c73aea29",
+    "actualGoogleInspections": 11,
+    "successfulGoogleResults": 11,
+    "finalPlanner": {
+      "at": "2026-12-05T14:42:33.066257+00:00",
+      "queue": [],
+      "deferred": 0
+    },
     "weeklyReviewDue": false,
     "monthlyReviewDue": true,
     "monthlyStatus": "partial_attribution_revision_window",
-    "newAlerts": 1,
+    "newAlerts": 0,
     "externalPaidApiSpendUSD": 0,
-    "completedAt": "2026-12-04T14:13:26.655Z",
-    "notification": "required_seller_voice_read_failure_delivered_in_commentary",
+    "completedAt": "2026-12-05T14:42:33.225Z",
+    "notification": "suppressed_unchanged_GHL_blocker_and_known_indexing_results",
     "bookkeepingProduction": {
-      "commit": "b481347ee3d20a33748313d18ca15cd0b05ca8b7",
-      "deployId": "6b12ca55df0f9225d4b66173",
+      "commit": "3d1cdd17e63a2741ac48d3dc3958442749a59125",
+      "deployId": "6b14229e8eb766ec1a7454c8",
       "state": "ready"
     }
   },
@@ -2138,6 +2144,70 @@
       "fence": 58,
       "neverReserved": true,
       "evidenceCommit": "b481347ee3d20a33748313d18ca15cd0b05ca8b7"
+    },
+    {
+      "slug": "missing-deed-copy-before-selling-houston-house",
+      "intentKey": "houston-seller-missing-recorded-deed-copy-request-type-checklist",
+      "question": "Missing house paperwork: which recorded deed copy should I ask for before selling?",
+      "status": "held",
+      "gate": "required_native_seller_voice_read",
+      "reason": "Existing required GHL read remains unavailable. Discovery and one corrective read-only execution returned connector internal errors. Candidate held before generation; no current seller review pass claimed.",
+      "topicReview": "Distinct candidate, not yet drafted or cleared for release.",
+      "primaryKeyword": "missing deed copy before selling Houston house",
+      "supportingKeywords": [
+        "Harris County deed copy seller",
+        "certified versus plain deed copy",
+        "missing house sale paperwork"
+      ],
+      "nearestOverlaps": [
+        "/blog/property-deed-alert-before-selling-harris-county/",
+        "/blog/paid-off-mortgage-lien-release-houston/",
+        "/blog/sell-house-title-problems-houston/",
+        "/blog/existing-survey-when-selling-texas-house/"
+      ],
+      "substantiveDifference": "Potential focused missing-record-copy workflow: identify the exact requested instrument, match recording reference, confirm plain/certified/raised-seal format with reviewer and keep copy retrieval separate from ownership/title clearance. Alert guide covers suspicious name-match triage; mortgage guide loan release; survey guide boundary document; title page broad obstacles. Do not claim original deed is never required or a copy resolves title. Full article remains unwritten.",
+      "sources": [
+        {
+          "url": "https://www.cclerk.hctx.net/Applications/WebSearch/RP.aspx",
+          "title": "Harris County Clerk Real Property Document Search Portal",
+          "verifiedAt": "2026-12-04",
+          "accessedAt": "2026-12-04",
+          "publicationDate": null,
+          "geography": "Harris County",
+          "claim": "Search fields include document number, recording dates and parties. Noncertified/certified copies and raised-seal distinction described; online records can lag or be incomplete.",
+          "method": "Current primary page read in native Work search; no document search involving private persons."
+        },
+        {
+          "url": "https://www.cclerk.hctx.net/RealProperty.aspx",
+          "title": "Harris County Clerk Real Property",
+          "verifiedAt": "2026-12-04",
+          "accessedAt": "2026-12-04",
+          "publicationDate": null,
+          "geography": "Harris County",
+          "claim": "Clerk records real-property instruments and provides certified/noncertified copies; copying an existing record and submitting an instrument for recording are distinct services.",
+          "method": "Current primary agency page read; no individual filing advice or fee promises drafted."
+        },
+        {
+          "url": "https://www.tdi.texas.gov/title/titlefaqs.html",
+          "title": "Texas Department of Insurance Title FAQ",
+          "verifiedAt": "2026-12-04",
+          "accessedAt": "2026-12-04",
+          "publicationDate": null,
+          "geography": "Texas",
+          "claim": "Title review examines public records; commitment and policy differ, and a commitment does not guarantee absence of problems.",
+          "method": "Current primary regulator page read; no individual title or insurance determination."
+        }
+      ],
+      "generationStarted": false,
+      "reservationRequired": false,
+      "reviewedAt": "2026-12-05T14:40:50.208718+00:00",
+      "carryForwardFrom": "automation/blog-publisher/holds/2026-12-04.json",
+      "sourceEvidenceNote": "Primary-source research retained with actualDecember4verification dates; not represented as a freshDecember5claim verification.",
+      "day": "2026-12-05",
+      "runId": "native-daily-20261205T143817Z",
+      "fence": 59,
+      "neverReserved": true,
+      "evidenceCommit": "3d1cdd17e63a2741ac48d3dc3958442749a59125"
     }
   ]
 }
