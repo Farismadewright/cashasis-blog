@@ -1,11 +1,10 @@
 {
   "lease": {
-    "runId": "native-daily-20261205T143817Z",
-    "fence": 59,
-    "issuedAt": "2026-12-05T14:38:17.330Z",
-    "expiresAt": "2026-12-05T14:42:33.225Z",
-    "released": true,
-    "releasedAt": "2026-12-05T14:42:33.225Z"
+    "runId": "native-daily-20261206T141337Z",
+    "fence": 60,
+    "issuedAt": "2026-12-06T14:13:37.057Z",
+    "expiresAt": "2026-12-06T16:13:37.057Z",
+    "released": false
   },
   "ledger": [
     {
