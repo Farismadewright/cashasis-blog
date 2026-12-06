@@ -381,3 +381,12 @@ Blog GSC Oct25–31:322 impressions/0clicks versus144/0, weighted average positi
 - Eleven actual due Google inspections:ten known CNI results unchanged and easement guide indexed. Fresh local eligibility and link checks retained, including unresolved Detroit foreclosure contextual-link gap; no new Google causation claim or automatic rewrite.
 - GSCNov5–Dec2:725impressions/0clicks/position26.43. Prior single click outside shifted window; no sustained-loss inference. GA4 originalOrganicSearch blog3sessions/keyEvents0, with2sessions on escrow-refund guide and1on paid-mortgage release. No validated sellers,agreements or funded retained GP established.
 - November review stays partial under retained maturity reassessments. Existing Lead Acquisition Engine/COO evidence: `automation/blog-publisher/runs/2026-12-05.json`.
+
+
+### December 6, 2026 — retained acquisition monitoring evidence
+
+- Missing-deed-copy candidate remains held before generation because the required GHL review returns the same internal connector error. Existing December 4 blocker alert retained without repeat; one held decision and two unused slots.
+- Three actual due Google inspections all indexed: 1099-S, water-service notice and Texas transfer-on-death deed guides. Fresh local response, canonical, robots, sitemap, internal-link and seller-path evidence retained. No manual indexing or live rewrite.
+- GSC November 6–December 3: 744 impressions, 0 clicks, average position 26.67. GA4 original Organic Search blog traffic: 3 sessions and 0 key events. No validated sellers, agreements or funded retained GP established. November review remains partial under retained reassessment dates.
+- Prioritize editorial review of the Missouri City vacant-house page (75 impressions, position 29.17), general Missouri City sale guide (50, 15.74), Texas delinquent-tax guide (30, 16.47) and vacant-house insurance guide (28, 23.75). All have zero clicks in the observed range. Fresh main source review confirms distinct intended page roles; assess query ownership and specific improvements before additional volume. No automatic expansion, consolidation or rewrite.
+- Current owner footer Instagram-link change preserved. Existing Lead Acquisition Engine/COO evidence: `automation/blog-publisher/runs/2026-12-06.json`.
