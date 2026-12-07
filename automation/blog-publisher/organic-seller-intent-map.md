@@ -390,3 +390,12 @@ Blog GSC Oct25–31:322 impressions/0clicks versus144/0, weighted average positi
 - GSC November 6–December 3: 744 impressions, 0 clicks, average position 26.67. GA4 original Organic Search blog traffic: 3 sessions and 0 key events. No validated sellers, agreements or funded retained GP established. November review remains partial under retained reassessment dates.
 - Prioritize editorial review of the Missouri City vacant-house page (75 impressions, position 29.17), general Missouri City sale guide (50, 15.74), Texas delinquent-tax guide (30, 16.47) and vacant-house insurance guide (28, 23.75). All have zero clicks in the observed range. Fresh main source review confirms distinct intended page roles; assess query ownership and specific improvements before additional volume. No automatic expansion, consolidation or rewrite.
 - Current owner footer Instagram-link change preserved. Existing Lead Acquisition Engine/COO evidence: `automation/blog-publisher/runs/2026-12-06.json`.
+
+
+### December 7, 2026 — weekly acquisition evidence
+
+- Prior week November 30–December 6: 0 published, 15 candidate HOLD decisions; today 0 published and 1 carried-forward candidate held before generation because required GHL seller review remains unavailable.
+- Settled GSC November 29–December 5 versus November 22–28: 270 versus 143 impressions, 0 versus 0 clicks, CTR 0%, aggregate position 29.83 versus 26.64. More impressions do not establish a sustained ranking gain or lead.
+- GA4 original Organic Search blog sessions: 2 versus 0 on November 28–December 4 versus November 21–27; raw key events 0. Different reporting timezone and one-day-earlier bounds preclude a joined funnel. Validated sellers, agreements and funded retained GP unavailable.
+- Prioritize Missouri City vacant/general page-role and query-ownership review, insurance-guide snippet/discovery review and existing indexing/link exceptions. No automatic rewrite or extra volume. No Google inspections due; retain mixed-date coverage of 209 indexed URLs, 182 blogs, across 226 eligible URLs/198 blogs.
+- Existing Lead Acquisition Engine/COO evidence: `automation/blog-publisher/runs/2026-W50-weekly.json` and `runs/2026-12-07.json`. November monthly review stays partial under existing reassessment dates.

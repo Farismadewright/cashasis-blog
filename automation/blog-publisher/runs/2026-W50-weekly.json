@@ -1,0 +1,3692 @@
+{
+  "periodKey": "2026-W50",
+  "status": "review_complete_available_data",
+  "reviewedAt": "2026-12-07T14:29:02.959712+00:00",
+  "publicationPeriod": [
+    "2026-11-30",
+    "2026-12-06"
+  ],
+  "publicationCounts": {
+    "published": 0,
+    "heldCandidateDecisions": 15,
+    "articles": [],
+    "themes": "Duplicate-intent candidates early in the week; missing-recorded-deed-copy candidate held for unavailable required GHL review December 4\u20136. Repeated daily HOLD decisions are not distinct articles."
+  },
+  "GSC": {
+    "kind": "kpis",
+    "title": "Performance \u00b7 last 7 days",
+    "source": "api \u00b7 through 2026-12-05",
+    "kpis": [
+      {
+        "label": "Clicks",
+        "kind": "num",
+        "value": 0,
+        "delta": 0,
+        "goodWhenUp": true
+      },
+      {
+        "label": "Impressions",
+        "kind": "num",
+        "value": 270,
+        "delta": 127,
+        "goodWhenUp": true
+      },
+      {
+        "label": "CTR",
+        "kind": "pctp",
+        "value": 0,
+        "delta": 0,
+        "deltaKind": "pctp",
+        "goodWhenUp": true
+      },
+      {
+        "label": "Avg position",
+        "kind": "pos",
+        "value": 29.833333333333332,
+        "delta": 3.189976689976689,
+        "deltaKind": "pos",
+        "goodWhenUp": false
+      }
+    ],
+    "range": {
+      "startDate": "2026-11-29",
+      "endDate": "2026-12-05",
+      "days": 7
+    },
+    "comparison": {
+      "startDate": "2026-11-22",
+      "endDate": "2026-11-28"
+    },
+    "current": {
+      "clicks": 0,
+      "impressions": 270,
+      "ctr": 0,
+      "avgPosition": 29.833333333333332
+    },
+    "previous": {
+      "clicks": 0,
+      "impressions": 143,
+      "ctr": 0,
+      "avgPosition": 26.643356643356643
+    },
+    "deltas": {
+      "clicks": 0,
+      "impressions": 127,
+      "ctrPoints": 0,
+      "positionDelta": 3.189976689976689
+    },
+    "dailyRows": [
+      {
+        "date": "2026-11-29",
+        "clicks": 0,
+        "impressions": 29,
+        "ctr": 0,
+        "position": 32.13793103448276
+      },
+      {
+        "date": "2026-11-30",
+        "clicks": 0,
+        "impressions": 45,
+        "ctr": 0,
+        "position": 22.022222222222222
+      },
+      {
+        "date": "2026-12-01",
+        "clicks": 0,
+        "impressions": 30,
+        "ctr": 0,
+        "position": 39.63333333333333
+      },
+      {
+        "date": "2026-12-02",
+        "clicks": 0,
+        "impressions": 23,
+        "ctr": 0,
+        "position": 19.217391304347824
+      },
+      {
+        "date": "2026-12-03",
+        "clicks": 0,
+        "impressions": 67,
+        "ctr": 0,
+        "position": 32.17910447761194
+      },
+      {
+        "date": "2026-12-04",
+        "clicks": 0,
+        "impressions": 39,
+        "ctr": 0,
+        "position": 29.256410256410255
+      },
+      {
+        "date": "2026-12-05",
+        "clicks": 0,
+        "impressions": 37,
+        "ctr": 0,
+        "position": 32.54054054054054
+      }
+    ],
+    "previousDailyRows": [
+      {
+        "date": "2026-11-22",
+        "clicks": 0,
+        "impressions": 15,
+        "ctr": 0,
+        "position": 20.933333333333334
+      },
+      {
+        "date": "2026-11-23",
+        "clicks": 0,
+        "impressions": 28,
+        "ctr": 0,
+        "position": 13.75
+      },
+      {
+        "date": "2026-11-24",
+        "clicks": 0,
+        "impressions": 25,
+        "ctr": 0,
+        "position": 19
+      },
+      {
+        "date": "2026-11-25",
+        "clicks": 0,
+        "impressions": 14,
+        "ctr": 0,
+        "position": 27.357142857142858
+      },
+      {
+        "date": "2026-11-26",
+        "clicks": 0,
+        "impressions": 26,
+        "ctr": 0,
+        "position": 44.80769230769231
+      },
+      {
+        "date": "2026-11-27",
+        "clicks": 0,
+        "impressions": 16,
+        "ctr": 0,
+        "position": 34.0625
+      },
+      {
+        "date": "2026-11-28",
+        "clicks": 0,
+        "impressions": 19,
+        "ctr": 0,
+        "position": 28.57894736842105
+      }
+    ],
+    "settledThrough": "2026-12-05",
+    "dataMaturity": {
+      "firstIncompleteDate": "2026-12-06",
+      "settledThrough": "2026-12-05",
+      "dateBasis": "America/Los_Angeles",
+      "source": "gsc-api-metadata",
+      "probe": {
+        "searchType": "web",
+        "startDate": "2026-11-28",
+        "endDate": "2026-12-07",
+        "dataState": "all"
+      }
+    },
+    "dataSource": "api",
+    "ordering": {
+      "dailyRows": {
+        "sortedBy": "date",
+        "sortOrder": "asc"
+      },
+      "previousDailyRows": {
+        "sortedBy": "date",
+        "sortOrder": "asc"
+      }
+    }
+  },
+  "context28Days": {
+    "kind": "kpis",
+    "title": "Performance \u00b7 last 28 days",
+    "source": "api \u00b7 through 2026-12-05",
+    "kpis": [
+      {
+        "label": "Clicks",
+        "kind": "num",
+        "value": 0,
+        "delta": -2,
+        "goodWhenUp": true
+      },
+      {
+        "label": "Impressions",
+        "kind": "num",
+        "value": 729,
+        "delta": -483,
+        "goodWhenUp": true
+      },
+      {
+        "label": "CTR",
+        "kind": "pctp",
+        "value": 0,
+        "delta": -0.16501650165016502,
+        "deltaKind": "pctp",
+        "goodWhenUp": true
+      },
+      {
+        "label": "Avg position",
+        "kind": "pos",
+        "value": 26.584362139917694,
+        "delta": -10.454416737970092,
+        "deltaKind": "pos",
+        "goodWhenUp": false
+      }
+    ],
+    "range": {
+      "startDate": "2026-11-08",
+      "endDate": "2026-12-05",
+      "days": 28
+    },
+    "comparison": {
+      "startDate": "2026-10-11",
+      "endDate": "2026-11-07"
+    },
+    "current": {
+      "clicks": 0,
+      "impressions": 729,
+      "ctr": 0,
+      "avgPosition": 26.584362139917694
+    },
+    "previous": {
+      "clicks": 2,
+      "impressions": 1212,
+      "ctr": 0.16501650165016502,
+      "avgPosition": 37.038778877887786
+    },
+    "deltas": {
+      "clicks": -2,
+      "impressions": -483,
+      "ctrPoints": -0.16501650165016502,
+      "positionDelta": -10.454416737970092
+    },
+    "dailyRows": [
+      {
+        "date": "2026-11-08",
+        "clicks": 0,
+        "impressions": 51,
+        "ctr": 0,
+        "position": 36.254901960784316
+      },
+      {
+        "date": "2026-11-09",
+        "clicks": 0,
+        "impressions": 40,
+        "ctr": 0,
+        "position": 22.2
+      },
+      {
+        "date": "2026-11-10",
+        "clicks": 0,
+        "impressions": 7,
+        "ctr": 0,
+        "position": 11.714285714285714
+      },
+      {
+        "date": "2026-11-11",
+        "clicks": 0,
+        "impressions": 11,
+        "ctr": 0,
+        "position": 13.090909090909092
+      },
+      {
+        "date": "2026-11-12",
+        "clicks": 0,
+        "impressions": 25,
+        "ctr": 0,
+        "position": 26.28
+      },
+      {
+        "date": "2026-11-13",
+        "clicks": 0,
+        "impressions": 14,
+        "ctr": 0,
+        "position": 14.357142857142858
+      },
+      {
+        "date": "2026-11-14",
+        "clicks": 0,
+        "impressions": 8,
+        "ctr": 0,
+        "position": 15.125
+      },
+      {
+        "date": "2026-11-15",
+        "clicks": 0,
+        "impressions": 11,
+        "ctr": 0,
+        "position": 23.09090909090909
+      },
+      {
+        "date": "2026-11-16",
+        "clicks": 0,
+        "impressions": 35,
+        "ctr": 0,
+        "position": 23.8
+      },
+      {
+        "date": "2026-11-17",
+        "clicks": 0,
+        "impressions": 18,
+        "ctr": 0,
+        "position": 18.22222222222222
+      },
+      {
+        "date": "2026-11-18",
+        "clicks": 0,
+        "impressions": 20,
+        "ctr": 0,
+        "position": 17.65
+      },
+      {
+        "date": "2026-11-19",
+        "clicks": 0,
+        "impressions": 50,
+        "ctr": 0,
+        "position": 26.34
+      },
+      {
+        "date": "2026-11-20",
+        "clicks": 0,
+        "impressions": 14,
+        "ctr": 0,
+        "position": 15.642857142857142
+      },
+      {
+        "date": "2026-11-21",
+        "clicks": 0,
+        "impressions": 12,
+        "ctr": 0,
+        "position": 22.416666666666668
+      },
+      {
+        "date": "2026-11-22",
+        "clicks": 0,
+        "impressions": 15,
+        "ctr": 0,
+        "position": 20.933333333333334
+      },
+      {
+        "date": "2026-11-23",
+        "clicks": 0,
+        "impressions": 28,
+        "ctr": 0,
+        "position": 13.75
+      },
+      {
+        "date": "2026-11-24",
+        "clicks": 0,
+        "impressions": 25,
+        "ctr": 0,
+        "position": 19
+      },
+      {
+        "date": "2026-11-25",
+        "clicks": 0,
+        "impressions": 14,
+        "ctr": 0,
+        "position": 27.357142857142858
+      },
+      {
+        "date": "2026-11-26",
+        "clicks": 0,
+        "impressions": 26,
+        "ctr": 0,
+        "position": 44.80769230769231
+      },
+      {
+        "date": "2026-11-27",
+        "clicks": 0,
+        "impressions": 16,
+        "ctr": 0,
+        "position": 34.0625
+      },
+      {
+        "date": "2026-11-28",
+        "clicks": 0,
+        "impressions": 19,
+        "ctr": 0,
+        "position": 28.57894736842105
+      },
+      {
+        "date": "2026-11-29",
+        "clicks": 0,
+        "impressions": 29,
+        "ctr": 0,
+        "position": 32.13793103448276
+      },
+      {
+        "date": "2026-11-30",
+        "clicks": 0,
+        "impressions": 45,
+        "ctr": 0,
+        "position": 22.022222222222222
+      },
+      {
+        "date": "2026-12-01",
+        "clicks": 0,
+        "impressions": 30,
+        "ctr": 0,
+        "position": 39.63333333333333
+      },
+      {
+        "date": "2026-12-02",
+        "clicks": 0,
+        "impressions": 23,
+        "ctr": 0,
+        "position": 19.217391304347824
+      },
+      {
+        "date": "2026-12-03",
+        "clicks": 0,
+        "impressions": 67,
+        "ctr": 0,
+        "position": 32.17910447761194
+      },
+      {
+        "date": "2026-12-04",
+        "clicks": 0,
+        "impressions": 39,
+        "ctr": 0,
+        "position": 29.256410256410255
+      },
+      {
+        "date": "2026-12-05",
+        "clicks": 0,
+        "impressions": 37,
+        "ctr": 0,
+        "position": 32.54054054054054
+      }
+    ],
+    "previousDailyRows": [
+      {
+        "date": "2026-10-11",
+        "clicks": 0,
+        "impressions": 53,
+        "ctr": 0,
+        "position": 57.924528301886795
+      },
+      {
+        "date": "2026-10-12",
+        "clicks": 0,
+        "impressions": 44,
+        "ctr": 0,
+        "position": 47.02272727272727
+      },
+      {
+        "date": "2026-10-13",
+        "clicks": 0,
+        "impressions": 112,
+        "ctr": 0,
+        "position": 36.651785714285715
+      },
+      {
+        "date": "2026-10-14",
+        "clicks": 0,
+        "impressions": 60,
+        "ctr": 0,
+        "position": 48.7
+      },
+      {
+        "date": "2026-10-15",
+        "clicks": 0,
+        "impressions": 41,
+        "ctr": 0,
+        "position": 37.5609756097561
+      },
+      {
+        "date": "2026-10-16",
+        "clicks": 0,
+        "impressions": 42,
+        "ctr": 0,
+        "position": 35.976190476190474
+      },
+      {
+        "date": "2026-10-17",
+        "clicks": 0,
+        "impressions": 11,
+        "ctr": 0,
+        "position": 32.81818181818181
+      },
+      {
+        "date": "2026-10-18",
+        "clicks": 0,
+        "impressions": 18,
+        "ctr": 0,
+        "position": 44.05555555555556
+      },
+      {
+        "date": "2026-10-19",
+        "clicks": 1,
+        "impressions": 20,
+        "ctr": 5,
+        "position": 31.05
+      },
+      {
+        "date": "2026-10-20",
+        "clicks": 0,
+        "impressions": 30,
+        "ctr": 0,
+        "position": 14.266666666666667
+      },
+      {
+        "date": "2026-10-21",
+        "clicks": 0,
+        "impressions": 22,
+        "ctr": 0,
+        "position": 22.727272727272727
+      },
+      {
+        "date": "2026-10-22",
+        "clicks": 0,
+        "impressions": 31,
+        "ctr": 0,
+        "position": 37.58064516129032
+      },
+      {
+        "date": "2026-10-23",
+        "clicks": 0,
+        "impressions": 11,
+        "ctr": 0,
+        "position": 35.72727272727273
+      },
+      {
+        "date": "2026-10-24",
+        "clicks": 0,
+        "impressions": 33,
+        "ctr": 0,
+        "position": 38.90909090909091
+      },
+      {
+        "date": "2026-10-25",
+        "clicks": 0,
+        "impressions": 64,
+        "ctr": 0,
+        "position": 48.640625
+      },
+      {
+        "date": "2026-10-26",
+        "clicks": 0,
+        "impressions": 30,
+        "ctr": 0,
+        "position": 37.9
+      },
+      {
+        "date": "2026-10-27",
+        "clicks": 0,
+        "impressions": 54,
+        "ctr": 0,
+        "position": 26.90740740740741
+      },
+      {
+        "date": "2026-10-28",
+        "clicks": 0,
+        "impressions": 47,
+        "ctr": 0,
+        "position": 32.06382978723404
+      },
+      {
+        "date": "2026-10-29",
+        "clicks": 0,
+        "impressions": 62,
+        "ctr": 0,
+        "position": 53.564516129032256
+      },
+      {
+        "date": "2026-10-30",
+        "clicks": 0,
+        "impressions": 30,
+        "ctr": 0,
+        "position": 25.566666666666666
+      },
+      {
+        "date": "2026-10-31",
+        "clicks": 0,
+        "impressions": 42,
+        "ctr": 0,
+        "position": 34.214285714285715
+      },
+      {
+        "date": "2026-11-01",
+        "clicks": 0,
+        "impressions": 40,
+        "ctr": 0,
+        "position": 43.5
+      },
+      {
+        "date": "2026-11-02",
+        "clicks": 0,
+        "impressions": 48,
+        "ctr": 0,
+        "position": 34.291666666666664
+      },
+      {
+        "date": "2026-11-03",
+        "clicks": 0,
+        "impressions": 76,
+        "ctr": 0,
+        "position": 31.55263157894737
+      },
+      {
+        "date": "2026-11-04",
+        "clicks": 1,
+        "impressions": 52,
+        "ctr": 1.9230769230769231,
+        "position": 25.576923076923077
+      },
+      {
+        "date": "2026-11-05",
+        "clicks": 0,
+        "impressions": 48,
+        "ctr": 0,
+        "position": 30.604166666666668
+      },
+      {
+        "date": "2026-11-06",
+        "clicks": 0,
+        "impressions": 57,
+        "ctr": 0,
+        "position": 35.70175438596491
+      },
+      {
+        "date": "2026-11-07",
+        "clicks": 0,
+        "impressions": 34,
+        "ctr": 0,
+        "position": 22.823529411764707
+      }
+    ],
+    "settledThrough": "2026-12-05",
+    "dataMaturity": {
+      "firstIncompleteDate": "2026-12-06",
+      "settledThrough": "2026-12-05",
+      "dateBasis": "America/Los_Angeles",
+      "source": "gsc-api-metadata",
+      "probe": {
+        "searchType": "web",
+        "startDate": "2026-11-28",
+        "endDate": "2026-12-07",
+        "dataState": "all"
+      }
+    },
+    "dataSource": "api",
+    "ordering": {
+      "dailyRows": {
+        "sortedBy": "date",
+        "sortOrder": "asc"
+      },
+      "previousDailyRows": {
+        "sortedBy": "date",
+        "sortOrder": "asc"
+      }
+    }
+  },
+  "pageChanges": [
+    {
+      "url": "https://www.cashasis.com/",
+      "current": {
+        "keys": [
+          "https://www.cashasis.com/"
+        ],
+        "clicks": 0,
+        "impressions": 26,
+        "ctr": 0,
+        "position": 57.53846153846154
+      },
+      "previous": {
+        "keys": [
+          "https://www.cashasis.com/"
+        ],
+        "clicks": 0,
+        "impressions": 11,
+        "ctr": 0,
+        "position": 34.90909090909091
+      },
+      "baselineUnavailable": false
+    },
+    {
+      "url": "https://www.cashasis.com/blog/backup-offer-under-contract-texas-house/",
+      "current": {
+        "keys": [
+          "https://www.cashasis.com/blog/backup-offer-under-contract-texas-house/"
+        ],
+        "clicks": 0,
+        "impressions": 15,
+        "ctr": 0,
+        "position": 21.533333333333335
+      },
+      "previous": null,
+      "baselineUnavailable": true
+    },
+    {
+      "url": "https://www.cashasis.com/blog/cash-as-is-vs-listing/",
+      "current": {
+        "keys": [
+          "https://www.cashasis.com/blog/cash-as-is-vs-listing/"
+        ],
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 10
+      },
+      "previous": {
+        "keys": [
+          "https://www.cashasis.com/blog/cash-as-is-vs-listing/"
+        ],
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 8
+      },
+      "baselineUnavailable": false
+    },
+    {
+      "url": "https://www.cashasis.com/blog/cash-offer-while-house-listed-houston/",
+      "current": {
+        "keys": [
+          "https://www.cashasis.com/blog/cash-offer-while-house-listed-houston/"
+        ],
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 5
+      },
+      "previous": {
+        "keys": [
+          "https://www.cashasis.com/blog/cash-offer-while-house-listed-houston/"
+        ],
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 7
+      },
+      "baselineUnavailable": false
+    },
+    {
+      "url": "https://www.cashasis.com/blog/existing-survey-when-selling-texas-house/",
+      "current": {
+        "keys": [
+          "https://www.cashasis.com/blog/existing-survey-when-selling-texas-house/"
+        ],
+        "clicks": 0,
+        "impressions": 5,
+        "ctr": 0,
+        "position": 22
+      },
+      "previous": {
+        "keys": [
+          "https://www.cashasis.com/blog/existing-survey-when-selling-texas-house/"
+        ],
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 1
+      },
+      "baselineUnavailable": false
+    },
+    {
+      "url": "https://www.cashasis.com/blog/fha-partial-claim-selling-houston-house/",
+      "current": {
+        "keys": [
+          "https://www.cashasis.com/blog/fha-partial-claim-selling-houston-house/"
+        ],
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 27
+      },
+      "previous": {
+        "keys": [
+          "https://www.cashasis.com/blog/fha-partial-claim-selling-houston-house/"
+        ],
+        "clicks": 0,
+        "impressions": 2,
+        "ctr": 0,
+        "position": 87.5
+      },
+      "baselineUnavailable": false
+    },
+    {
+      "url": "https://www.cashasis.com/blog/flood-insurance-policy-selling-houston-house/",
+      "current": {
+        "keys": [
+          "https://www.cashasis.com/blog/flood-insurance-policy-selling-houston-house/"
+        ],
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 7
+      },
+      "previous": null,
+      "baselineUnavailable": true
+    },
+    {
+      "url": "https://www.cashasis.com/blog/hcad-tax-value-vs-cash-offer-harris-county/",
+      "current": {
+        "keys": [
+          "https://www.cashasis.com/blog/hcad-tax-value-vs-cash-offer-harris-county/"
+        ],
+        "clicks": 0,
+        "impressions": 2,
+        "ctr": 0,
+        "position": 20.5
+      },
+      "previous": {
+        "keys": [
+          "https://www.cashasis.com/blog/hcad-tax-value-vs-cash-offer-harris-county/"
+        ],
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 94
+      },
+      "baselineUnavailable": false
+    },
+    {
+      "url": "https://www.cashasis.com/blog/how-late-sell-before-foreclosure-texas/",
+      "current": {
+        "keys": [
+          "https://www.cashasis.com/blog/how-late-sell-before-foreclosure-texas/"
+        ],
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 6
+      },
+      "previous": null,
+      "baselineUnavailable": true
+    },
+    {
+      "url": "https://www.cashasis.com/blog/inherited-house-probate-detroit/",
+      "current": {
+        "keys": [
+          "https://www.cashasis.com/blog/inherited-house-probate-detroit/"
+        ],
+        "clicks": 0,
+        "impressions": 4,
+        "ctr": 0,
+        "position": 11
+      },
+      "previous": {
+        "keys": [
+          "https://www.cashasis.com/blog/inherited-house-probate-detroit/"
+        ],
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 2
+      },
+      "baselineUnavailable": false
+    },
+    {
+      "url": "https://www.cashasis.com/blog/inherited-property-leave-belongings-as-is/",
+      "current": {
+        "keys": [
+          "https://www.cashasis.com/blog/inherited-property-leave-belongings-as-is/"
+        ],
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 11
+      },
+      "previous": {
+        "keys": [
+          "https://www.cashasis.com/blog/inherited-property-leave-belongings-as-is/"
+        ],
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 7
+      },
+      "baselineUnavailable": false
+    },
+    {
+      "url": "https://www.cashasis.com/blog/mold-remediation-certificate-selling-texas-house/",
+      "current": {
+        "keys": [
+          "https://www.cashasis.com/blog/mold-remediation-certificate-selling-texas-house/"
+        ],
+        "clicks": 0,
+        "impressions": 6,
+        "ctr": 0,
+        "position": 44
+      },
+      "previous": {
+        "keys": [
+          "https://www.cashasis.com/blog/mold-remediation-certificate-selling-texas-house/"
+        ],
+        "clicks": 0,
+        "impressions": 3,
+        "ctr": 0,
+        "position": 70.66666666666667
+      },
+      "baselineUnavailable": false
+    },
+    {
+      "url": "https://www.cashasis.com/blog/mortgage-escrow-refund-after-selling-houston-house/",
+      "current": {
+        "keys": [
+          "https://www.cashasis.com/blog/mortgage-escrow-refund-after-selling-houston-house/"
+        ],
+        "clicks": 0,
+        "impressions": 2,
+        "ctr": 0,
+        "position": 6
+      },
+      "previous": {
+        "keys": [
+          "https://www.cashasis.com/blog/mortgage-escrow-refund-after-selling-houston-house/"
+        ],
+        "clicks": 0,
+        "impressions": 2,
+        "ctr": 0,
+        "position": 3.5
+      },
+      "baselineUnavailable": false
+    },
+    {
+      "url": "https://www.cashasis.com/blog/need-time-move-after-selling-houston-house/",
+      "current": {
+        "keys": [
+          "https://www.cashasis.com/blog/need-time-move-after-selling-houston-house/"
+        ],
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 11
+      },
+      "previous": null,
+      "baselineUnavailable": true
+    },
+    {
+      "url": "https://www.cashasis.com/blog/paid-off-mortgage-lien-release-houston/",
+      "current": {
+        "keys": [
+          "https://www.cashasis.com/blog/paid-off-mortgage-lien-release-houston/"
+        ],
+        "clicks": 0,
+        "impressions": 6,
+        "ctr": 0,
+        "position": 6.666666666666667
+      },
+      "previous": {
+        "keys": [
+          "https://www.cashasis.com/blog/paid-off-mortgage-lien-release-houston/"
+        ],
+        "clicks": 0,
+        "impressions": 4,
+        "ctr": 0,
+        "position": 1.75
+      },
+      "baselineUnavailable": false
+    },
+    {
+      "url": "https://www.cashasis.com/blog/power-of-attorney-selling-houston-house/",
+      "current": {
+        "keys": [
+          "https://www.cashasis.com/blog/power-of-attorney-selling-houston-house/"
+        ],
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 1
+      },
+      "previous": null,
+      "baselineUnavailable": true
+    },
+    {
+      "url": "https://www.cashasis.com/blog/private-transfer-fee-selling-houston-house/",
+      "current": {
+        "keys": [
+          "https://www.cashasis.com/blog/private-transfer-fee-selling-houston-house/"
+        ],
+        "clicks": 0,
+        "impressions": 2,
+        "ctr": 0,
+        "position": 6
+      },
+      "previous": null,
+      "baselineUnavailable": true
+    },
+    {
+      "url": "https://www.cashasis.com/blog/property-deed-alert-before-selling-harris-county/",
+      "current": {
+        "keys": [
+          "https://www.cashasis.com/blog/property-deed-alert-before-selling-harris-county/"
+        ],
+        "clicks": 0,
+        "impressions": 8,
+        "ctr": 0,
+        "position": 10
+      },
+      "previous": null,
+      "baselineUnavailable": true
+    },
+    {
+      "url": "https://www.cashasis.com/blog/security-deposit-when-selling-texas-rental/",
+      "current": {
+        "keys": [
+          "https://www.cashasis.com/blog/security-deposit-when-selling-texas-rental/"
+        ],
+        "clicks": 0,
+        "impressions": 7,
+        "ctr": 0,
+        "position": 30.857142857142858
+      },
+      "previous": {
+        "keys": [
+          "https://www.cashasis.com/blog/security-deposit-when-selling-texas-rental/"
+        ],
+        "clicks": 0,
+        "impressions": 4,
+        "ctr": 0,
+        "position": 34
+      },
+      "baselineUnavailable": false
+    },
+    {
+      "url": "https://www.cashasis.com/blog/sell-before-foreclosure-sale/",
+      "current": {
+        "keys": [
+          "https://www.cashasis.com/blog/sell-before-foreclosure-sale/"
+        ],
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 8
+      },
+      "previous": {
+        "keys": [
+          "https://www.cashasis.com/blog/sell-before-foreclosure-sale/"
+        ],
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 8
+      },
+      "baselineUnavailable": false
+    },
+    {
+      "url": "https://www.cashasis.com/blog/sell-house-as-is-houston/",
+      "current": {
+        "keys": [
+          "https://www.cashasis.com/blog/sell-house-as-is-houston/"
+        ],
+        "clicks": 0,
+        "impressions": 16,
+        "ctr": 0,
+        "position": 41.625
+      },
+      "previous": {
+        "keys": [
+          "https://www.cashasis.com/blog/sell-house-as-is-houston/"
+        ],
+        "clicks": 0,
+        "impressions": 5,
+        "ctr": 0,
+        "position": 42
+      },
+      "baselineUnavailable": false
+    },
+    {
+      "url": "https://www.cashasis.com/blog/sell-house-delinquent-property-taxes-texas/",
+      "current": {
+        "keys": [
+          "https://www.cashasis.com/blog/sell-house-delinquent-property-taxes-texas/"
+        ],
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 11
+      },
+      "previous": {
+        "keys": [
+          "https://www.cashasis.com/blog/sell-house-delinquent-property-taxes-texas/"
+        ],
+        "clicks": 0,
+        "impressions": 8,
+        "ctr": 0,
+        "position": 21.5
+      },
+      "baselineUnavailable": false
+    },
+    {
+      "url": "https://www.cashasis.com/blog/sell-house-during-divorce-texas/",
+      "current": {
+        "keys": [
+          "https://www.cashasis.com/blog/sell-house-during-divorce-texas/"
+        ],
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 25
+      },
+      "previous": null,
+      "baselineUnavailable": true
+    },
+    {
+      "url": "https://www.cashasis.com/blog/sell-house-fast-baytown-tx/",
+      "current": {
+        "keys": [
+          "https://www.cashasis.com/blog/sell-house-fast-baytown-tx/"
+        ],
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 18
+      },
+      "previous": {
+        "keys": [
+          "https://www.cashasis.com/blog/sell-house-fast-baytown-tx/"
+        ],
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 17
+      },
+      "baselineUnavailable": false
+    },
+    {
+      "url": "https://www.cashasis.com/blog/sell-house-fast-cypress-tx/",
+      "current": {
+        "keys": [
+          "https://www.cashasis.com/blog/sell-house-fast-cypress-tx/"
+        ],
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 38
+      },
+      "previous": null,
+      "baselineUnavailable": true
+    },
+    {
+      "url": "https://www.cashasis.com/blog/sell-house-fast-harris-county-tx/",
+      "current": {
+        "keys": [
+          "https://www.cashasis.com/blog/sell-house-fast-harris-county-tx/"
+        ],
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 13
+      },
+      "previous": null,
+      "baselineUnavailable": true
+    },
+    {
+      "url": "https://www.cashasis.com/blog/sell-house-foundation-problems-houston/",
+      "current": {
+        "keys": [
+          "https://www.cashasis.com/blog/sell-house-foundation-problems-houston/"
+        ],
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 7
+      },
+      "previous": null,
+      "baselineUnavailable": true
+    },
+    {
+      "url": "https://www.cashasis.com/blog/sell-house-multiple-owners-heirs-houston/",
+      "current": {
+        "keys": [
+          "https://www.cashasis.com/blog/sell-house-multiple-owners-heirs-houston/"
+        ],
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 10
+      },
+      "previous": null,
+      "baselineUnavailable": true
+    },
+    {
+      "url": "https://www.cashasis.com/blog/sell-house-needs-repairs-baytown-tx/",
+      "current": {
+        "keys": [
+          "https://www.cashasis.com/blog/sell-house-needs-repairs-baytown-tx/"
+        ],
+        "clicks": 0,
+        "impressions": 6,
+        "ctr": 0,
+        "position": 6.166666666666667
+      },
+      "previous": {
+        "keys": [
+          "https://www.cashasis.com/blog/sell-house-needs-repairs-baytown-tx/"
+        ],
+        "clicks": 0,
+        "impressions": 2,
+        "ctr": 0,
+        "position": 6.5
+      },
+      "baselineUnavailable": false
+    },
+    {
+      "url": "https://www.cashasis.com/blog/sell-house-needs-repairs-cypress-tx/",
+      "current": {
+        "keys": [
+          "https://www.cashasis.com/blog/sell-house-needs-repairs-cypress-tx/"
+        ],
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 2
+      },
+      "previous": null,
+      "baselineUnavailable": true
+    },
+    {
+      "url": "https://www.cashasis.com/blog/sell-house-needs-repairs-spring-tx/",
+      "current": {
+        "keys": [
+          "https://www.cashasis.com/blog/sell-house-needs-repairs-spring-tx/"
+        ],
+        "clicks": 0,
+        "impressions": 10,
+        "ctr": 0,
+        "position": 11
+      },
+      "previous": {
+        "keys": [
+          "https://www.cashasis.com/blog/sell-house-needs-repairs-spring-tx/"
+        ],
+        "clicks": 0,
+        "impressions": 2,
+        "ctr": 0,
+        "position": 14.5
+      },
+      "baselineUnavailable": false
+    },
+    {
+      "url": "https://www.cashasis.com/blog/sell-house-owner-died-texas/",
+      "current": {
+        "keys": [
+          "https://www.cashasis.com/blog/sell-house-owner-died-texas/"
+        ],
+        "clicks": 0,
+        "impressions": 2,
+        "ctr": 0,
+        "position": 1
+      },
+      "previous": {
+        "keys": [
+          "https://www.cashasis.com/blog/sell-house-owner-died-texas/"
+        ],
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 1
+      },
+      "baselineUnavailable": false
+    },
+    {
+      "url": "https://www.cashasis.com/blog/sell-house-with-liens-houston/",
+      "current": {
+        "keys": [
+          "https://www.cashasis.com/blog/sell-house-with-liens-houston/"
+        ],
+        "clicks": 0,
+        "impressions": 2,
+        "ctr": 0,
+        "position": 15.5
+      },
+      "previous": {
+        "keys": [
+          "https://www.cashasis.com/blog/sell-house-with-liens-houston/"
+        ],
+        "clicks": 0,
+        "impressions": 2,
+        "ctr": 0,
+        "position": 21
+      },
+      "baselineUnavailable": false
+    },
+    {
+      "url": "https://www.cashasis.com/blog/sell-house-without-repairs-houston/",
+      "current": {
+        "keys": [
+          "https://www.cashasis.com/blog/sell-house-without-repairs-houston/"
+        ],
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 14
+      },
+      "previous": null,
+      "baselineUnavailable": true
+    },
+    {
+      "url": "https://www.cashasis.com/blog/sell-inherited-house-katy-tx/",
+      "current": {
+        "keys": [
+          "https://www.cashasis.com/blog/sell-inherited-house-katy-tx/"
+        ],
+        "clicks": 0,
+        "impressions": 3,
+        "ctr": 0,
+        "position": 18.333333333333332
+      },
+      "previous": null,
+      "baselineUnavailable": true
+    },
+    {
+      "url": "https://www.cashasis.com/blog/sell-inherited-house-montgomery-county/",
+      "current": {
+        "keys": [
+          "https://www.cashasis.com/blog/sell-inherited-house-montgomery-county/"
+        ],
+        "clicks": 0,
+        "impressions": 6,
+        "ctr": 0,
+        "position": 14.833333333333334
+      },
+      "previous": {
+        "keys": [
+          "https://www.cashasis.com/blog/sell-inherited-house-montgomery-county/"
+        ],
+        "clicks": 0,
+        "impressions": 4,
+        "ctr": 0,
+        "position": 11.75
+      },
+      "baselineUnavailable": false
+    },
+    {
+      "url": "https://www.cashasis.com/blog/sell-inherited-house-spring-tx/",
+      "current": {
+        "keys": [
+          "https://www.cashasis.com/blog/sell-inherited-house-spring-tx/"
+        ],
+        "clicks": 0,
+        "impressions": 8,
+        "ctr": 0,
+        "position": 8.875
+      },
+      "previous": null,
+      "baselineUnavailable": true
+    },
+    {
+      "url": "https://www.cashasis.com/blog/sell-preforeclosure-house-montgomery-county/",
+      "current": {
+        "keys": [
+          "https://www.cashasis.com/blog/sell-preforeclosure-house-montgomery-county/"
+        ],
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 25
+      },
+      "previous": null,
+      "baselineUnavailable": true
+    },
+    {
+      "url": "https://www.cashasis.com/blog/sell-property-with-delinquent-taxes/",
+      "current": {
+        "keys": [
+          "https://www.cashasis.com/blog/sell-property-with-delinquent-taxes/"
+        ],
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 11
+      },
+      "previous": null,
+      "baselineUnavailable": true
+    },
+    {
+      "url": "https://www.cashasis.com/blog/sell-rental-property-spring-tx/",
+      "current": {
+        "keys": [
+          "https://www.cashasis.com/blog/sell-rental-property-spring-tx/"
+        ],
+        "clicks": 0,
+        "impressions": 5,
+        "ctr": 0,
+        "position": 4
+      },
+      "previous": {
+        "keys": [
+          "https://www.cashasis.com/blog/sell-rental-property-spring-tx/"
+        ],
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 2
+      },
+      "baselineUnavailable": false
+    },
+    {
+      "url": "https://www.cashasis.com/blog/sell-rental-with-tenants-texas/",
+      "current": {
+        "keys": [
+          "https://www.cashasis.com/blog/sell-rental-with-tenants-texas/"
+        ],
+        "clicks": 0,
+        "impressions": 2,
+        "ctr": 0,
+        "position": 18
+      },
+      "previous": {
+        "keys": [
+          "https://www.cashasis.com/blog/sell-rental-with-tenants-texas/"
+        ],
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 43
+      },
+      "baselineUnavailable": false
+    },
+    {
+      "url": "https://www.cashasis.com/blog/sell-vacant-house-baytown-tx/",
+      "current": {
+        "keys": [
+          "https://www.cashasis.com/blog/sell-vacant-house-baytown-tx/"
+        ],
+        "clicks": 0,
+        "impressions": 8,
+        "ctr": 0,
+        "position": 11.625
+      },
+      "previous": {
+        "keys": [
+          "https://www.cashasis.com/blog/sell-vacant-house-baytown-tx/"
+        ],
+        "clicks": 0,
+        "impressions": 2,
+        "ctr": 0,
+        "position": 10.5
+      },
+      "baselineUnavailable": false
+    },
+    {
+      "url": "https://www.cashasis.com/blog/sell-vacant-house-missouri-city-tx/",
+      "current": {
+        "keys": [
+          "https://www.cashasis.com/blog/sell-vacant-house-missouri-city-tx/"
+        ],
+        "clicks": 0,
+        "impressions": 13,
+        "ctr": 0,
+        "position": 24.384615384615383
+      },
+      "previous": {
+        "keys": [
+          "https://www.cashasis.com/blog/sell-vacant-house-missouri-city-tx/"
+        ],
+        "clicks": 0,
+        "impressions": 24,
+        "ctr": 0,
+        "position": 23.166666666666668
+      },
+      "baselineUnavailable": false
+    },
+    {
+      "url": "https://www.cashasis.com/blog/sell-vacant-house-spring-tx/",
+      "current": {
+        "keys": [
+          "https://www.cashasis.com/blog/sell-vacant-house-spring-tx/"
+        ],
+        "clicks": 0,
+        "impressions": 4,
+        "ctr": 0,
+        "position": 7
+      },
+      "previous": {
+        "keys": [
+          "https://www.cashasis.com/blog/sell-vacant-house-spring-tx/"
+        ],
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 7
+      },
+      "baselineUnavailable": false
+    },
+    {
+      "url": "https://www.cashasis.com/blog/selling-as-is-what-it-actually-means/",
+      "current": {
+        "keys": [
+          "https://www.cashasis.com/blog/selling-as-is-what-it-actually-means/"
+        ],
+        "clicks": 0,
+        "impressions": 4,
+        "ctr": 0,
+        "position": 25.5
+      },
+      "previous": {
+        "keys": [
+          "https://www.cashasis.com/blog/selling-as-is-what-it-actually-means/"
+        ],
+        "clicks": 0,
+        "impressions": 2,
+        "ctr": 0,
+        "position": 6
+      },
+      "baselineUnavailable": false
+    },
+    {
+      "url": "https://www.cashasis.com/blog/selling-fort-bend-house-septic-system/",
+      "current": {
+        "keys": [
+          "https://www.cashasis.com/blog/selling-fort-bend-house-septic-system/"
+        ],
+        "clicks": 0,
+        "impressions": 2,
+        "ctr": 0,
+        "position": 4.5
+      },
+      "previous": {
+        "keys": [
+          "https://www.cashasis.com/blog/selling-fort-bend-house-septic-system/"
+        ],
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 11
+      },
+      "baselineUnavailable": false
+    },
+    {
+      "url": "https://www.cashasis.com/blog/selling-houston-house-sba-disaster-loan-lien/",
+      "current": {
+        "keys": [
+          "https://www.cashasis.com/blog/selling-houston-house-sba-disaster-loan-lien/"
+        ],
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 1
+      },
+      "previous": null,
+      "baselineUnavailable": true
+    },
+    {
+      "url": "https://www.cashasis.com/blog/selling-houston-house-sewer-line-problem/",
+      "current": {
+        "keys": [
+          "https://www.cashasis.com/blog/selling-houston-house-sewer-line-problem/"
+        ],
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 1
+      },
+      "previous": null,
+      "baselineUnavailable": true
+    },
+    {
+      "url": "https://www.cashasis.com/blog/selling-houston-house-solar-panels-contract-checklist/",
+      "current": {
+        "keys": [
+          "https://www.cashasis.com/blog/selling-houston-house-solar-panels-contract-checklist/"
+        ],
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 12
+      },
+      "previous": {
+        "keys": [
+          "https://www.cashasis.com/blog/selling-houston-house-solar-panels-contract-checklist/"
+        ],
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 1
+      },
+      "baselineUnavailable": false
+    },
+    {
+      "url": "https://www.cashasis.com/blog/stop-foreclosure-houston/",
+      "current": {
+        "keys": [
+          "https://www.cashasis.com/blog/stop-foreclosure-houston/"
+        ],
+        "clicks": 0,
+        "impressions": 13,
+        "ctr": 0,
+        "position": 44.38461538461539
+      },
+      "previous": {
+        "keys": [
+          "https://www.cashasis.com/blog/stop-foreclosure-houston/"
+        ],
+        "clicks": 0,
+        "impressions": 11,
+        "ctr": 0,
+        "position": 45.72727272727273
+      },
+      "baselineUnavailable": false
+    },
+    {
+      "url": "https://www.cashasis.com/blog/texas-as-is-sale-seller-disclosure-checklist/",
+      "current": {
+        "keys": [
+          "https://www.cashasis.com/blog/texas-as-is-sale-seller-disclosure-checklist/"
+        ],
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 55
+      },
+      "previous": null,
+      "baselineUnavailable": true
+    },
+    {
+      "url": "https://www.cashasis.com/blog/vacant-house-insurance-while-selling-houston/",
+      "current": {
+        "keys": [
+          "https://www.cashasis.com/blog/vacant-house-insurance-while-selling-houston/"
+        ],
+        "clicks": 0,
+        "impressions": 7,
+        "ctr": 0,
+        "position": 33.857142857142854
+      },
+      "previous": {
+        "keys": [
+          "https://www.cashasis.com/blog/vacant-house-insurance-while-selling-houston/"
+        ],
+        "clicks": 0,
+        "impressions": 8,
+        "ctr": 0,
+        "position": 10.125
+      },
+      "baselineUnavailable": false
+    },
+    {
+      "url": "https://www.cashasis.com/blog/what-happens-back-taxes-when-you-sell/",
+      "current": {
+        "keys": [
+          "https://www.cashasis.com/blog/what-happens-back-taxes-when-you-sell/"
+        ],
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 1
+      },
+      "previous": null,
+      "baselineUnavailable": true
+    },
+    {
+      "url": "https://www.cashasis.com/blog/when-to-transfer-utilities-selling-houston-house/",
+      "current": {
+        "keys": [
+          "https://www.cashasis.com/blog/when-to-transfer-utilities-selling-houston-house/"
+        ],
+        "clicks": 0,
+        "impressions": 2,
+        "ctr": 0,
+        "position": 6
+      },
+      "previous": {
+        "keys": [
+          "https://www.cashasis.com/blog/when-to-transfer-utilities-selling-houston-house/"
+        ],
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 1
+      },
+      "baselineUnavailable": false
+    },
+    {
+      "url": "https://www.cashasis.com/careers/",
+      "current": {
+        "keys": [
+          "https://www.cashasis.com/careers/"
+        ],
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 9
+      },
+      "previous": null,
+      "baselineUnavailable": true
+    },
+    {
+      "url": "https://www.cashasis.com/closing-timeline/",
+      "current": {
+        "keys": [
+          "https://www.cashasis.com/closing-timeline/"
+        ],
+        "clicks": 0,
+        "impressions": 3,
+        "ctr": 0,
+        "position": 3.6666666666666665
+      },
+      "previous": {
+        "keys": [
+          "https://www.cashasis.com/closing-timeline/"
+        ],
+        "clicks": 0,
+        "impressions": 2,
+        "ctr": 0,
+        "position": 5.5
+      },
+      "baselineUnavailable": false
+    },
+    {
+      "url": "https://www.cashasis.com/fix-it-or-sell-it/",
+      "current": {
+        "keys": [
+          "https://www.cashasis.com/fix-it-or-sell-it/"
+        ],
+        "clicks": 0,
+        "impressions": 44,
+        "ctr": 0,
+        "position": 56.88636363636363
+      },
+      "previous": {
+        "keys": [
+          "https://www.cashasis.com/fix-it-or-sell-it/"
+        ],
+        "clicks": 0,
+        "impressions": 11,
+        "ctr": 0,
+        "position": 47.27272727272727
+      },
+      "baselineUnavailable": false
+    },
+    {
+      "url": "https://www.cashasis.com/lending-partners/",
+      "current": {
+        "keys": [
+          "https://www.cashasis.com/lending-partners/"
+        ],
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 72
+      },
+      "previous": {
+        "keys": [
+          "https://www.cashasis.com/lending-partners/"
+        ],
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 77
+      },
+      "baselineUnavailable": false
+    }
+  ],
+  "queryPageChanges": [
+    {
+      "query": "as is house buyers",
+      "url": "https://www.cashasis.com/",
+      "current": {
+        "keys": [
+          "as is house buyers",
+          "https://www.cashasis.com/"
+        ],
+        "clicks": 0,
+        "impressions": 14,
+        "ctr": 0,
+        "position": 71.71428571428571
+      },
+      "previous": {
+        "keys": [
+          "as is house buyers",
+          "https://www.cashasis.com/"
+        ],
+        "clicks": 0,
+        "impressions": 6,
+        "ctr": 0,
+        "position": 54.833333333333336
+      },
+      "baselineUnavailable": false
+    },
+    {
+      "query": "as-is house buyers",
+      "url": "https://www.cashasis.com/",
+      "current": {
+        "keys": [
+          "as-is house buyers",
+          "https://www.cashasis.com/"
+        ],
+        "clicks": 0,
+        "impressions": 3,
+        "ctr": 0,
+        "position": 51
+      },
+      "previous": null,
+      "baselineUnavailable": true
+    },
+    {
+      "query": "average cost to fix up house to sell",
+      "url": "https://www.cashasis.com/fix-it-or-sell-it/",
+      "current": {
+        "keys": [
+          "average cost to fix up house to sell",
+          "https://www.cashasis.com/fix-it-or-sell-it/"
+        ],
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 85
+      },
+      "previous": null,
+      "baselineUnavailable": true
+    },
+    {
+      "query": "avoid foreclosure houston",
+      "url": "https://www.cashasis.com/blog/stop-foreclosure-houston/",
+      "current": {
+        "keys": [
+          "avoid foreclosure houston",
+          "https://www.cashasis.com/blog/stop-foreclosure-houston/"
+        ],
+        "clicks": 0,
+        "impressions": 4,
+        "ctr": 0,
+        "position": 43.5
+      },
+      "previous": {
+        "keys": [
+          "avoid foreclosure houston",
+          "https://www.cashasis.com/blog/stop-foreclosure-houston/"
+        ],
+        "clicks": 0,
+        "impressions": 6,
+        "ctr": 0,
+        "position": 47.333333333333336
+      },
+      "baselineUnavailable": false
+    },
+    {
+      "query": "avoid foreclosure in houston",
+      "url": "https://www.cashasis.com/blog/stop-foreclosure-houston/",
+      "current": {
+        "keys": [
+          "avoid foreclosure in houston",
+          "https://www.cashasis.com/blog/stop-foreclosure-houston/"
+        ],
+        "clicks": 0,
+        "impressions": 4,
+        "ctr": 0,
+        "position": 43.5
+      },
+      "previous": {
+        "keys": [
+          "avoid foreclosure in houston",
+          "https://www.cashasis.com/blog/stop-foreclosure-houston/"
+        ],
+        "clicks": 0,
+        "impressions": 2,
+        "ctr": 0,
+        "position": 50.5
+      },
+      "baselineUnavailable": false
+    },
+    {
+      "query": "avoid foreclosure memorial houston, texas",
+      "url": "https://www.cashasis.com/blog/stop-foreclosure-houston/",
+      "current": {
+        "keys": [
+          "avoid foreclosure memorial houston, texas",
+          "https://www.cashasis.com/blog/stop-foreclosure-houston/"
+        ],
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 48
+      },
+      "previous": {
+        "keys": [
+          "avoid foreclosure memorial houston, texas",
+          "https://www.cashasis.com/blog/stop-foreclosure-houston/"
+        ],
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 45
+      },
+      "baselineUnavailable": false
+    },
+    {
+      "query": "can i sell my house with a known sewer line problem",
+      "url": "https://www.cashasis.com/blog/selling-houston-house-sewer-line-problem/",
+      "current": {
+        "keys": [
+          "can i sell my house with a known sewer line problem",
+          "https://www.cashasis.com/blog/selling-houston-house-sewer-line-problem/"
+        ],
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 1
+      },
+      "previous": null,
+      "baselineUnavailable": true
+    },
+    {
+      "query": "cost to get fixed",
+      "url": "https://www.cashasis.com/fix-it-or-sell-it/",
+      "current": {
+        "keys": [
+          "cost to get fixed",
+          "https://www.cashasis.com/fix-it-or-sell-it/"
+        ],
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 56
+      },
+      "previous": null,
+      "baselineUnavailable": true
+    },
+    {
+      "query": "free estimates for home repair",
+      "url": "https://www.cashasis.com/fix-it-or-sell-it/",
+      "current": {
+        "keys": [
+          "free estimates for home repair",
+          "https://www.cashasis.com/fix-it-or-sell-it/"
+        ],
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 77
+      },
+      "previous": null,
+      "baselineUnavailable": true
+    },
+    {
+      "query": "free home repair estimate",
+      "url": "https://www.cashasis.com/fix-it-or-sell-it/",
+      "current": {
+        "keys": [
+          "free home repair estimate",
+          "https://www.cashasis.com/fix-it-or-sell-it/"
+        ],
+        "clicks": 0,
+        "impressions": 2,
+        "ctr": 0,
+        "position": 66.5
+      },
+      "previous": null,
+      "baselineUnavailable": true
+    },
+    {
+      "query": "harris county",
+      "url": "https://www.cashasis.com/blog/property-deed-alert-before-selling-harris-county/",
+      "current": {
+        "keys": [
+          "harris county",
+          "https://www.cashasis.com/blog/property-deed-alert-before-selling-harris-county/"
+        ],
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 8
+      },
+      "previous": null,
+      "baselineUnavailable": true
+    },
+    {
+      "query": "harris county property fraud alert",
+      "url": "https://www.cashasis.com/blog/property-deed-alert-before-selling-harris-county/",
+      "current": {
+        "keys": [
+          "harris county property fraud alert",
+          "https://www.cashasis.com/blog/property-deed-alert-before-selling-harris-county/"
+        ],
+        "clicks": 0,
+        "impressions": 4,
+        "ctr": 0,
+        "position": 11
+      },
+      "previous": null,
+      "baselineUnavailable": true
+    },
+    {
+      "query": "hcad appraisal value",
+      "url": "https://www.cashasis.com/blog/hcad-tax-value-vs-cash-offer-harris-county/",
+      "current": {
+        "keys": [
+          "hcad appraisal value",
+          "https://www.cashasis.com/blog/hcad-tax-value-vs-cash-offer-harris-county/"
+        ],
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 30
+      },
+      "previous": null,
+      "baselineUnavailable": true
+    },
+    {
+      "query": "home repair cost",
+      "url": "https://www.cashasis.com/fix-it-or-sell-it/",
+      "current": {
+        "keys": [
+          "home repair cost",
+          "https://www.cashasis.com/fix-it-or-sell-it/"
+        ],
+        "clicks": 0,
+        "impressions": 2,
+        "ctr": 0,
+        "position": 59.5
+      },
+      "previous": null,
+      "baselineUnavailable": true
+    },
+    {
+      "query": "home repair cost calculator",
+      "url": "https://www.cashasis.com/fix-it-or-sell-it/",
+      "current": {
+        "keys": [
+          "home repair cost calculator",
+          "https://www.cashasis.com/fix-it-or-sell-it/"
+        ],
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 53
+      },
+      "previous": null,
+      "baselineUnavailable": true
+    },
+    {
+      "query": "home repair cost estimator",
+      "url": "https://www.cashasis.com/fix-it-or-sell-it/",
+      "current": {
+        "keys": [
+          "home repair cost estimator",
+          "https://www.cashasis.com/fix-it-or-sell-it/"
+        ],
+        "clicks": 0,
+        "impressions": 3,
+        "ctr": 0,
+        "position": 68
+      },
+      "previous": null,
+      "baselineUnavailable": true
+    },
+    {
+      "query": "home repair estimate",
+      "url": "https://www.cashasis.com/fix-it-or-sell-it/",
+      "current": {
+        "keys": [
+          "home repair estimate",
+          "https://www.cashasis.com/fix-it-or-sell-it/"
+        ],
+        "clicks": 0,
+        "impressions": 4,
+        "ctr": 0,
+        "position": 68.25
+      },
+      "previous": null,
+      "baselineUnavailable": true
+    },
+    {
+      "query": "home repair estimates",
+      "url": "https://www.cashasis.com/fix-it-or-sell-it/",
+      "current": {
+        "keys": [
+          "home repair estimates",
+          "https://www.cashasis.com/fix-it-or-sell-it/"
+        ],
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 66
+      },
+      "previous": {
+        "keys": [
+          "home repair estimates",
+          "https://www.cashasis.com/fix-it-or-sell-it/"
+        ],
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 60
+      },
+      "baselineUnavailable": false
+    },
+    {
+      "query": "home repair estimator",
+      "url": "https://www.cashasis.com/fix-it-or-sell-it/",
+      "current": {
+        "keys": [
+          "home repair estimator",
+          "https://www.cashasis.com/fix-it-or-sell-it/"
+        ],
+        "clicks": 0,
+        "impressions": 3,
+        "ctr": 0,
+        "position": 70.66666666666667
+      },
+      "previous": null,
+      "baselineUnavailable": true
+    },
+    {
+      "query": "homeowners insurance while selling home",
+      "url": "https://www.cashasis.com/blog/vacant-house-insurance-while-selling-houston/",
+      "current": {
+        "keys": [
+          "homeowners insurance while selling home",
+          "https://www.cashasis.com/blog/vacant-house-insurance-while-selling-houston/"
+        ],
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 26
+      },
+      "previous": {
+        "keys": [
+          "homeowners insurance while selling home",
+          "https://www.cashasis.com/blog/vacant-house-insurance-while-selling-houston/"
+        ],
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 25
+      },
+      "baselineUnavailable": false
+    },
+    {
+      "query": "house repair cost estimator",
+      "url": "https://www.cashasis.com/fix-it-or-sell-it/",
+      "current": {
+        "keys": [
+          "house repair cost estimator",
+          "https://www.cashasis.com/fix-it-or-sell-it/"
+        ],
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 63
+      },
+      "previous": null,
+      "baselineUnavailable": true
+    },
+    {
+      "query": "house repair estimate",
+      "url": "https://www.cashasis.com/fix-it-or-sell-it/",
+      "current": {
+        "keys": [
+          "house repair estimate",
+          "https://www.cashasis.com/fix-it-or-sell-it/"
+        ],
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 52
+      },
+      "previous": null,
+      "baselineUnavailable": true
+    },
+    {
+      "query": "how much cost to repair",
+      "url": "https://www.cashasis.com/fix-it-or-sell-it/",
+      "current": {
+        "keys": [
+          "how much cost to repair",
+          "https://www.cashasis.com/fix-it-or-sell-it/"
+        ],
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 69
+      },
+      "previous": null,
+      "baselineUnavailable": true
+    },
+    {
+      "query": "how much does a repair cost",
+      "url": "https://www.cashasis.com/fix-it-or-sell-it/",
+      "current": {
+        "keys": [
+          "how much does a repair cost",
+          "https://www.cashasis.com/fix-it-or-sell-it/"
+        ],
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 66
+      },
+      "previous": null,
+      "baselineUnavailable": true
+    },
+    {
+      "query": "how much does it cost to fix",
+      "url": "https://www.cashasis.com/fix-it-or-sell-it/",
+      "current": {
+        "keys": [
+          "how much does it cost to fix",
+          "https://www.cashasis.com/fix-it-or-sell-it/"
+        ],
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 48
+      },
+      "previous": {
+        "keys": [
+          "how much does it cost to fix",
+          "https://www.cashasis.com/fix-it-or-sell-it/"
+        ],
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 56
+      },
+      "baselineUnavailable": false
+    },
+    {
+      "query": "how much does it cost to get fixed",
+      "url": "https://www.cashasis.com/fix-it-or-sell-it/",
+      "current": {
+        "keys": [
+          "how much does it cost to get fixed",
+          "https://www.cashasis.com/fix-it-or-sell-it/"
+        ],
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 60
+      },
+      "previous": null,
+      "baselineUnavailable": true
+    },
+    {
+      "query": "how much does this cost to fix",
+      "url": "https://www.cashasis.com/fix-it-or-sell-it/",
+      "current": {
+        "keys": [
+          "how much does this cost to fix",
+          "https://www.cashasis.com/fix-it-or-sell-it/"
+        ],
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 32
+      },
+      "previous": null,
+      "baselineUnavailable": true
+    },
+    {
+      "query": "how much fix",
+      "url": "https://www.cashasis.com/fix-it-or-sell-it/",
+      "current": {
+        "keys": [
+          "how much fix",
+          "https://www.cashasis.com/fix-it-or-sell-it/"
+        ],
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 63
+      },
+      "previous": null,
+      "baselineUnavailable": true
+    },
+    {
+      "query": "how much is that to repair",
+      "url": "https://www.cashasis.com/fix-it-or-sell-it/",
+      "current": {
+        "keys": [
+          "how much is that to repair",
+          "https://www.cashasis.com/fix-it-or-sell-it/"
+        ],
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 71
+      },
+      "previous": null,
+      "baselineUnavailable": true
+    },
+    {
+      "query": "how much to repair that",
+      "url": "https://www.cashasis.com/fix-it-or-sell-it/",
+      "current": {
+        "keys": [
+          "how much to repair that",
+          "https://www.cashasis.com/fix-it-or-sell-it/"
+        ],
+        "clicks": 0,
+        "impressions": 4,
+        "ctr": 0,
+        "position": 51.25
+      },
+      "previous": {
+        "keys": [
+          "how much to repair that",
+          "https://www.cashasis.com/fix-it-or-sell-it/"
+        ],
+        "clicks": 0,
+        "impressions": 4,
+        "ctr": 0,
+        "position": 49.75
+      },
+      "baselineUnavailable": false
+    },
+    {
+      "query": "how much would it cost to fix that",
+      "url": "https://www.cashasis.com/fix-it-or-sell-it/",
+      "current": {
+        "keys": [
+          "how much would it cost to fix that",
+          "https://www.cashasis.com/fix-it-or-sell-it/"
+        ],
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 74
+      },
+      "previous": null,
+      "baselineUnavailable": true
+    },
+    {
+      "query": "how to stop hoa foreclosure in houston",
+      "url": "https://www.cashasis.com/blog/stop-foreclosure-houston/",
+      "current": {
+        "keys": [
+          "how to stop hoa foreclosure in houston",
+          "https://www.cashasis.com/blog/stop-foreclosure-houston/"
+        ],
+        "clicks": 0,
+        "impressions": 3,
+        "ctr": 0,
+        "position": 43.333333333333336
+      },
+      "previous": null,
+      "baselineUnavailable": true
+    },
+    {
+      "query": "property repair cost estimate",
+      "url": "https://www.cashasis.com/fix-it-or-sell-it/",
+      "current": {
+        "keys": [
+          "property repair cost estimate",
+          "https://www.cashasis.com/fix-it-or-sell-it/"
+        ],
+        "clicks": 0,
+        "impressions": 2,
+        "ctr": 0,
+        "position": 65
+      },
+      "previous": null,
+      "baselineUnavailable": true
+    },
+    {
+      "query": "security deposit transfer when rental property sells",
+      "url": "https://www.cashasis.com/blog/security-deposit-when-selling-texas-rental/",
+      "current": {
+        "keys": [
+          "security deposit transfer when rental property sells",
+          "https://www.cashasis.com/blog/security-deposit-when-selling-texas-rental/"
+        ],
+        "clicks": 0,
+        "impressions": 2,
+        "ctr": 0,
+        "position": 49.5
+      },
+      "previous": null,
+      "baselineUnavailable": true
+    },
+    {
+      "query": "sell a rental home spring tx",
+      "url": "https://www.cashasis.com/blog/sell-rental-property-spring-tx/",
+      "current": {
+        "keys": [
+          "sell a rental home spring tx",
+          "https://www.cashasis.com/blog/sell-rental-property-spring-tx/"
+        ],
+        "clicks": 0,
+        "impressions": 4,
+        "ctr": 0,
+        "position": 4
+      },
+      "previous": {
+        "keys": [
+          "sell a rental home spring tx",
+          "https://www.cashasis.com/blog/sell-rental-property-spring-tx/"
+        ],
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 2
+      },
+      "baselineUnavailable": false
+    },
+    {
+      "query": "sell an inherited home spring tx",
+      "url": "https://www.cashasis.com/blog/sell-inherited-house-spring-tx/",
+      "current": {
+        "keys": [
+          "sell an inherited home spring tx",
+          "https://www.cashasis.com/blog/sell-inherited-house-spring-tx/"
+        ],
+        "clicks": 0,
+        "impressions": 8,
+        "ctr": 0,
+        "position": 8.875
+      },
+      "previous": null,
+      "baselineUnavailable": true
+    },
+    {
+      "query": "sell home as is houston",
+      "url": "https://www.cashasis.com/blog/sell-house-as-is-houston/",
+      "current": {
+        "keys": [
+          "sell home as is houston",
+          "https://www.cashasis.com/blog/sell-house-as-is-houston/"
+        ],
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 60
+      },
+      "previous": {
+        "keys": [
+          "sell home as is houston",
+          "https://www.cashasis.com/blog/sell-house-as-is-houston/"
+        ],
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 66
+      },
+      "baselineUnavailable": false
+    },
+    {
+      "query": "sell home harris county",
+      "url": "https://www.cashasis.com/blog/sell-house-fast-harris-county-tx/",
+      "current": {
+        "keys": [
+          "sell home harris county",
+          "https://www.cashasis.com/blog/sell-house-fast-harris-county-tx/"
+        ],
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 13
+      },
+      "previous": null,
+      "baselineUnavailable": true
+    },
+    {
+      "query": "sell house as is baytown tx",
+      "url": "https://www.cashasis.com/blog/sell-vacant-house-baytown-tx/",
+      "current": {
+        "keys": [
+          "sell house as is baytown tx",
+          "https://www.cashasis.com/blog/sell-vacant-house-baytown-tx/"
+        ],
+        "clicks": 0,
+        "impressions": 7,
+        "ctr": 0,
+        "position": 11.571428571428571
+      },
+      "previous": null,
+      "baselineUnavailable": true
+    },
+    {
+      "query": "sell house as is houston",
+      "url": "https://www.cashasis.com/",
+      "current": {
+        "keys": [
+          "sell house as is houston",
+          "https://www.cashasis.com/"
+        ],
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 35
+      },
+      "previous": null,
+      "baselineUnavailable": true
+    },
+    {
+      "query": "sell house as is houston tx",
+      "url": "https://www.cashasis.com/",
+      "current": {
+        "keys": [
+          "sell house as is houston tx",
+          "https://www.cashasis.com/"
+        ],
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 34
+      },
+      "previous": null,
+      "baselineUnavailable": true
+    },
+    {
+      "query": "sell house as is houston tx",
+      "url": "https://www.cashasis.com/blog/sell-house-as-is-houston/",
+      "current": {
+        "keys": [
+          "sell house as is houston tx",
+          "https://www.cashasis.com/blog/sell-house-as-is-houston/"
+        ],
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 15
+      },
+      "previous": null,
+      "baselineUnavailable": true
+    },
+    {
+      "query": "sell house as is in houston",
+      "url": "https://www.cashasis.com/blog/sell-house-as-is-houston/",
+      "current": {
+        "keys": [
+          "sell house as is in houston",
+          "https://www.cashasis.com/blog/sell-house-as-is-houston/"
+        ],
+        "clicks": 0,
+        "impressions": 3,
+        "ctr": 0,
+        "position": 46.333333333333336
+      },
+      "previous": {
+        "keys": [
+          "sell house as is in houston",
+          "https://www.cashasis.com/blog/sell-house-as-is-houston/"
+        ],
+        "clicks": 0,
+        "impressions": 3,
+        "ctr": 0,
+        "position": 35
+      },
+      "baselineUnavailable": false
+    },
+    {
+      "query": "sell house as is missouri city tx",
+      "url": "https://www.cashasis.com/blog/sell-vacant-house-missouri-city-tx/",
+      "current": {
+        "keys": [
+          "sell house as is missouri city tx",
+          "https://www.cashasis.com/blog/sell-vacant-house-missouri-city-tx/"
+        ],
+        "clicks": 0,
+        "impressions": 3,
+        "ctr": 0,
+        "position": 7.333333333333333
+      },
+      "previous": null,
+      "baselineUnavailable": true
+    },
+    {
+      "query": "sell house as is spring tx",
+      "url": "https://www.cashasis.com/blog/sell-vacant-house-spring-tx/",
+      "current": {
+        "keys": [
+          "sell house as is spring tx",
+          "https://www.cashasis.com/blog/sell-vacant-house-spring-tx/"
+        ],
+        "clicks": 0,
+        "impressions": 2,
+        "ctr": 0,
+        "position": 7
+      },
+      "previous": null,
+      "baselineUnavailable": true
+    },
+    {
+      "query": "sell house during divorce texas",
+      "url": "https://www.cashasis.com/blog/sell-house-during-divorce-texas/",
+      "current": {
+        "keys": [
+          "sell house during divorce texas",
+          "https://www.cashasis.com/blog/sell-house-during-divorce-texas/"
+        ],
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 25
+      },
+      "previous": null,
+      "baselineUnavailable": true
+    },
+    {
+      "query": "sell house that needs repairs baytown tx",
+      "url": "https://www.cashasis.com/blog/sell-house-needs-repairs-baytown-tx/",
+      "current": {
+        "keys": [
+          "sell house that needs repairs baytown tx",
+          "https://www.cashasis.com/blog/sell-house-needs-repairs-baytown-tx/"
+        ],
+        "clicks": 0,
+        "impressions": 6,
+        "ctr": 0,
+        "position": 6.166666666666667
+      },
+      "previous": null,
+      "baselineUnavailable": true
+    },
+    {
+      "query": "sell house that needs repairs missouri city tx",
+      "url": "https://www.cashasis.com/blog/sell-vacant-house-missouri-city-tx/",
+      "current": {
+        "keys": [
+          "sell house that needs repairs missouri city tx",
+          "https://www.cashasis.com/blog/sell-vacant-house-missouri-city-tx/"
+        ],
+        "clicks": 0,
+        "impressions": 2,
+        "ctr": 0,
+        "position": 17
+      },
+      "previous": null,
+      "baselineUnavailable": true
+    },
+    {
+      "query": "sell house that needs repairs spring tx",
+      "url": "https://www.cashasis.com/blog/sell-house-needs-repairs-spring-tx/",
+      "current": {
+        "keys": [
+          "sell house that needs repairs spring tx",
+          "https://www.cashasis.com/blog/sell-house-needs-repairs-spring-tx/"
+        ],
+        "clicks": 0,
+        "impressions": 7,
+        "ctr": 0,
+        "position": 11.571428571428571
+      },
+      "previous": null,
+      "baselineUnavailable": true
+    },
+    {
+      "query": "sell house with city liens houston",
+      "url": "https://www.cashasis.com/blog/sell-house-with-liens-houston/",
+      "current": {
+        "keys": [
+          "sell house with city liens houston",
+          "https://www.cashasis.com/blog/sell-house-with-liens-houston/"
+        ],
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 19
+      },
+      "previous": {
+        "keys": [
+          "sell house with city liens houston",
+          "https://www.cashasis.com/blog/sell-house-with-liens-houston/"
+        ],
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 27
+      },
+      "baselineUnavailable": false
+    },
+    {
+      "query": "sell house with liens houston",
+      "url": "https://www.cashasis.com/blog/sell-house-with-liens-houston/",
+      "current": {
+        "keys": [
+          "sell house with liens houston",
+          "https://www.cashasis.com/blog/sell-house-with-liens-houston/"
+        ],
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 12
+      },
+      "previous": {
+        "keys": [
+          "sell house with liens houston",
+          "https://www.cashasis.com/blog/sell-house-with-liens-houston/"
+        ],
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 15
+      },
+      "baselineUnavailable": false
+    },
+    {
+      "query": "sell house without repairs houston",
+      "url": "https://www.cashasis.com/blog/sell-house-without-repairs-houston/",
+      "current": {
+        "keys": [
+          "sell house without repairs houston",
+          "https://www.cashasis.com/blog/sell-house-without-repairs-houston/"
+        ],
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 14
+      },
+      "previous": null,
+      "baselineUnavailable": true
+    },
+    {
+      "query": "sell inherited house montgomery",
+      "url": "https://www.cashasis.com/blog/sell-inherited-house-montgomery-county/",
+      "current": {
+        "keys": [
+          "sell inherited house montgomery",
+          "https://www.cashasis.com/blog/sell-inherited-house-montgomery-county/"
+        ],
+        "clicks": 0,
+        "impressions": 3,
+        "ctr": 0,
+        "position": 11.333333333333334
+      },
+      "previous": {
+        "keys": [
+          "sell inherited house montgomery",
+          "https://www.cashasis.com/blog/sell-inherited-house-montgomery-county/"
+        ],
+        "clicks": 0,
+        "impressions": 4,
+        "ctr": 0,
+        "position": 11.75
+      },
+      "baselineUnavailable": false
+    },
+    {
+      "query": "sell it as is",
+      "url": "https://www.cashasis.com/",
+      "current": {
+        "keys": [
+          "sell it as is",
+          "https://www.cashasis.com/"
+        ],
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 54
+      },
+      "previous": null,
+      "baselineUnavailable": true
+    },
+    {
+      "query": "sell land without survey texas",
+      "url": "https://www.cashasis.com/blog/existing-survey-when-selling-texas-house/",
+      "current": {
+        "keys": [
+          "sell land without survey texas",
+          "https://www.cashasis.com/blog/existing-survey-when-selling-texas-house/"
+        ],
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 19
+      },
+      "previous": null,
+      "baselineUnavailable": true
+    },
+    {
+      "query": "sell my house as is houston",
+      "url": "https://www.cashasis.com/blog/sell-house-as-is-houston/",
+      "current": {
+        "keys": [
+          "sell my house as is houston",
+          "https://www.cashasis.com/blog/sell-house-as-is-houston/"
+        ],
+        "clicks": 0,
+        "impressions": 9,
+        "ctr": 0,
+        "position": 39.22222222222222
+      },
+      "previous": null,
+      "baselineUnavailable": true
+    },
+    {
+      "query": "sell my house as is houston texas",
+      "url": "https://www.cashasis.com/blog/sell-house-as-is-houston/",
+      "current": {
+        "keys": [
+          "sell my house as is houston texas",
+          "https://www.cashasis.com/blog/sell-house-as-is-houston/"
+        ],
+        "clicks": 0,
+        "impressions": 2,
+        "ctr": 0,
+        "position": 49.5
+      },
+      "previous": null,
+      "baselineUnavailable": true
+    },
+    {
+      "query": "sell my house fast in missouri city",
+      "url": "https://www.cashasis.com/blog/sell-vacant-house-missouri-city-tx/",
+      "current": {
+        "keys": [
+          "sell my house fast in missouri city",
+          "https://www.cashasis.com/blog/sell-vacant-house-missouri-city-tx/"
+        ],
+        "clicks": 0,
+        "impressions": 2,
+        "ctr": 0,
+        "position": 47
+      },
+      "previous": null,
+      "baselineUnavailable": true
+    },
+    {
+      "query": "sell my house fast missouri city",
+      "url": "https://www.cashasis.com/blog/sell-vacant-house-missouri-city-tx/",
+      "current": {
+        "keys": [
+          "sell my house fast missouri city",
+          "https://www.cashasis.com/blog/sell-vacant-house-missouri-city-tx/"
+        ],
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 5
+      },
+      "previous": null,
+      "baselineUnavailable": true
+    },
+    {
+      "query": "sell my house fast missouri city tx",
+      "url": "https://www.cashasis.com/blog/sell-vacant-house-missouri-city-tx/",
+      "current": {
+        "keys": [
+          "sell my house fast missouri city tx",
+          "https://www.cashasis.com/blog/sell-vacant-house-missouri-city-tx/"
+        ],
+        "clicks": 0,
+        "impressions": 3,
+        "ctr": 0,
+        "position": 44
+      },
+      "previous": {
+        "keys": [
+          "sell my house fast missouri city tx",
+          "https://www.cashasis.com/blog/sell-vacant-house-missouri-city-tx/"
+        ],
+        "clicks": 0,
+        "impressions": 7,
+        "ctr": 0,
+        "position": 21.857142857142858
+      },
+      "baselineUnavailable": false
+    },
+    {
+      "query": "sell my house in foreclosure in montgomery county texas",
+      "url": "https://www.cashasis.com/blog/sell-preforeclosure-house-montgomery-county/",
+      "current": {
+        "keys": [
+          "sell my house in foreclosure in montgomery county texas",
+          "https://www.cashasis.com/blog/sell-preforeclosure-house-montgomery-county/"
+        ],
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 25
+      },
+      "previous": null,
+      "baselineUnavailable": true
+    },
+    {
+      "query": "sell my inherited house in katy texas",
+      "url": "https://www.cashasis.com/blog/sell-inherited-house-katy-tx/",
+      "current": {
+        "keys": [
+          "sell my inherited house in katy texas",
+          "https://www.cashasis.com/blog/sell-inherited-house-katy-tx/"
+        ],
+        "clicks": 0,
+        "impressions": 3,
+        "ctr": 0,
+        "position": 18.333333333333332
+      },
+      "previous": null,
+      "baselineUnavailable": true
+    },
+    {
+      "query": "sell my inherited house in montgomery county texas",
+      "url": "https://www.cashasis.com/blog/sell-inherited-house-montgomery-county/",
+      "current": {
+        "keys": [
+          "sell my inherited house in montgomery county texas",
+          "https://www.cashasis.com/blog/sell-inherited-house-montgomery-county/"
+        ],
+        "clicks": 0,
+        "impressions": 2,
+        "ctr": 0,
+        "position": 19
+      },
+      "previous": null,
+      "baselineUnavailable": true
+    },
+    {
+      "query": "sell rental property spring tx",
+      "url": "https://www.cashasis.com/blog/sell-rental-property-spring-tx/",
+      "current": {
+        "keys": [
+          "sell rental property spring tx",
+          "https://www.cashasis.com/blog/sell-rental-property-spring-tx/"
+        ],
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 4
+      },
+      "previous": null,
+      "baselineUnavailable": true
+    },
+    {
+      "query": "sell rental property with tenants texas",
+      "url": "https://www.cashasis.com/blog/sell-rental-with-tenants-texas/",
+      "current": {
+        "keys": [
+          "sell rental property with tenants texas",
+          "https://www.cashasis.com/blog/sell-rental-with-tenants-texas/"
+        ],
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 35
+      },
+      "previous": null,
+      "baselineUnavailable": true
+    },
+    {
+      "query": "sold asis",
+      "url": "https://www.cashasis.com/",
+      "current": {
+        "keys": [
+          "sold asis",
+          "https://www.cashasis.com/"
+        ],
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 75
+      },
+      "previous": null,
+      "baselineUnavailable": true
+    },
+    {
+      "query": "stop foreclosure in houston tx",
+      "url": "https://www.cashasis.com/blog/stop-foreclosure-houston/",
+      "current": {
+        "keys": [
+          "stop foreclosure in houston tx",
+          "https://www.cashasis.com/blog/stop-foreclosure-houston/"
+        ],
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 51
+      },
+      "previous": null,
+      "baselineUnavailable": true
+    },
+    {
+      "query": "texas mold disclosure",
+      "url": "https://www.cashasis.com/blog/mold-remediation-certificate-selling-texas-house/",
+      "current": {
+        "keys": [
+          "texas mold disclosure",
+          "https://www.cashasis.com/blog/mold-remediation-certificate-selling-texas-house/"
+        ],
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 73
+      },
+      "previous": {
+        "keys": [
+          "texas mold disclosure",
+          "https://www.cashasis.com/blog/mold-remediation-certificate-selling-texas-house/"
+        ],
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 75
+      },
+      "baselineUnavailable": false
+    },
+    {
+      "query": "vacant home insurance texas",
+      "url": "https://www.cashasis.com/blog/vacant-house-insurance-while-selling-houston/",
+      "current": {
+        "keys": [
+          "vacant home insurance texas",
+          "https://www.cashasis.com/blog/vacant-house-insurance-while-selling-houston/"
+        ],
+        "clicks": 0,
+        "impressions": 2,
+        "ctr": 0,
+        "position": 6
+      },
+      "previous": {
+        "keys": [
+          "vacant home insurance texas",
+          "https://www.cashasis.com/blog/vacant-house-insurance-while-selling-houston/"
+        ],
+        "clicks": 0,
+        "impressions": 3,
+        "ctr": 0,
+        "position": 7.333333333333333
+      },
+      "baselineUnavailable": false
+    },
+    {
+      "query": "we buy houses missouri city tx",
+      "url": "https://www.cashasis.com/blog/sell-vacant-house-missouri-city-tx/",
+      "current": {
+        "keys": [
+          "we buy houses missouri city tx",
+          "https://www.cashasis.com/blog/sell-vacant-house-missouri-city-tx/"
+        ],
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 15
+      },
+      "previous": {
+        "keys": [
+          "we buy houses missouri city tx",
+          "https://www.cashasis.com/blog/sell-vacant-house-missouri-city-tx/"
+        ],
+        "clicks": 0,
+        "impressions": 6,
+        "ctr": 0,
+        "position": 21.666666666666668
+      },
+      "baselineUnavailable": false
+    },
+    {
+      "query": "we buy houses south houston",
+      "url": "https://www.cashasis.com/",
+      "current": {
+        "keys": [
+          "we buy houses south houston",
+          "https://www.cashasis.com/"
+        ],
+        "clicks": 0,
+        "impressions": 2,
+        "ctr": 0,
+        "position": 66
+      },
+      "previous": null,
+      "baselineUnavailable": true
+    },
+    {
+      "query": "what's the cost to fix this",
+      "url": "https://www.cashasis.com/fix-it-or-sell-it/",
+      "current": {
+        "keys": [
+          "what's the cost to fix this",
+          "https://www.cashasis.com/fix-it-or-sell-it/"
+        ],
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 93
+      },
+      "previous": null,
+      "baselineUnavailable": true
+    }
+  ],
+  "queryCoverageLimitations": {
+    "rowsReturned": 72,
+    "rowsTotal": 72,
+    "clicksCovered": null,
+    "impressionsCovered": 0.6074,
+    "hiddenClicksShare": null,
+    "hiddenImpressionsShare": 0.3926,
+    "totalsFrom": "get_site_summary",
+    "siteTotals": {
+      "clicks": 0,
+      "impressions": 270,
+      "ctrPercent": 0,
+      "avgPositionWeighted": 29.83
+    },
+    "scope": "property",
+    "sharesOf": "siteTotals"
+  },
+  "observedOverlapCohorts28Days": [
+    {
+      "query": "sell house as is houston",
+      "rows": [
+        {
+          "keys": [
+            "sell house as is houston",
+            "https://www.cashasis.com/"
+          ],
+          "clicks": 0,
+          "impressions": 1,
+          "ctr": 0,
+          "position": 35
+        },
+        {
+          "keys": [
+            "sell house as is houston",
+            "https://www.cashasis.com/blog/sell-house-as-is-houston/"
+          ],
+          "clicks": 0,
+          "impressions": 3,
+          "ctr": 0,
+          "position": 70.66666666666667
+        }
+      ],
+      "interpretation": "Multiple observed URLs, not proof of harmful cannibalization; preserve distinct seller roles."
+    },
+    {
+      "query": "sell house as is houston tx",
+      "rows": [
+        {
+          "keys": [
+            "sell house as is houston tx",
+            "https://www.cashasis.com/"
+          ],
+          "clicks": 0,
+          "impressions": 1,
+          "ctr": 0,
+          "position": 34
+        },
+        {
+          "keys": [
+            "sell house as is houston tx",
+            "https://www.cashasis.com/blog/sell-house-as-is-houston/"
+          ],
+          "clicks": 0,
+          "impressions": 1,
+          "ctr": 0,
+          "position": 15
+        }
+      ],
+      "interpretation": "Multiple observed URLs, not proof of harmful cannibalization; preserve distinct seller roles."
+    },
+    {
+      "query": "sell house with deliquent taxes",
+      "rows": [
+        {
+          "keys": [
+            "sell house with deliquent taxes",
+            "https://www.cashasis.com/blog/sell-house-behind-on-taxes-houston/"
+          ],
+          "clicks": 0,
+          "impressions": 3,
+          "ctr": 0,
+          "position": 7.333333333333333
+        },
+        {
+          "keys": [
+            "sell house with deliquent taxes",
+            "https://www.cashasis.com/blog/sell-house-delinquent-property-taxes-texas/"
+          ],
+          "clicks": 0,
+          "impressions": 1,
+          "ctr": 0,
+          "position": 11
+        }
+      ],
+      "interpretation": "Multiple observed URLs, not proof of harmful cannibalization; preserve distinct seller roles."
+    },
+    {
+      "query": "sell houston home as is",
+      "rows": [
+        {
+          "keys": [
+            "sell houston home as is",
+            "https://www.cashasis.com/"
+          ],
+          "clicks": 0,
+          "impressions": 1,
+          "ctr": 0,
+          "position": 32
+        },
+        {
+          "keys": [
+            "sell houston home as is",
+            "https://www.cashasis.com/blog/sell-house-as-is-houston/"
+          ],
+          "clicks": 0,
+          "impressions": 1,
+          "ctr": 0,
+          "position": 42
+        }
+      ],
+      "interpretation": "Multiple observed URLs, not proof of harmful cannibalization; preserve distinct seller roles."
+    },
+    {
+      "query": "sell my house fast in missouri city",
+      "rows": [
+        {
+          "keys": [
+            "sell my house fast in missouri city",
+            "https://www.cashasis.com/blog/sell-house-fast-missouri-city-tx/"
+          ],
+          "clicks": 0,
+          "impressions": 1,
+          "ctr": 0,
+          "position": 9
+        },
+        {
+          "keys": [
+            "sell my house fast in missouri city",
+            "https://www.cashasis.com/blog/sell-vacant-house-missouri-city-tx/"
+          ],
+          "clicks": 0,
+          "impressions": 2,
+          "ctr": 0,
+          "position": 47
+        }
+      ],
+      "interpretation": "Multiple observed URLs, not proof of harmful cannibalization; preserve distinct seller roles."
+    },
+    {
+      "query": "sell my house fast missouri city",
+      "rows": [
+        {
+          "keys": [
+            "sell my house fast missouri city",
+            "https://www.cashasis.com/blog/sell-house-fast-missouri-city-tx/"
+          ],
+          "clicks": 0,
+          "impressions": 4,
+          "ctr": 0,
+          "position": 6
+        },
+        {
+          "keys": [
+            "sell my house fast missouri city",
+            "https://www.cashasis.com/blog/sell-vacant-house-missouri-city-tx/"
+          ],
+          "clicks": 0,
+          "impressions": 1,
+          "ctr": 0,
+          "position": 5
+        }
+      ],
+      "interpretation": "Multiple observed URLs, not proof of harmful cannibalization; preserve distinct seller roles."
+    },
+    {
+      "query": "sell my house fast missouri city tx",
+      "rows": [
+        {
+          "keys": [
+            "sell my house fast missouri city tx",
+            "https://www.cashasis.com/blog/sell-house-fast-missouri-city-tx/"
+          ],
+          "clicks": 0,
+          "impressions": 5,
+          "ctr": 0,
+          "position": 8.8
+        },
+        {
+          "keys": [
+            "sell my house fast missouri city tx",
+            "https://www.cashasis.com/blog/sell-vacant-house-missouri-city-tx/"
+          ],
+          "clicks": 0,
+          "impressions": 23,
+          "ctr": 0,
+          "position": 32.130434782608695
+        }
+      ],
+      "interpretation": "Multiple observed URLs, not proof of harmful cannibalization; preserve distinct seller roles."
+    },
+    {
+      "query": "sell my house missouri city tx",
+      "rows": [
+        {
+          "keys": [
+            "sell my house missouri city tx",
+            "https://www.cashasis.com/blog/sell-house-fast-missouri-city-tx/"
+          ],
+          "clicks": 0,
+          "impressions": 3,
+          "ctr": 0,
+          "position": 11.666666666666666
+        },
+        {
+          "keys": [
+            "sell my house missouri city tx",
+            "https://www.cashasis.com/blog/sell-vacant-house-missouri-city-tx/"
+          ],
+          "clicks": 0,
+          "impressions": 15,
+          "ctr": 0,
+          "position": 43.93333333333333
+        }
+      ],
+      "interpretation": "Multiple observed URLs, not proof of harmful cannibalization; preserve distinct seller roles."
+    },
+    {
+      "query": "sell with delinquent taxes",
+      "rows": [
+        {
+          "keys": [
+            "sell with delinquent taxes",
+            "https://www.cashasis.com/blog/sell-house-behind-on-taxes-houston/"
+          ],
+          "clicks": 0,
+          "impressions": 1,
+          "ctr": 0,
+          "position": 14
+        },
+        {
+          "keys": [
+            "sell with delinquent taxes",
+            "https://www.cashasis.com/blog/sell-house-delinquent-property-taxes-texas/"
+          ],
+          "clicks": 0,
+          "impressions": 3,
+          "ctr": 0,
+          "position": 13.333333333333334
+        }
+      ],
+      "interpretation": "Multiple observed URLs, not proof of harmful cannibalization; preserve distinct seller roles."
+    }
+  ],
+  "GA4": {
+    "siteUrl": "https://www.cashasis.com/",
+    "propertyId": "properties/439983808",
+    "siteScope": null,
+    "dataSource": "ga4-api",
+    "timeZone": "America/Chicago",
+    "range": {
+      "startDate": "2026-11-28",
+      "endDate": "2026-12-04"
+    },
+    "comparisonRange": {
+      "startDate": "2026-11-21",
+      "endDate": "2026-11-27"
+    },
+    "hasComparison": true,
+    "dimension": "landingPage",
+    "secondaryDimension": null,
+    "metrics": [
+      "sessions",
+      "activeUsers",
+      "bounceRate",
+      "keyEvents",
+      "totalRevenue"
+    ],
+    "rowCount": 1,
+    "totalRows": 1,
+    "truncated": false,
+    "listKey": "rows",
+    "sortedBy": "sessions",
+    "sortOrder": "desc",
+    "rows": [
+      {
+        "key": "/blog/mortgage-escrow-refund-after-selling-houston-house",
+        "sessions": 2,
+        "prevSessions": 0,
+        "activeUsers": 1,
+        "prevActiveUsers": 0,
+        "bounceRate": 0.5,
+        "prevBounceRate": 0,
+        "keyEvents": 0,
+        "prevKeyEvents": 0,
+        "totalRevenue": 0,
+        "prevTotalRevenue": 0
+      }
+    ]
+  },
+  "GA4Events": {
+    "siteUrl": "https://www.cashasis.com/",
+    "propertyId": "properties/439983808",
+    "siteScope": null,
+    "dataSource": "ga4-api",
+    "timeZone": "America/Chicago",
+    "range": {
+      "startDate": "2026-11-28",
+      "endDate": "2026-12-04"
+    },
+    "comparisonRange": {
+      "startDate": "2026-11-21",
+      "endDate": "2026-11-27"
+    },
+    "hasComparison": true,
+    "dimension": "event",
+    "secondaryDimension": null,
+    "metrics": [
+      "eventCount",
+      "totalUsers"
+    ],
+    "rowCount": 4,
+    "totalRows": 4,
+    "truncated": false,
+    "listKey": "rows",
+    "sortedBy": "eventCount",
+    "sortOrder": "desc",
+    "rows": [
+      {
+        "key": "page_view",
+        "eventCount": 2,
+        "prevEventCount": 0,
+        "totalUsers": 1,
+        "prevTotalUsers": 0
+      },
+      {
+        "key": "session_start",
+        "eventCount": 2,
+        "prevEventCount": 0,
+        "totalUsers": 1,
+        "prevTotalUsers": 0
+      },
+      {
+        "key": "view_seller_content",
+        "eventCount": 2,
+        "prevEventCount": 0,
+        "totalUsers": 1,
+        "prevTotalUsers": 0
+      },
+      {
+        "key": "first_visit",
+        "eventCount": 1,
+        "prevEventCount": 0,
+        "totalUsers": 1,
+        "prevTotalUsers": 0
+      }
+    ]
+  },
+  "GA4Context28Days": {
+    "siteUrl": "https://www.cashasis.com/",
+    "propertyId": "properties/439983808",
+    "siteScope": null,
+    "dataSource": "ga4-api",
+    "timeZone": "America/Chicago",
+    "range": {
+      "startDate": "2026-11-07",
+      "endDate": "2026-12-04"
+    },
+    "comparisonRange": null,
+    "hasComparison": false,
+    "dimension": "landingPage",
+    "secondaryDimension": null,
+    "metrics": [
+      "sessions",
+      "activeUsers",
+      "bounceRate",
+      "keyEvents",
+      "totalRevenue"
+    ],
+    "rowCount": 2,
+    "totalRows": 2,
+    "truncated": false,
+    "listKey": "rows",
+    "sortedBy": "sessions",
+    "sortOrder": "desc",
+    "rows": [
+      {
+        "key": "/blog/mortgage-escrow-refund-after-selling-houston-house",
+        "sessions": 2,
+        "prevSessions": 0,
+        "activeUsers": 1,
+        "prevActiveUsers": 0,
+        "bounceRate": 0.5,
+        "prevBounceRate": 0,
+        "keyEvents": 0,
+        "prevKeyEvents": 0,
+        "totalRevenue": 0,
+        "prevTotalRevenue": 0
+      },
+      {
+        "key": "/blog/paid-off-mortgage-lien-release-houston",
+        "sessions": 1,
+        "prevSessions": 0,
+        "activeUsers": 1,
+        "prevActiveUsers": 0,
+        "bounceRate": 0,
+        "prevBounceRate": 0,
+        "keyEvents": 0,
+        "prevKeyEvents": 0,
+        "totalRevenue": 0,
+        "prevTotalRevenue": 0
+      }
+    ]
+  },
+  "ga4Summary": {
+    "blogOrganicSessions": 2,
+    "previousBlogOrganicSessions": 0,
+    "keyEvents": 0,
+    "validatedLeads": null,
+    "qualifiedSellers": null,
+    "agreements": null,
+    "fundedRetainedGP": null,
+    "eventValidation": "Only page_view, session_start, view_seller_content and first_visit returned. No lead delivery or deduplication evidence; raw events do not establish sellers."
+  },
+  "indexCoverage": {
+    "eligibleSitemapURLs": 226,
+    "eligibleBlogArticles": 198,
+    "retainedActualInspectionCoverage": 226,
+    "retainedActualBlogCoverage": 198,
+    "indexedTotal": 209,
+    "indexedBlogArticles": 182,
+    "unavailable": 0,
+    "latestObservationRange": [
+      "2026-11-09T14:54:17.319585+00:00",
+      "2026-12-06T14:14:20.884278+00:00"
+    ],
+    "basis": "Latest retained actual Google observations on mixed dates, not a same-day census or impression-derived count.",
+    "observedAt": "2026-12-07T14:29:02.959712+00:00",
+    "inventoryVerifiedAt": "2026-12-07T14:29:02.959712+00:00"
+  },
+  "retainedIndexingExceptions": [
+    {
+      "url": "https://www.cashasis.com/blog/",
+      "coverageState": "Crawled - currently not indexed",
+      "inspectedAt": "2026-11-30T15:02:35.172332+00:00",
+      "source": "google_url_inspection",
+      "note": "Retained observation; no new Google inspection due today. Existing alerts preserved."
+    },
+    {
+      "url": "https://www.cashasis.com/blog/cash-offer-vs-listing-house-detroit/",
+      "coverageState": "Crawled - currently not indexed",
+      "inspectedAt": "2026-12-05T14:38:57.040345+00:00",
+      "source": "google_url_inspection",
+      "note": "Retained observation; no new Google inspection due today. Existing alerts preserved."
+    },
+    {
+      "url": "https://www.cashasis.com/blog/cash-offer-vs-listing-house-houston/",
+      "coverageState": "Crawled - currently not indexed",
+      "inspectedAt": "2026-12-05T14:38:57.186588+00:00",
+      "source": "google_url_inspection",
+      "note": "Retained observation; no new Google inspection due today. Existing alerts preserved."
+    },
+    {
+      "url": "https://www.cashasis.com/blog/how-fast-sell-house-cash-houston/",
+      "coverageState": "URL is unknown to Google",
+      "inspectedAt": "2026-12-01T14:56:24.913438+00:00",
+      "source": "google_url_inspection",
+      "note": "Retained observation; no new Google inspection due today. Existing alerts preserved."
+    },
+    {
+      "url": "https://www.cashasis.com/blog/sell-fire-damaged-house-detroit/",
+      "coverageState": "Crawled - currently not indexed",
+      "inspectedAt": "2026-12-02T14:48:55.937926+00:00",
+      "source": "google_url_inspection",
+      "note": "Retained observation; no new Google inspection due today. Existing alerts preserved."
+    },
+    {
+      "url": "https://www.cashasis.com/blog/sell-flood-damaged-house-houston/",
+      "coverageState": "Crawled - currently not indexed",
+      "inspectedAt": "2026-11-30T15:02:35.101494+00:00",
+      "source": "google_url_inspection",
+      "note": "Retained observation; no new Google inspection due today. Existing alerts preserved."
+    },
+    {
+      "url": "https://www.cashasis.com/blog/sell-house-behind-on-taxes-detroit/",
+      "coverageState": "Crawled - currently not indexed",
+      "inspectedAt": "2026-12-01T14:56:24.857863+00:00",
+      "source": "google_url_inspection",
+      "note": "Retained observation; no new Google inspection due today. Existing alerts preserved."
+    },
+    {
+      "url": "https://www.cashasis.com/blog/sell-house-behind-on-taxes-houston/",
+      "coverageState": "Crawled - currently not indexed",
+      "inspectedAt": "2026-12-01T14:56:24.842971+00:00",
+      "source": "google_url_inspection",
+      "note": "Retained observation; no new Google inspection due today. Existing alerts preserved."
+    },
+    {
+      "url": "https://www.cashasis.com/blog/sell-house-during-divorce-detroit/",
+      "coverageState": "Crawled - currently not indexed",
+      "inspectedAt": "2026-11-30T15:02:35.160571+00:00",
+      "source": "google_url_inspection",
+      "note": "Retained observation; no new Google inspection due today. Existing alerts preserved."
+    },
+    {
+      "url": "https://www.cashasis.com/blog/sell-inherited-house-detroit/",
+      "coverageState": "Crawled - currently not indexed",
+      "inspectedAt": "2026-12-05T14:38:56.947607+00:00",
+      "source": "google_url_inspection",
+      "note": "Retained observation; no new Google inspection due today. Existing alerts preserved."
+    },
+    {
+      "url": "https://www.cashasis.com/blog/sell-inherited-house-harris-county/",
+      "coverageState": "Crawled - currently not indexed",
+      "inspectedAt": "2026-12-05T14:38:56.82616+00:00",
+      "source": "google_url_inspection",
+      "note": "Retained observation; no new Google inspection due today. Existing alerts preserved."
+    },
+    {
+      "url": "https://www.cashasis.com/blog/sell-rental-property-tired-landlord-detroit/",
+      "coverageState": "Crawled - currently not indexed",
+      "inspectedAt": "2026-12-05T14:38:57.115324+00:00",
+      "source": "google_url_inspection",
+      "note": "Retained observation; no new Google inspection due today. Existing alerts preserved."
+    },
+    {
+      "url": "https://www.cashasis.com/blog/sell-rental-property-tired-landlord-houston/",
+      "coverageState": "Crawled - currently not indexed",
+      "inspectedAt": "2026-12-05T14:39:03.423363+00:00",
+      "source": "google_url_inspection",
+      "note": "Retained observation; no new Google inspection due today. Existing alerts preserved."
+    },
+    {
+      "url": "https://www.cashasis.com/blog/sell-vacant-house-detroit/",
+      "coverageState": "Crawled - currently not indexed",
+      "inspectedAt": "2026-12-05T14:39:03.549386+00:00",
+      "source": "google_url_inspection",
+      "note": "Retained observation; no new Google inspection due today. Existing alerts preserved."
+    },
+    {
+      "url": "https://www.cashasis.com/blog/sell-vacant-house-houston/",
+      "coverageState": "Crawled - currently not indexed",
+      "inspectedAt": "2026-12-05T14:39:03.689361+00:00",
+      "source": "google_url_inspection",
+      "note": "Retained observation; no new Google inspection due today. Existing alerts preserved."
+    },
+    {
+      "url": "https://www.cashasis.com/blog/skip-probate-affidavit-heirship-texas/",
+      "coverageState": "Crawled - currently not indexed",
+      "inspectedAt": "2026-12-05T14:39:03.782975+00:00",
+      "source": "google_url_inspection",
+      "note": "Retained observation; no new Google inspection due today. Existing alerts preserved."
+    },
+    {
+      "url": "https://www.cashasis.com/blog/stop-foreclosure-detroit/",
+      "coverageState": "Crawled - currently not indexed",
+      "inspectedAt": "2026-12-05T14:39:03.767447+00:00",
+      "source": "google_url_inspection",
+      "note": "Retained observation; no new Google inspection due today. Existing alerts preserved."
+    }
+  ],
+  "recommendations": [
+    {
+      "priority": 1,
+      "topic": "Missouri City page roles",
+      "evidence": "Vacant guide: 78 impressions, position 28.41; city guide: 28, position 17.04 in November 8\u2013December 5, all zero clicks. The exact query sell my house fast missouri city tx appears for both (23 impressions/position 32.13 versus 5/8.8).",
+      "finding": "Vacant source repeats broad cash-purchase and generic preparation language; general city source already covers timing, county and neighborhoods.",
+      "recommendation": "Prepare a specific owner-reviewed vacancy decision/first-answer and contextual-link improvement; preserve the general city guide. Do not consolidate or lengthen automatically."
+    },
+    {
+      "priority": 2,
+      "topic": "Vacant-house insurance guide",
+      "evidence": "28 impressions, position 23.86 over 28 days; latest week 7 impressions, position 33.86, zero clicks.",
+      "finding": "Source already answers occupancy and coverage limits clearly; weekly sample is too small for a decline diagnosis.",
+      "recommendation": "Review actual query-to-snippet fit and internal discovery from relevant vacant-property guides before considering a scoped rewrite; no blanket expansion."
+    },
+    {
+      "priority": 3,
+      "topic": "Existing indexing exceptions and contextual links",
+      "evidence": "Retained mixed-date Google exception history and previously confirmed Detroit foreclosure contextual-link gap; no due inspection today.",
+      "finding": "Known exceptions remain open; normal unknown or pending states are not Google rejection.",
+      "recommendation": "Prioritize the previously documented link correction and scoped quality/overlap review with owner approval and rollback; do not repeat alerts, mass-submit indexing or create replacement city pages."
+    }
+  ],
+  "limitations": [
+    "GSC settled through December 5; explicit November 29\u2013December 5 versus November 22\u201328 comparison. Position is the provider aggregate, not an average of page averages.",
+    "GA4 November 28\u2013December 4 versus November 21\u201327 has one-day-earlier bounds and America/Chicago reporting, versus GSC America/Los_Angeles. Do not join sources into a conversion funnel; recent GA4 can revise.",
+    "Query rows exclude anonymous queries and have small samples. No sustained ranking gain or cause of zero clicks established.",
+    "No new Google URL Inspection due; coverage uses actual retained mixed-date observations, not search impressions or a same-day census.",
+    "November monthly review remains partial with existing December 8/13 reassessments; no monthly completion/delivery claimed.",
+    "Live rewrites, consolidation, redirects and manual indexing remain subject to specific approval and rollback."
+  ],
+  "deliveryStatus": "prepared_for_current_owner_response_not_yet_confirmed",
+  "evidenceWorkflow": "organic-seller-intent-map.md; existing Lead Acquisition Engine/COO evidence, no separate dashboard."
+}
