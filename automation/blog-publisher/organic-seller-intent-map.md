@@ -399,3 +399,12 @@ Blog GSC Oct25–31:322 impressions/0clicks versus144/0, weighted average positi
 - GA4 original Organic Search blog sessions: 2 versus 0 on November 28–December 4 versus November 21–27; raw key events 0. Different reporting timezone and one-day-earlier bounds preclude a joined funnel. Validated sellers, agreements and funded retained GP unavailable.
 - Prioritize Missouri City vacant/general page-role and query-ownership review, insurance-guide snippet/discovery review and existing indexing/link exceptions. No automatic rewrite or extra volume. No Google inspections due; retain mixed-date coverage of 209 indexed URLs, 182 blogs, across 226 eligible URLs/198 blogs.
 - Existing Lead Acquisition Engine/COO evidence: `automation/blog-publisher/runs/2026-W50-weekly.json` and `runs/2026-12-07.json`. November monthly review stays partial under existing reassessment dates.
+
+
+### December 8, 2026 — retained acquisition evidence
+
+- No publication; one carried-forward missing-deed-copy candidate held before generation because required GHL seller review still returns internal errors after one corrective attempt.
+- Four due real Google inspections: known flood-Houston, blog-hub and Detroit-divorce crawled-not-indexed results unchanged; SBA disaster-lien guide remains indexed. Fresh local response/canonical/robots/sitemap/link evidence retained, including the existing two contextual-link gaps. No new alert, live rewrite or manual indexing.
+- November late-arrival reassessment: GSC 888 impressions/1 click versus October 1099/4; GA4 original Organic Search 5 site sessions versus17, blog1 versus8; key events0. One CTA click does not establish a seller. Final attribution reassessment remains December13; monthly review not completed or delivered.
+- Monthly publication ledger reconciles with thirty daily runs:19 published; daily runs retain56 HOLD decisions, versus19 entries in the narrower held ledger. Repeated decisions are not distinct articles.
+- Keep December7 Missouri City query/page-role, insurance-guide discovery and known indexing/link recommendations before more volume. Existing Lead Acquisition Engine/COO evidence: `automation/blog-publisher/runs/2026-12-08.json` and `runs/2026-11-monthly.json`.
