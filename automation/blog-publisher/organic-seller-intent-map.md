@@ -408,3 +408,12 @@ Blog GSC Oct25–31:322 impressions/0clicks versus144/0, weighted average positi
 - November late-arrival reassessment: GSC 888 impressions/1 click versus October 1099/4; GA4 original Organic Search 5 site sessions versus17, blog1 versus8; key events0. One CTA click does not establish a seller. Final attribution reassessment remains December13; monthly review not completed or delivered.
 - Monthly publication ledger reconciles with thirty daily runs:19 published; daily runs retain56 HOLD decisions, versus19 entries in the narrower held ledger. Repeated decisions are not distinct articles.
 - Keep December7 Missouri City query/page-role, insurance-guide discovery and known indexing/link recommendations before more volume. Existing Lead Acquisition Engine/COO evidence: `automation/blog-publisher/runs/2026-12-08.json` and `runs/2026-11-monthly.json`.
+
+
+### December 9, 2026 — retained acquisition evidence
+
+- No publication; one carried-forward missing-deed-copy candidate held before generation because required GHL review still returns connector internal errors after one corrective attempt. No private seller data retained.
+- Five due actual Google inspections: two known tax-page crawled-not-indexed results and Houston cash-sale speed unknown unchanged; camera-handoff and home-warranty guides remain indexed. Google canonical remains null where unreported; local canonical retained separately. No manual indexing or live rewrite.
+- GSC November9–December6:722 impressions/0 clicks/position25.82. GA4 original Organic Search blog3 sessions/key events0; validated sellers, agreements and funded retained GP unavailable. No joined funnel or sustained ranking claim.
+- Retain December7 existing-page recommendations before new volume: Missouri City query/page roles, insurance-guide discovery and existing indexing/link exceptions. November report stays partial after December8 traffic reassessment, pending December13 attribution review.
+- Existing Lead Acquisition Engine/COO evidence: `automation/blog-publisher/runs/2026-12-09.json`.
