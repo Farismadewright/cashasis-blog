@@ -3,8 +3,9 @@
     "runId": "native-daily-20261210T140444Z",
     "fence": 64,
     "issuedAt": "2026-12-10T14:04:44.948Z",
-    "expiresAt": "2026-12-10T16:04:44.948Z",
-    "released": false
+    "expiresAt": "2026-12-10T14:09:39.515Z",
+    "released": true,
+    "releasedAt": "2026-12-10T14:09:39.515Z"
   },
   "ledger": [
     {
@@ -1539,33 +1540,31 @@
   ],
   "externalApiSpendLimitUSD": 0,
   "lastRun": {
-    "runId": "native-daily-20261209T140442Z",
-    "fence": 63,
-    "day": "2026-12-09",
+    "runId": "native-daily-20261210T140444Z",
+    "fence": 64,
+    "day": "2026-12-10",
     "status": "completed_with_publishing_hold",
     "published": 0,
     "held": 1,
     "unusedCapacity": 2,
     "articles": [],
-    "evidenceCommit": "2bf7d3a3eb1f0aeeade06dbe00162bf347e8ad4a",
-    "evidencePath": "automation/blog-publisher/runs/2026-12-09.json",
-    "holdReason": "Required bounded read-only GHL seller review unavailable after discovery and one corrective execution returned internal errors. Permanent failure and reauthentication need not established.",
-    "actualGoogleInspections": 5,
+    "evidenceCommit": "d4a2bb08f2829ece642dbcfbb6f2dd507bd21e45",
+    "evidencePath": "automation/blog-publisher/runs/2026-12-10.json",
+    "holdReason": "Required read-only GHL seller review returned internal errors on discovery and one bounded corrective execution. No private data received or retained. Permanent failure or reauthentication need not established.",
+    "actualGoogleInspections": 1,
     "inspectionLimit": 20,
     "inspectionResults": {
-      "indexed": 2,
-      "knownCrawledNotIndexedUnchanged": 2,
-      "knownUnknownUnchanged": 1
+      "knownCrawledNotIndexedUnchanged": 1
     },
     "eligibleInventory": 226,
     "eligibleBlogs": 198,
     "latestRetainedIndexed": 209,
     "latestRetainedIndexedBlogs": 182,
-    "coverageBasis": "Latest real Google observations on mixed November12–December9 dates, not a same-day census.",
+    "coverageBasis": "Latest real Google observations on mixed November12–December10 dates, not a same-day census.",
     "newAlerts": 0,
     "notification": {
       "type": "skip_notification",
-      "reason": "Known required seller-review and indexing issues unchanged; no new verified seller outcome. Weekly already delivered; monthly remains partial."
+      "reason": "Known GHL publishing blocker and previously confirmed Detroit-fire indexing issue unchanged. Prior alert receipts preserved; no new verified organic seller change."
     },
     "monthly": {
       "period": "2026-11",
@@ -1574,16 +1573,16 @@
       "delivered": false
     },
     "auditDeploy": {
-      "id": "6b1960a6370f12cc12d0704d",
+      "id": "6b1ab24ac2b203be3b48415c",
       "state": "ready",
-      "commit": "2bf7d3a3eb1f0aeeade06dbe00162bf347e8ad4a",
-      "publishedAt": "2026-12-09T14:08:12.344Z",
+      "commit": "d4a2bb08f2829ece642dbcfbb6f2dd507bd21e45",
+      "publishedAt": "2026-12-10T14:08:43.334Z",
       "articlePublication": false
     },
-    "monitoringCommit": "1d20683e25f18d6f592fc363c5fc3f11e93c1d47",
-    "monitoringBlob": "de20f2814947295f1553b4e35984213e2b3a09f5",
+    "monitoringCommit": "e7a87cd6881bee1d7d36a296db00944b5c37fd4b",
+    "monitoringBlob": "a6d0fac2b77cf9264474f4be1a4953f9bb4dbcec",
     "externalPaidApiSpendUSD": 0,
-    "completedAt": "2026-12-09T14:08:53.389Z"
+    "completedAt": "2026-12-10T14:09:39.515Z"
   },
   "lastRecovery": {
     "runId": "publisher-reauth-recovery-20261015T135937094Z",
@@ -2478,6 +2477,70 @@
       "fence": 63,
       "neverReserved": true,
       "evidenceCommit": "2bf7d3a3eb1f0aeeade06dbe00162bf347e8ad4a"
+    },
+    {
+      "slug": "missing-deed-copy-before-selling-houston-house",
+      "intentKey": "houston-seller-missing-recorded-deed-copy-request-type-checklist",
+      "question": "Missing house paperwork: which recorded deed copy should I ask for before selling?",
+      "status": "held",
+      "gate": "required_native_seller_voice_read",
+      "reason": "Required GHL read-only seller review returned connector internal errors on discovery and one bounded corrective execution. Candidate held before drafting or image generation; no current seller-voice pass claimed.",
+      "topicReview": "Distinct candidate, not yet drafted or cleared for release.",
+      "primaryKeyword": "missing deed copy before selling Houston house",
+      "supportingKeywords": [
+        "Harris County deed copy seller",
+        "certified versus plain deed copy",
+        "missing house sale paperwork"
+      ],
+      "nearestOverlaps": [
+        "/blog/property-deed-alert-before-selling-harris-county/",
+        "/blog/paid-off-mortgage-lien-release-houston/",
+        "/blog/sell-house-title-problems-houston/",
+        "/blog/existing-survey-when-selling-texas-house/"
+      ],
+      "substantiveDifference": "Potential focused missing-record-copy workflow: identify the exact requested instrument, match recording reference, confirm plain/certified/raised-seal format with reviewer and keep copy retrieval separate from ownership/title clearance. Alert guide covers suspicious name-match triage; mortgage guide loan release; survey guide boundary document; title page broad obstacles. Do not claim original deed is never required or a copy resolves title. Full article remains unwritten.",
+      "sources": [
+        {
+          "url": "https://www.cclerk.hctx.net/Applications/WebSearch/RP.aspx",
+          "title": "Harris County Clerk Real Property Document Search Portal",
+          "verifiedAt": "2026-12-04",
+          "accessedAt": "2026-12-04",
+          "publicationDate": null,
+          "geography": "Harris County",
+          "claim": "Search fields include document number, recording dates and parties. Noncertified/certified copies and raised-seal distinction described; online records can lag or be incomplete.",
+          "method": "Current primary page read in native Work search; no document search involving private persons."
+        },
+        {
+          "url": "https://www.cclerk.hctx.net/RealProperty.aspx",
+          "title": "Harris County Clerk Real Property",
+          "verifiedAt": "2026-12-04",
+          "accessedAt": "2026-12-04",
+          "publicationDate": null,
+          "geography": "Harris County",
+          "claim": "Clerk records real-property instruments and provides certified/noncertified copies; copying an existing record and submitting an instrument for recording are distinct services.",
+          "method": "Current primary agency page read; no individual filing advice or fee promises drafted."
+        },
+        {
+          "url": "https://www.tdi.texas.gov/title/titlefaqs.html",
+          "title": "Texas Department of Insurance Title FAQ",
+          "verifiedAt": "2026-12-04",
+          "accessedAt": "2026-12-04",
+          "publicationDate": null,
+          "geography": "Texas",
+          "claim": "Title review examines public records; commitment and policy differ, and a commitment does not guarantee absence of problems.",
+          "method": "Current primary regulator page read; no individual title or insurance determination."
+        }
+      ],
+      "generationStarted": false,
+      "reservationRequired": false,
+      "reviewedAt": "2026-12-10T14:07:08.710139+00:00",
+      "carryForwardFrom": "automation/blog-publisher/holds/2026-12-09.json",
+      "sourceEvidenceNote": "Primary-source research retains the actual December 4 verification dates; it is not represented as fresh December 6 claim verification.",
+      "day": "2026-12-10",
+      "runId": "native-daily-20261210T140444Z",
+      "fence": 64,
+      "neverReserved": true,
+      "evidenceCommit": "d4a2bb08f2829ece642dbcfbb6f2dd507bd21e45"
     }
   ]
 }
