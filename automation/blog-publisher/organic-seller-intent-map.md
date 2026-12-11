@@ -426,3 +426,12 @@ Blog GSC Oct25–31:322 impressions/0clicks versus144/0, weighted average positi
 - GSC November10–December7:736 impressions/0 clicks/position25.50. GA4 original Organic Search blog3 sessions/key events0; validated sellers, agreements and funded retained GP unavailable. No joined funnel or sustained ranking claim.
 - Keep existing-page improvements before additional volume: Missouri City vacancy/general page roles and insurance-guide discovery, under specific approval and rollback for live changes. November remains partial after December8 reassessment, pending December13 review.
 - Existing Lead Acquisition Engine/COO evidence: `automation/blog-publisher/runs/2026-12-10.json`.
+
+
+### December 11, 2026 — retained acquisition evidence
+
+- No publication; one carried-forward missing-deed-copy candidate held before generation because required GHL review returned connector internal errors after one corrective attempt. No private seller data retained.
+- Sixteen due real Google inspections all remain indexed. Fresh live response/canonical/robots/sitemap/schema/link and seller-path evidence retained. No new alert, live rewrite or manual indexing.
+- GSC November11–December8:761 impressions/0 clicks/position26.01. GA4 original Organic Search blog3 sessions/key events0; validated sellers, agreements and funded retained GP unavailable. No joined funnel or sustained ranking claim.
+- Retain existing-page work before more volume: Missouri City vacancy/general query ownership and insurance-guide discovery, plus overlap among broad Houston cash-offer/buyer pages and foreclosure/tax variants. Specific approval and rollback remain required for live changes. November stays partial after December8 reassessment, pending December13 review.
+- Existing Lead Acquisition Engine/COO evidence: `automation/blog-publisher/runs/2026-12-11.json`.
